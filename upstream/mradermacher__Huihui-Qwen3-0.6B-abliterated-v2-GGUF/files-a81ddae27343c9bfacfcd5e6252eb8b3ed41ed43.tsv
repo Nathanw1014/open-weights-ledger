@@ -1,0 +1,13 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Huihui-Qwen3-0.6B-abliterated-v2.IQ4_XS.gguf	369274464	d3f61ce8d5cde9e40b45f9c42e2607dbec9a670ce5b4d2342e86a45d495b3e1c	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q2_K.gguf	296234592	85c69b1f631340b68008968472844ab62c2d26be2ae61d3600cc17121020c82c	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q3_K_L.gguf	368488032	acc212e2b772f9d7029522a4856e08334782ff44dc1ab3a5a18ec8f848679c7d	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q3_K_M.gguf	347123296	506f8c9052d9d64da39736f506290d1b690d251dc1acbd0e82de7fd3a2d762cb	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q3_K_S.gguf	323071584	e77bcae0ccfd993c9c6d64faad8d8e102d5d362f96692158145dbc224eca999e	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q4_K_M.gguf	396701280	c11db99f54750f60dae1c6a429a72055ff5d5a04684a06392075d8441354afba	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q4_K_S.gguf	383266400	c640e91fcb94f2456fb992bc4a1e1cd24a6670ed046c3615ac1efe2577bb450f	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q5_K_M.gguf	444411488	44ffe81eb39c5880c0daaba01fc7e298ac05d529636c067d1e5b5b8a001f54dd	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q5_K_S.gguf	436612704	1f8741e7a687a9f1b1c5d4d7b87fa5645822ca7fcdd84d82f823a5403dcbd907	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q6_K.gguf	495103584	054f9f20c6ab577c2274f5ea929344df4333a1a41f31dd4ad6c4a265ef1a0ce4	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.Q8_0.gguf	639443552	41e88e1aa2e8b8ccafcf5ca12449f8a8a59767b82084f171e7ac0bedcdc6df8e	sha256
+Huihui-Qwen3-0.6B-abliterated-v2.f16.gguf	1198178912	174488f386975b62552cfa51ed1f58daa1cfceafbccf507637ec73fb9246e32b	sha256

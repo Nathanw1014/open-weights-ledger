@@ -1,0 +1,16 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-IQ3_M.gguf	18855972928	62c29fb6e78c2dd4edf5a7fa5893a42757c226f9d41a597913d3c3804872e02c	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-IQ3_S.gguf	18682994752	5d19ec6113b00d58f7d0859f008382f5c015660aa324cc7160f5f66bf0bc5c3d	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-IQ4_XS.gguf	18718008640	e591d7c75c83e26146c55dccd642992dbb98eaa8258e6aaf61767ffdc7b59242	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q2_K.gguf	18655808320	e8a0ac67dfc3cd92f1197583ada74dc53a62f42c486ab79ca40b3431b7cfdb3f	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q3_K_L.gguf	21622290496	7f80bb0953e4b1f25e47da53d9c3b70901dcb894d6744e314dbd972d6ebb03dd	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q3_K_M.gguf	20680135744	899cde58e75e5da658bd02701d8b36e372b10f0756c70f4808bc1d7ad028bb33	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q3_K_S.gguf	18682994752	db2cc70c8a78950576376226c3faf6814bdda90f8bb1574e9ba1049224346bc2	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q4_0.gguf	18809852224	42b2e2543ba15948010325f95d9850930c0103c2e0a247b6d658a68d0dbd77cf	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q4_1.gguf	20763264832	5e67df81e666c7ff5d069367c04683ccaa03e120d80c9d322ab22af17a5d180c	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q4_K_M.gguf	25430740288	880a1b431bb5ac4b5a17d44fbf640bf96244e86406d0b9716d477d75566e954c	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q4_K_S.gguf	22835895616	91ac562afc1523df462b7c59c52fd250ee516b32c2f90c87eb11d2fa86ea8ae3	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q5_K_M.gguf	27040755520	b0736f899840947ab2c6879c479b33bd4a9bba2040162477c5a4bae35c137402	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q5_K_S.gguf	24810683200	07b380cf618866752231aa6425bad6bf56b60c86e9f85bf0856c7cf29669ceb8	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.i1-Q6_K.gguf	34921148992	02691e3992f320cd5064686e3bde737730a071aaea7c1e543d82105566c671f6	sha256
+Darkstar-Nemotron-3.5-Lightning-30B-A3B-Abliterated-BF16.imatrix.gguf	55314688	ed3678087f5b530a4f9a8495dc310fbdf67b77d46c86b12ea0bfeea5b34ef196	sha256

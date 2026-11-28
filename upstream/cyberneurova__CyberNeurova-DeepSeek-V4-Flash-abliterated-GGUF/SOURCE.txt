@@ -1,0 +1,3 @@
+repo: https://huggingface.co/cyberneurova/CyberNeurova-DeepSeek-V4-Flash-abliterated-GGUF
+main commit at snapshot: 665c8e035e2602d12d28b84920808b158f337e09
+snapshot taken: 2026-11-28T18:46:33Z

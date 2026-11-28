@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-i1-GGUF
+main commit at snapshot: a2e9edf56b1386f03af1d0998cb1f65798df6448
+snapshot taken: 2026-11-28T18:46:38Z

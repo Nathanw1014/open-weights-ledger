@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Inkling-2-mini-BF16-3MPER0RR-Abliterated-i1-GGUF
+main commit at snapshot: 498f78aae32d77fbaff88abf4b3ad7cdfc5bb429
+snapshot taken: 2026-11-28T18:46:38Z

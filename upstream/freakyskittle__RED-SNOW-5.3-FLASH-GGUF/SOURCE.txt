@@ -1,3 +1,3 @@
 repo: https://huggingface.co/freakyskittle/RED-SNOW-5.3-FLASH-GGUF
-main commit at snapshot: c68f1c22aca7a82321e18f7d9701c5bf0bf61f42
-snapshot taken: 2026-11-15T02:29:39Z
+main commit at snapshot: 8e37f3ace604ac5e5d128db74595b05f603f70fb
+snapshot taken: 2026-11-28T18:46:26Z

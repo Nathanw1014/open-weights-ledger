@@ -79,15 +79,15 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_L.gguf",
-"Sha256": "424dd7401e3280ac18e3c1373a40af27fe3443934be2937531f54bab9fc4e978",
+"Sha256": "ea20426e215a12a097fff06b5242e37fbef11540bbb63b1b95112bcb7a2d9bfa",
 "IsLFS": true,
-"CommittedDate": 1788964052
+"CommittedDate": 1795876021
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_M.gguf",
-"Sha256": "65976a4a6e391e91d7d49e5d0a4d228e0ef0b7dbf363e1d3079c8e2bf718cc87",
+"Sha256": "36f5eb604ecad210919cf541bb646e38403e114bee738b2f29bbed800dd3d0ba",
 "IsLFS": true,
-"CommittedDate": 1788964052
+"CommittedDate": 1795876039
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_L.gguf",
@@ -97,15 +97,15 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_M.gguf",
-"Sha256": "ae32a89f83ad152f22d9bfd2c5d4cb4324a9c6a55614f72852601fc8ab96469f",
+"Sha256": "b43a8ecfc066088812fccde6ceabda1c1612665ee48e093356f2d716d5047770",
 "IsLFS": true,
-"CommittedDate": 1788964147
+"CommittedDate": 1795876116
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K.gguf",
-"Sha256": "4008a13e7992decca290caabdbd76f6706c06ef28da17135e2b6ecc1b94dd50c",
+"Sha256": "f7964fb683841fcae8f14ddfb32cfa74a334cb44de81a9f720ef4ec25f6987a3",
 "IsLFS": true,
-"CommittedDate": 1788964147
+"CommittedDate": 1795876148
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K_L.gguf",
@@ -115,9 +115,15 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q8_0.gguf",
-"Sha256": "8d27dc4ac7967d539b179f679e7b3cd9cd51b551e1fe61ebc759f8b0f4d8af21",
+"Sha256": "9aeeb1af1c4eebc83999ba1bd684119387b98f64f8de6f5d1bf4a89dd5067d6b",
 "IsLFS": true,
-"CommittedDate": 1788463219
+"CommittedDate": 1795876167
+},
+{
+"Path": "imatrix-kfac-combined.gguf",
+"Sha256": "b53620b40bb8708f9bbdec7404686a063e5a755bc9d25326ad2cb1892709f62d",
+"IsLFS": true,
+"CommittedDate": 1795876174
 },
 {
 "Path": "imatrix.dat",
