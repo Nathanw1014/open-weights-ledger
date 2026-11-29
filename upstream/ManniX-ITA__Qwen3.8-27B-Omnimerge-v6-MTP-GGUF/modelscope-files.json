@@ -7,117 +7,141 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_M.gguf",
-"Sha256": "0a551479df1ad7c3080aca53f8713b255cbd90f6ad5a39ca121ef3713d200e3d",
+"Sha256": "59e28245a96225a3e886bcc51b48133a1e75e472bf45a3ca2510e14d19f030b8",
 "IsLFS": true,
-"CommittedDate": 1788963571
+"CommittedDate": 1795961228
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_S.gguf",
-"Sha256": "9ff0610608d21c2d8a2dc7f2cc338bb495657a2ce4df2226cf14abf5d8b44f25",
+"Sha256": "3c37288788d41a0ec3cbbab826ae75e5f46599a0bca8e5fffa5a331abf567c31",
 "IsLFS": true,
-"CommittedDate": 1788963571
+"CommittedDate": 1795961228
+},
+{
+"Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XS.gguf",
+"Sha256": "f101657357305a4ae00ab6d8b7f78d86f8f4582957d17e3cc51004a1e3db9e8f",
+"IsLFS": true,
+"CommittedDate": 1795961232
+},
+{
+"Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XXS.gguf",
+"Sha256": "4118ecd1d567a92be15b16fccfa7bc309a39d7d7ea90987d30c5d24157eded4b",
+"IsLFS": true,
+"CommittedDate": 1795961232
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_M.gguf",
-"Sha256": "b6ff3a767c0de910d5ce5b4516b504ab09f96af44e582555d879f8b50a6b2222",
+"Sha256": "8e5616503ae441447408ef5ccdff188645810754ecc830edc99184a72759600f",
 "IsLFS": true,
-"CommittedDate": 1788963573
+"CommittedDate": 1795961242
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_XS.gguf",
-"Sha256": "3403f8208e2fa2d990eee33dc1c735c346cb13bd3be3d0cebdee19df9d2b9447",
+"Sha256": "7c4097150fecfda9e681b5cf31750f130e981d2e928060ff7f711392aa8dea28",
 "IsLFS": true,
-"CommittedDate": 1788963575
+"CommittedDate": 1795961242
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_XXS.gguf",
-"Sha256": "a965a06ae504596cacb6e6e7d127a8ee576e25a41c05edf762e7a9346584cf45",
+"Sha256": "06e982d716949c2ea9f2ffc4387fa8832b596a9e721db5ffbfe71f068aa21750",
 "IsLFS": true,
-"CommittedDate": 1788963575
+"CommittedDate": 1795961272
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ4_NL.gguf",
-"Sha256": "d175577112c84419547ab9d70aba8d9c72a6bba025ab930e78051b4b09ab051b",
+"Sha256": "5b887cef2b28b85d0cd01b298ddff0964bec0bd254742c2c23bfde08a8f5198a",
 "IsLFS": true,
-"CommittedDate": 1788963576
+"CommittedDate": 1795961272
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ4_XS.gguf",
-"Sha256": "c6545a71401dd40d47cfc001b4fa37bfb2cbb15c1b2584293facc0b22494323b",
+"Sha256": "f8a8a9265501b77bf39fbf3fe0bc91bd32b36394c5dfce71e686923b2f981971",
 "IsLFS": true,
-"CommittedDate": 1788963594
+"CommittedDate": 1795961349
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q2_K.gguf",
-"Sha256": "84d3c7a0d0edd0b94bacb9f63cf9fd2efcc5cfb21d1f437ab6a3c0961c652a6c",
+"Sha256": "75c04a9da4a857673ccb57e95e843537058b604e2e00bbece664ed65177b1f02",
 "IsLFS": true,
-"CommittedDate": 1788963594
+"CommittedDate": 1795961349
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_L.gguf",
-"Sha256": "124139f31223bb9e9df782624b04d233cb75307f335ea6dea0a70adf14a0ac10",
+"Sha256": "7f7ad6c4e36be7d89934454fee09246056ba903078a8c33a1f0a6ce1fbc718d2",
 "IsLFS": true,
-"CommittedDate": 1788963610
+"CommittedDate": 1795961407
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_M.gguf",
-"Sha256": "30dffbd0b0d6784f9f896fc0e422c5f9f50cc43772de5eaa8c8b2faf16a87f78",
+"Sha256": "0cb270362657e68d760f41d2120cc69c91b828a8f572c2ab829a661bd3f4a6d4",
 "IsLFS": true,
-"CommittedDate": 1788963640
+"CommittedDate": 1795961407
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_S.gguf",
-"Sha256": "b83a6c04a8386ca09c343730e1a13a9fe4e911d0bcf65bb8f017a55311bb126f",
+"Sha256": "0fc167f2cb7cd71c6aa453250c2503dab37432abef9a0a2664e3c671da3b0f0e",
 "IsLFS": true,
-"CommittedDate": 1788963640
+"CommittedDate": 1795961501
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_XL.gguf",
-"Sha256": "203ab021736e674e774b555ac6b9dbfd1d63dc973aef31f32827c609414fa5f8",
+"Sha256": "9b10d9b4162c51e426d4c6717fd1282aed6edfcf4503d50f5272a925721f94e3",
 "IsLFS": true,
-"CommittedDate": 1788963849
+"CommittedDate": 1795961501
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_L.gguf",
-"Sha256": "ea20426e215a12a097fff06b5242e37fbef11540bbb63b1b95112bcb7a2d9bfa",
+"Sha256": "94a8fb88606e6a13331fdc62f3593a9e1448dd9670c869b9a60cc5787cb85bf0",
 "IsLFS": true,
-"CommittedDate": 1795876021
+"CommittedDate": 1795961675
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_M.gguf",
-"Sha256": "36f5eb604ecad210919cf541bb646e38403e114bee738b2f29bbed800dd3d0ba",
+"Sha256": "886cc7edac1e05aa6700d9a288d8f885cb8d5ddaa5d3c1827601dd289416ad9d",
 "IsLFS": true,
-"CommittedDate": 1795876039
+"CommittedDate": 1795961675
+},
+{
+"Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_S.gguf",
+"Sha256": "e60865cff71d23145bc0bd02e1eb47d179d67161e2c144a528b3dc7cb00206b2",
+"IsLFS": true,
+"CommittedDate": 1795961935
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_L.gguf",
-"Sha256": "2e8d3eb39f556b8c36f0ef0508d012a07008d54af0edc07ed5b7022c0ed8e08f",
+"Sha256": "df12841accb573de300850395a51cdb4618b4c1fecc021f045a72056be1fb66e",
 "IsLFS": true,
-"CommittedDate": 1788964146
+"CommittedDate": 1795961935
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_M.gguf",
-"Sha256": "b43a8ecfc066088812fccde6ceabda1c1612665ee48e093356f2d716d5047770",
+"Sha256": "dd941fae756666af33bd2fc4593a54b8698eb0b808c43052b5ff1f79fe646149",
 "IsLFS": true,
-"CommittedDate": 1795876116
+"CommittedDate": 1795961937
+},
+{
+"Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_S.gguf",
+"Sha256": "c4933a25588199e74d11886a11ee29883483ab22a5c3408e3022a48691c7dc90",
+"IsLFS": true,
+"CommittedDate": 1795961937
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K.gguf",
-"Sha256": "f7964fb683841fcae8f14ddfb32cfa74a334cb44de81a9f720ef4ec25f6987a3",
+"Sha256": "d680a376f8ce8098b542ce39a518870939c5af28341518feac62d4ad5a943469",
 "IsLFS": true,
-"CommittedDate": 1795876148
+"CommittedDate": 1795962193
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K_L.gguf",
-"Sha256": "b04b90f8c7029e8f595ef4b0f00904606efdc5327d87c6a67fe27a345454b3e5",
+"Sha256": "bc5c872ca5f7a4d11c7341c7f8c216d50812af36b868a99b84cef003841fc178",
 "IsLFS": true,
-"CommittedDate": 1788964233
+"CommittedDate": 1795962193
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q8_0.gguf",
-"Sha256": "9aeeb1af1c4eebc83999ba1bd684119387b98f64f8de6f5d1bf4a89dd5067d6b",
+"Sha256": "92bbf8122768fa3ce2f57eb6604b63272992bfdfcbdd93ec5b5b4496908f3965",
 "IsLFS": true,
-"CommittedDate": 1795876167
+"CommittedDate": 1795962418
 },
 {
 "Path": "imatrix-kfac-combined.gguf",

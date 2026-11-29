@@ -1,0 +1,3 @@
+repo: https://huggingface.co/JMingo/gemma-4-31B-it-uncensored-heretic-UD-GGUF
+main commit at snapshot: 246d3ab81c7f761041224a03069dfbdd9ee2cbfa
+snapshot taken: 2026-11-29T19:00:43Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/G4-MeroMero-26B-A4B-Heretic2-i1-GGUF
+main commit at snapshot: 43d315e5c2242f8ccb382bb7e86227b8956e9bef
+snapshot taken: 2026-11-29T19:00:41Z
