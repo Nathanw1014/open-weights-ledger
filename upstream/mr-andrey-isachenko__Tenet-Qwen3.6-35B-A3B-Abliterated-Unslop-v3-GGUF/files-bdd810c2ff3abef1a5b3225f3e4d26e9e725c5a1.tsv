@@ -1,0 +1,8 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-IQ3_M.gguf	16937381920	1fc5e2b08a3c4bc8500fb076a123f583bfe28416500bcb4302a561556e05c0b0	sha256
+Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-IQ4_XS.gguf	20298745792	9ccb23a716e224a71b8aa6888b8ca274d9e18b36cd5ff365e621d9607e4faee6	sha256
+Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-Q4_K_M.gguf	22340700096	f47e92153c4c59d05fad2f4fb3fe9a860d7cd78916a606b8169cf5a617830772	sha256
+Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-Q5_K_M.gguf	25802278848	57c57cba0ed2df4d33cc768941078f93c0dfea66273f53b9e487e52a32bd7ca3	sha256
+Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-Q6_K.gguf	29481222080	3c5ac7b5104f9bff60b0b7e338019dc69704f9a497eb916db142c97f603a6837	sha256
+Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-Q8_0.gguf	37802149824	01fbef151502434ab41af3bdbb44f159a2af2e4e180ca7381ead90502319ce2d	sha256
+mmproj-model-f16.gguf	899282976	5b9168a84a36f771ee2cd70f71dcc0c857937cf93fc29e695b468df14358fbc1	sha256

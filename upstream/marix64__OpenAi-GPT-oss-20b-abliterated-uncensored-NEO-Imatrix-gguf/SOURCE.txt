@@ -1,0 +1,3 @@
+repo: https://huggingface.co/marix64/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf
+main commit at snapshot: 116d8c23c3a4f5fe7606b0ccd02086af7f23761f
+snapshot taken: 2026-11-30T19:00:27Z

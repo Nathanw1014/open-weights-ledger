@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Ministral-3-14B-Instruct-2512-BF16-abliterated-i1-GGUF
+main commit at snapshot: 2900e9b4cf1d8bac60e0a599a2648e351738cd1f
+snapshot taken: 2026-11-30T19:00:29Z

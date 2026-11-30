@@ -1,0 +1,3 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Inkling-2-Mini-DFlash2-BF16.gguf	1002144224	38b16556c49acf391fd1b3e0fffd802b82f5e20c3a7fed9f95f45939fb75560d	sha256
+Inkling-2-Mini-DFlash2-Q4_K_M.gguf	300207584	cdc7f89ee6e257a3639ec2a2eec202931ad83ef5c757d7885f6f32b4173ed421	sha256

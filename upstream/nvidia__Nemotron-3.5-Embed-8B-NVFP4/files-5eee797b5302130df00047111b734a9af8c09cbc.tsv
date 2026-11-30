@@ -1,0 +1,3 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+model.safetensors	5493755280	ed6c040f88e7707efa71876d56f660ae51fad2936442b9423884991a3958e81f	sha256
+tokenizer.json	21525042	b78fc125e4896d169ab6683914ba1e9515eed36a65faffa2421d4cdb3061de02	sha256

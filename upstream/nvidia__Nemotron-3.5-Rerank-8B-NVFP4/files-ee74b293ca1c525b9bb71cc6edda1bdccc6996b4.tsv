@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+2_Dense/model.safetensors	16472	1f23e4ae4cfea87b7795b495ee67e9144bee64f4c6eed8a901d31dfd312cb218	sha256
+model.safetensors	5493774088	f3ecbdae63b14cd819f4387020e399cb5f5c065dfd2194d030e133b71cc77f6e	sha256
+tokenizer.json	17077723	541bd0794d6befaeb1c68899c51ee47ff082898ab3cd9f45b6a7edafb2d3757e	sha256
