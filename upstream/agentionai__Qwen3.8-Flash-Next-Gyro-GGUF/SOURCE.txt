@@ -1,3 +1,3 @@
 repo: https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF
-main commit at snapshot: 72bbf63b508cfefb60faa90cc4be523d4fd4b133
-snapshot taken: 2026-11-30T19:00:04Z
+main commit at snapshot: fb134ad6f72722f0830db6afd05e32d397ea68d1
+snapshot taken: 2026-12-01T18:58:30Z

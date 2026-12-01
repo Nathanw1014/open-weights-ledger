@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
-main commit at snapshot: 7c7f45c037d1f982820b76162576a1baee5155e4
-snapshot taken: 2026-11-30T19:00:20Z
+main commit at snapshot: 64f7f6d863abad9ab265063b27470429c701041e
+snapshot taken: 2026-12-01T18:58:47Z

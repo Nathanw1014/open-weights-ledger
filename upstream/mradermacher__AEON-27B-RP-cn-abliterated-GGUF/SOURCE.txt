@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/AEON-27B-RP-cn-abliterated-GGUF
+main commit at snapshot: 5b830e23cddbcd5d332d6596f0f6c8de7a563555
+snapshot taken: 2026-12-01T18:58:54Z

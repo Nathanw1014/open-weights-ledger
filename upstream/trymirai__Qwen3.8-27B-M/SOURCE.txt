@@ -1,3 +1,3 @@
 repo: https://huggingface.co/trymirai/Qwen3.8-27B-M
-main commit at snapshot: ce13af82979efc78554c1fc5296f4cc2aff8b47f
-snapshot taken: 2026-11-30T19:00:18Z
+main commit at snapshot: 6cd86117eb4210edb6c8f2d9e6d149298362bd3a
+snapshot taken: 2026-12-01T18:58:40Z

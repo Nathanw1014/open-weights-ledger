@@ -1,3 +1,3 @@
 repo: https://huggingface.co/FastFlowLM/GPT-OSS-20B-NPU2
-main commit at snapshot: 570a983d6af066e556b49038493e507158bc8300
-snapshot taken: 2026-11-28T18:46:21Z
+main commit at snapshot: a933b47efd637f2e84375d8af27283faa1b0aae6
+snapshot taken: 2026-12-01T18:58:31Z
