@@ -1,8 +1,8 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
-Qwen3.8-27B-Uncensored-Cyber-Q4_K_M.gguf	18973870784	9ea57a2c912934bc39369b8988cf7f9b267f1a4d13d3cb6af38310c212986b98	sha256
-Qwen3.8-27B-Uncensored-Cyber-Q5_K_M.gguf	21271890624	3ff3583492c1c087cdba1714efd3413c5c12760f524643680e3649333423a972	sha256
-Qwen3.8-27B-Uncensored-Cyber-Q6_K.gguf	23713536704	3ae736100682f2b8dd2cd1c3cb463172ec6fb9bcc9e4a44ec929612005281463	sha256
-Qwen3.8-27B-Uncensored-Cyber-Q8_0.gguf	28595763904	48b2cbdc7b7714ac0b6d3b514cf4ebff49787c47a410fd22ff1230ae5a256c7f	sha256
+Qwen3.8-27B-Uncensored-Cyber-Q4_K_M.gguf	18973870912	60b10e2f663ed80a6f5dbc7e0f8f8e49d261db1770b90cf26dda5219b43f1daa	sha256
+Qwen3.8-27B-Uncensored-Cyber-Q5_K_M.gguf	21271890752	3bfee3baddcf6dfe0ecbf357a8e8288c079004d70b3bef4fbcd31ca4d1fd0cec	sha256
+Qwen3.8-27B-Uncensored-Cyber-Q6_K.gguf	23713536832	44c4812ea4c882330b91c8c47bed58d8520f085784de1b5a5df17fd466eb83ce	sha256
+Qwen3.8-27B-Uncensored-Cyber-Q8_0.gguf	28595764032	8ddf869874b09adc88576a6ad07621964cd18524a68bb373eb1523bbabbe1273	sha256
 mmproj-Qwen3.8-27B-Uncensored-Cyber-BF16.gguf	931146272	560b365631576403a0a8be887ddeb0109309148cbc60785355da07d6dd17b4cb	sha256
 mmproj-Qwen3.8-27B-Uncensored-Cyber-Q8_0.gguf	629247392	a44e6b11a6eb9b2c9a1e91c08cdc870e657c956cf8d490c1894b2c4528bedf6f	sha256
 mtp-Qwen3.8-27B-Uncensored-Cyber-BF16.gguf	5946010240	6cabeb2c72ea99fd9d9879c4a72e040904783b2a8f2490e63eba8ba7f96afab6	sha256

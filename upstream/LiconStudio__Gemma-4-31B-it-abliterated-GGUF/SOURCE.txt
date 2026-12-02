@@ -1,0 +1,3 @@
+repo: https://huggingface.co/LiconStudio/Gemma-4-31B-it-abliterated-GGUF
+main commit at snapshot: 170e3717272e475d3442a2db455ee962b112f42a
+snapshot taken: 2026-12-02T18:43:44Z

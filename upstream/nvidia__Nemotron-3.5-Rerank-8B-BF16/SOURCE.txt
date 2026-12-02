@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16
-main commit at snapshot: a9fe147be7a1114faf3df1f5e700e798420d06aa
-snapshot taken: 2026-11-26T18:58:51Z
+main commit at snapshot: e2684c329fd107cdab06804bca918286de4722e8
+snapshot taken: 2026-12-02T18:43:35Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/philbert440/Qwen3.8-27B-Uncensored-Cyber-GGUF
-main commit at snapshot: b2dc3ee9a0216898684d8d0607009626662724d4
-snapshot taken: 2026-11-13T14:09:06Z
+main commit at snapshot: 52bdd5ab4e9ba97ca8238436919764c093c51299
+snapshot taken: 2026-12-02T18:43:50Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/unsloth/flint-v1.1-GGUF
+main commit at snapshot: 3a53d35c54c9cc25c24d535df4d262e10ab04b33
+snapshot taken: 2026-12-02T18:43:32Z
