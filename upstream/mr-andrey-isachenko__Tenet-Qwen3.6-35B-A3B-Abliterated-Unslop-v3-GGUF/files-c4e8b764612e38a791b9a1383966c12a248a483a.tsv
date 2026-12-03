@@ -1,4 +1,5 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
+Loom/Tenet-Qwen3.6-35B-A3B-Loom-Q4_K_M.gguf	20542733856	efdd72048d1f526a11c62af1df8a1e1dd4c34ffcd5add543de018fa55d3f8f8d	sha256
 Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-IQ3_M.gguf	16937381920	1fc5e2b08a3c4bc8500fb076a123f583bfe28416500bcb4302a561556e05c0b0	sha256
 Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-IQ4_XS.gguf	20298745792	9ccb23a716e224a71b8aa6888b8ca274d9e18b36cd5ff365e621d9607e4faee6	sha256
 Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-Q4_K_M.gguf	22340700096	f47e92153c4c59d05fad2f4fb3fe9a860d7cd78916a606b8169cf5a617830772	sha256

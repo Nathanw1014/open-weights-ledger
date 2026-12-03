@@ -1,0 +1,8 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen3.8-Flash-Next-V2-zh-k192-IQ3_S.gguf	56587322752	cecef84c81cfae29434a4831a5b8f0531f23da93a2d5c31e59dad927b17bf0bf	sha256
+Qwen3.8-Flash-Next-V2-zh-k192-IQ4_XS.gguf	59143226752	d4a469c1c2761feba31361db152c6cecfe3ad77e3606717f3fafbed5d0971fb1	sha256
+Qwen3.8-Flash-Next-V2-zh-k256-IQ3_S.gguf	63945704832	4f70f0b862f0c5cd8ca2e626da43092da9c91f2c783b0115ff4a4e44376b39ef	sha256
+Qwen3.8-Flash-Next-V2-zh-k256-IQ4_XS.gguf	67353576832	e63b1ca97e96bb4b5dbf0b721e694be72a3c2fe9ae1dfae97df35ba51441953d	sha256
+expert-profile-zh-k192.bin	73752	74ac96907c7b5598b3f80efd3812828d5135df598513bd9ee2e81fad70a42445	sha256
+expert-profile-zh-k256.bin	98328	51b21f3578c7f0beb6f521e055f0b72c9fb81d2050f40f5cd1cc26fc9e4d985d	sha256
+mmproj-Qwen3.8-Flash-Next-BF16.gguf	907542944	2e788f8c511d8093c7b43cb87b2fd7e14228340318057f8fb20c86df2efe2355	sha256

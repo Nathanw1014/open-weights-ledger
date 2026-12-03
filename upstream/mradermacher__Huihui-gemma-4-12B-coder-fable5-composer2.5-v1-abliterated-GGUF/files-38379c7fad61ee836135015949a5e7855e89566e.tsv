@@ -1,0 +1,14 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.IQ4_XS.gguf	6690551648	96dd9825be79572f5040218ae81507e4960c2d67a05fb2e89cbe546e8c732701	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q2_K.gguf	4830148448	041359e4e9d639a9a2f8fb021ffd9db3da2331b374eca3f0e835d034442a3dca	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q3_K_L.gguf	6566319968	3bf91b8cd1550e4a0dca90d98643fdfa9726c7229955cbe4bef74f2c3343443e	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q3_K_M.gguf	6087087968	cbcb4cedd78cde55a4d981e600f8c0151ee8171af2209ba257d5ac6fd2f9f591	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q3_K_S.gguf	5528229728	7fde6e69e376f76a68c7ca098da9c4aa5d1b43afb29fb9ae25296f4b7f347593	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q4_K_M.gguf	7381383008	8cecd45f3f353f6d799ca5104533e8bd39944679712e6ca119d5697efc14d552	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q4_K_S.gguf	7024047968	c214a47dfdd46bc31a13d6fddc29cba411ff63a4f4c6d85cc07a19c0aea0b4c2	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q5_K_M.gguf	8547268448	11ceb2eb1d34328b10517e2750cc659a571675d90a5256137562ae3f0520e839	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q5_K_S.gguf	8338372448	72cb332cd90c04da1b4595a52ddf5318bc5f6faa279023fe461322f09376d6cb	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q6_K.gguf	9786021728	a67a60f78a95b0b1ee8cf6f5f8529eb6043fb695a514eac8cf9b7bdbb904098f	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.Q8_0.gguf	12669646688	5b9d41909f46f8559ba7ff0782da46d709ae2b5d351f0d4319e3242e682561e5	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.mmproj-Q8_0.gguf	158988000	07b9fa70521d2ee4868ec5e18a08505c11d38fdf5e0bf962dd83bd45f798cf1e	sha256
+Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.mmproj-f16.gguf	122031840	7d2ef1dd9eb43360343ace6cdc305290cc9e4d4168cec93cdcde6a352896ed47	sha256

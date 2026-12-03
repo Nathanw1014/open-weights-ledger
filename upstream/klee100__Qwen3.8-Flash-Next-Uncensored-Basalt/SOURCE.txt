@@ -1,0 +1,3 @@
+repo: https://huggingface.co/klee100/Qwen3.8-Flash-Next-Uncensored-Basalt
+main commit at snapshot: 946f814d5e4152433186af4aacb3ad4d497691f4
+snapshot taken: 2026-12-03T18:52:59Z

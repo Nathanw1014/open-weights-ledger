@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Cdfee/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+main commit at snapshot: e459dc4070bf9033f774af8539ca042eae70f889
+snapshot taken: 2026-12-03T18:52:36Z

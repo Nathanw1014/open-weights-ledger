@@ -1,0 +1,15 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+BF16/Laguna-S-2.1-Uncensored-Heretic-BF16.gguf-00001-of-00002.gguf	198658021056	ae8e4e8e62c939b36377d85547b0df114921fb856793421adefe8d6293b90ba1	sha256
+BF16/Laguna-S-2.1-Uncensored-Heretic-BF16.gguf-00002-of-00002.gguf	36544242048	76410bf6d9a0b29be8166f3f5849a99de9e88212e359dad5f63e6480700453ee	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q2_K.gguf	49207949440	1dcf82eaded6a1e9a652c691905c5839ceceb0717b66dfdb3e6bdd06a5084c8a	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q3_K_L.gguf	66761111680	0c3ed14c32c1c18bec2b9146538766fef8ece5d44d656ddb2ee74605689f2a1e	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q3_K_M.gguf	62331926656	5aa1d4aaebc9024561cc1a00f28ebc4dd03850acfd9df60fb5235fa79689787e	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q3_K_S.gguf	56896108672	39dffcc8c9881d5940a88537f4a4a7a48f12371859d9e274ca2a33c1bdf674f1	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q4_K_M.gguf	73033103232	0ab4f849bce1da1d80231b49da98c6d94872c0949426abd956faeba44c479fff	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q4_K_S.gguf	72687663232	29ad54c047f41567f2d7a4d1652480d5b2430cbe81222dc7d33e86ac4eebcd71	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q5_K_M.gguf	84911372160	d2118cd069259a72ee234d01aa62efbeb6186db511876577ef7b9d2f7eab19f1	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q5_K_S.gguf	86277208192	0a30a703e359abc54abd3d7ed51ba11cff917e9e2e16b57d3af0e8a3029a2adf	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q6_K.gguf	97532032896	3c8021bfe8868a5213c7f2303057b410b39885df7138d80ac346c8514935d5a2	sha256
+Laguna-S-2.1-Uncensored-Heretic-Q8_0.gguf	128750827392	77fc7d7fc419e5e63fa62946fac120a33b888e5a1db1e889246ea7fa078c8cf8	sha256
+Laguna-S-2.1-Uncensored-Heretic-mmproj-BF16.gguf	912263136	4b26f6f1fd0c31d696f5bf5a9a8d429918a2cc5ea641dec08543bf7ed69b7986	sha256
+Laguna-S-2.1-Uncensored-Heretic-mmproj-F16.gguf	908724192	f7338385736f18dc1d4a03284c67f124826aa08e57b2c7f84d70ac57ed71840a	sha256

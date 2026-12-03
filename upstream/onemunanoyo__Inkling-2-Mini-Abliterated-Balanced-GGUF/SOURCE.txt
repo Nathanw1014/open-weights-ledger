@@ -1,0 +1,3 @@
+repo: https://huggingface.co/onemunanoyo/Inkling-2-Mini-Abliterated-Balanced-GGUF
+main commit at snapshot: 942b7e7aa5e144c4be9fd7cf52350e2eaaa5c35e
+snapshot taken: 2026-12-03T18:52:44Z

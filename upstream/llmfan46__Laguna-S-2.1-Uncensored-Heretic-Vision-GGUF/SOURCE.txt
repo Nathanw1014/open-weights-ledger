@@ -1,0 +1,3 @@
+repo: https://huggingface.co/llmfan46/Laguna-S-2.1-Uncensored-Heretic-Vision-GGUF
+main commit at snapshot: 6da06167389ddcc6ff9a21c738cead953a59aaab
+snapshot taken: 2026-12-03T18:52:51Z

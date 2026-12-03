@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Forgotten-Abomination-36B-v4.1-ultra-uncensored-heretic-i1-GGUF
+main commit at snapshot: 88190071e7815e2483d100c055081e6f83804bae
+snapshot taken: 2026-12-03T18:52:52Z

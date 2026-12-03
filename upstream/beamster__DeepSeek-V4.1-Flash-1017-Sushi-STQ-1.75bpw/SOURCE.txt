@@ -1,3 +1,3 @@
 repo: https://huggingface.co/beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw
-main commit at snapshot: 89630812557263bb7a7582fb1f30455573511155
-snapshot taken: 2026-11-15T02:28:08Z
+main commit at snapshot: 91f4293c6c2c365f212d2f1f74265d7a420d5223
+snapshot taken: 2026-12-03T18:52:18Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF
+main commit at snapshot: 38379c7fad61ee836135015949a5e7855e89566e
+snapshot taken: 2026-12-03T18:52:47Z

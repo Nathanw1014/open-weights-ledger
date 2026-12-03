@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwen2.5-7b-Instruct-Obliterated-Improved-i1-GGUF
+main commit at snapshot: f2155abd461915dd1963835acc18c1ec1eb82dcd
+snapshot taken: 2026-12-03T18:52:48Z
