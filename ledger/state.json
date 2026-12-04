@@ -401,7 +401,7 @@
 },
 "AIFunOver/SmolLM2-360M-Instruct-openvino-fp16": {
 "abl": false,
-"downloads": 109,
+"downloads": 110,
 "family": "SmolLM",
 "pinned": true,
 "sha": "2af4c2568f55901fc19b320b13ef3c596235218d",
@@ -1416,7 +1416,7 @@
 },
 "DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B-GGUF": {
 "abl": true,
-"downloads": 10349,
+"downloads": 10422,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -2269,7 +2269,7 @@
 },
 "HuggingFaceH4/zephyr-7b-alpha": {
 "abl": false,
-"downloads": 8361,
+"downloads": 8196,
 "family": "Other",
 "pinned": true,
 "sha": "014792bbb59d04ced3b5a9b8b4dfc926655d958f",
@@ -2278,7 +2278,7 @@
 },
 "HuggingFaceTB/SmolLM2-1.7B-Instruct": {
 "abl": false,
-"downloads": 212586,
+"downloads": 210645,
 "family": "SmolLM",
 "pinned": true,
 "sha": "31b70e2e869a7173562077fd711b654946d38674",
@@ -2287,7 +2287,7 @@
 },
 "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 13741,
+"downloads": 14397,
 "family": "SmolLM",
 "pinned": true,
 "sha": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
@@ -2296,7 +2296,7 @@
 },
 "HuggingFaceTB/SmolLM2-135M-Instruct": {
 "abl": false,
-"downloads": 821453,
+"downloads": 835355,
 "family": "SmolLM",
 "pinned": true,
 "sha": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
@@ -2305,7 +2305,7 @@
 },
 "HuggingFaceTB/SmolLM2-360M-Instruct": {
 "abl": false,
-"downloads": 227517,
+"downloads": 226124,
 "family": "SmolLM",
 "pinned": true,
 "sha": "a10cc1512eabd3dde888204e902eca88bddb4951",
@@ -2314,7 +2314,7 @@
 },
 "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF": {
 "abl": false,
-"downloads": 17701,
+"downloads": 17652,
 "family": "SmolLM",
 "pinned": true,
 "sha": "593b5a2e04c8f3e4ee880263f93e0bd2901ad47f",
@@ -2787,6 +2787,17 @@
 "snapshot": "2026-11-15T02:23:44Z",
 "status": 200
 },
+"Jerome-Dej/Caveling-2-Mini-Gufo-GGUF": {
+"abl": false,
+"downloads": 0,
+"family": "Other",
+"label": "Gufo",
+"pinned": false,
+"sha": "9fb91f316b9dd736a514019cc42f5c4bb6a5dbfb",
+"snapshot": "2026-12-04T18:55:57Z",
+"status": 200,
+"via": "search:gufo top:30 label:Gufo"
+},
 "JigSawPT/DeepSeek-V4.1-Flash-DSpark-GGUF": {
 "abl": false,
 "downloads": 679,
@@ -3234,7 +3245,7 @@
 },
 "MaziyarPanahi/Mistral-7B-Instruct-v0.3-GGUF": {
 "abl": false,
-"downloads": 98198,
+"downloads": 99157,
 "family": "Mistral",
 "pinned": true,
 "sha": "ce89f595755a4bf2e2e05d155cc43cb847c78978",
@@ -3243,7 +3254,7 @@
 },
 "MaziyarPanahi/Mistral-7B-v0.1-GGUF": {
 "abl": false,
-"downloads": 648,
+"downloads": 612,
 "family": "Mistral",
 "pinned": true,
 "sha": "4b85242ce137d0835f77bf48f32d1f93494c402b",
@@ -3783,7 +3794,7 @@
 },
 "QuantFactory/Llama-3.2-3B-Instruct-abliterated-GGUF": {
 "abl": true,
-"downloads": 11078,
+"downloads": 11570,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -3794,7 +3805,7 @@
 },
 "QuantFactory/Qwen2.5-7B-Instruct-abliterated-v2-GGUF": {
 "abl": true,
-"downloads": 30138,
+"downloads": 28858,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -3805,7 +3816,7 @@
 },
 "QuantFactory/SmolLM2-135M-GGUF": {
 "abl": false,
-"downloads": 14594,
+"downloads": 15923,
 "family": "SmolLM",
 "pinned": true,
 "sha": "d948db3614be18259a175aafd7689a70f1cb4e2f",
@@ -3814,7 +3825,7 @@
 },
 "QuantFactory/SmolLM2-135M-Instruct-GGUF": {
 "abl": false,
-"downloads": 5618,
+"downloads": 5858,
 "family": "SmolLM",
 "pinned": true,
 "sha": "476854d00ede130660aba430d15f9347ad2e7d0e",
@@ -3823,7 +3834,7 @@
 },
 "QuantFactory/SmolLM2-360M-GGUF": {
 "abl": false,
-"downloads": 7924,
+"downloads": 8094,
 "family": "SmolLM",
 "pinned": true,
 "sha": "38cd16bc62ab1b1f0d320be8b518ac2fd80faa88",
@@ -3832,7 +3843,7 @@
 },
 "QuantFactory/gpt2-GGUF": {
 "abl": false,
-"downloads": 2248,
+"downloads": 2281,
 "family": "Other",
 "pinned": true,
 "sha": "7eae6f079f0164bff66b86eea5159f7a368f9381",
@@ -3896,7 +3907,7 @@
 },
 "Qwen/CodeQwen1.5-7B": {
 "abl": false,
-"downloads": 968,
+"downloads": 958,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -3907,7 +3918,7 @@
 },
 "Qwen/CodeQwen1.5-7B-AWQ": {
 "abl": false,
-"downloads": 217,
+"downloads": 214,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -3918,7 +3929,7 @@
 },
 "Qwen/CodeQwen1.5-7B-Chat": {
 "abl": false,
-"downloads": 5562,
+"downloads": 5325,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -3929,7 +3940,7 @@
 },
 "Qwen/CodeQwen1.5-7B-Chat-AWQ": {
 "abl": false,
-"downloads": 230,
+"downloads": 228,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -3940,7 +3951,7 @@
 },
 "Qwen/CodeQwen1.5-7B-Chat-GGUF": {
 "abl": false,
-"downloads": 1893,
+"downloads": 1679,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4006,7 +4017,7 @@
 },
 "Qwen/Qwen-14B": {
 "abl": false,
-"downloads": 3615,
+"downloads": 3653,
 "family": "Qwen14",
 "label": "",
 "pinned": false,
@@ -4017,7 +4028,7 @@
 },
 "Qwen/Qwen-14B-Chat": {
 "abl": false,
-"downloads": 5035,
+"downloads": 5028,
 "family": "Qwen14",
 "label": "",
 "pinned": false,
@@ -4028,7 +4039,7 @@
 },
 "Qwen/Qwen-14B-Chat-Int4": {
 "abl": false,
-"downloads": 750,
+"downloads": 740,
 "family": "Qwen14",
 "label": "",
 "pinned": false,
@@ -4039,7 +4050,7 @@
 },
 "Qwen/Qwen-14B-Chat-Int8": {
 "abl": false,
-"downloads": 652,
+"downloads": 644,
 "family": "Qwen14",
 "label": "",
 "pinned": false,
@@ -4050,7 +4061,7 @@
 },
 "Qwen/Qwen-1_8B": {
 "abl": false,
-"downloads": 1862,
+"downloads": 1857,
 "family": "Qwen1",
 "label": "",
 "pinned": false,
@@ -4061,7 +4072,7 @@
 },
 "Qwen/Qwen-1_8B-Chat-Int4": {
 "abl": false,
-"downloads": 756,
+"downloads": 746,
 "family": "Qwen1",
 "label": "",
 "pinned": false,
@@ -4072,7 +4083,7 @@
 },
 "Qwen/Qwen-1_8B-Chat-Int8": {
 "abl": false,
-"downloads": 671,
+"downloads": 665,
 "family": "Qwen1",
 "label": "",
 "pinned": false,
@@ -4083,7 +4094,7 @@
 },
 "Qwen/Qwen-72B": {
 "abl": false,
-"downloads": 1969,
+"downloads": 1967,
 "family": "Qwen72",
 "label": "",
 "pinned": false,
@@ -4094,7 +4105,7 @@
 },
 "Qwen/Qwen-72B-Chat": {
 "abl": false,
-"downloads": 964,
+"downloads": 947,
 "family": "Qwen72",
 "label": "",
 "pinned": false,
@@ -4105,7 +4116,7 @@
 },
 "Qwen/Qwen-72B-Chat-Int4": {
 "abl": false,
-"downloads": 722,
+"downloads": 714,
 "family": "Qwen72",
 "label": "",
 "pinned": false,
@@ -4116,7 +4127,7 @@
 },
 "Qwen/Qwen-72B-Chat-Int8": {
 "abl": false,
-"downloads": 274,
+"downloads": 264,
 "family": "Qwen72",
 "label": "",
 "pinned": false,
@@ -4127,7 +4138,7 @@
 },
 "Qwen/Qwen-7B": {
 "abl": false,
-"downloads": 35245,
+"downloads": 34257,
 "family": "Qwen7",
 "label": "",
 "pinned": false,
@@ -4138,7 +4149,7 @@
 },
 "Qwen/Qwen-7B-Chat": {
 "abl": false,
-"downloads": 62183,
+"downloads": 61786,
 "family": "Qwen7",
 "label": "",
 "pinned": false,
@@ -4149,7 +4160,7 @@
 },
 "Qwen/Qwen-7B-Chat-Int4": {
 "abl": false,
-"downloads": 1008,
+"downloads": 998,
 "family": "Qwen7",
 "label": "",
 "pinned": false,
@@ -4160,7 +4171,7 @@
 },
 "Qwen/Qwen-7B-Chat-Int8": {
 "abl": false,
-"downloads": 686,
+"downloads": 677,
 "family": "Qwen7",
 "label": "",
 "pinned": false,
@@ -4193,7 +4204,7 @@
 },
 "Qwen/Qwen-Audio-Chat": {
 "abl": false,
-"downloads": 1474,
+"downloads": 1503,
 "family": "Qwen (other)",
 "label": "",
 "pinned": false,
@@ -4336,7 +4347,7 @@
 },
 "Qwen/Qwen-VL": {
 "abl": false,
-"downloads": 11656,
+"downloads": 11885,
 "family": "Qwen (other)",
 "label": "",
 "pinned": false,
@@ -4347,7 +4358,7 @@
 },
 "Qwen/Qwen-VL-Chat": {
 "abl": false,
-"downloads": 17644,
+"downloads": 17592,
 "family": "Qwen (other)",
 "label": "",
 "pinned": false,
@@ -4358,7 +4369,7 @@
 },
 "Qwen/Qwen-VL-Chat-Int4": {
 "abl": false,
-"downloads": 843,
+"downloads": 830,
 "family": "Qwen (other)",
 "label": "",
 "pinned": false,
@@ -4380,7 +4391,7 @@
 },
 "Qwen/Qwen1.5-0.5B": {
 "abl": false,
-"downloads": 39667,
+"downloads": 38319,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4391,7 +4402,7 @@
 },
 "Qwen/Qwen1.5-0.5B-Chat": {
 "abl": false,
-"downloads": 43132,
+"downloads": 41703,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4402,7 +4413,7 @@
 },
 "Qwen/Qwen1.5-0.5B-Chat-AWQ": {
 "abl": false,
-"downloads": 252,
+"downloads": 248,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4413,7 +4424,7 @@
 },
 "Qwen/Qwen1.5-0.5B-Chat-GGUF": {
 "abl": false,
-"downloads": 12271,
+"downloads": 12829,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4424,7 +4435,7 @@
 },
 "Qwen/Qwen1.5-0.5B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 1360,
+"downloads": 1363,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4435,7 +4446,7 @@
 },
 "Qwen/Qwen1.5-0.5B-Chat-GPTQ-Int8": {
 "abl": false,
-"downloads": 252,
+"downloads": 247,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4446,7 +4457,7 @@
 },
 "Qwen/Qwen1.5-1.8B": {
 "abl": false,
-"downloads": 17673,
+"downloads": 15751,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4457,7 +4468,7 @@
 },
 "Qwen/Qwen1.5-1.8B-Chat": {
 "abl": false,
-"downloads": 106479,
+"downloads": 105925,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4468,7 +4479,7 @@
 },
 "Qwen/Qwen1.5-1.8B-Chat-AWQ": {
 "abl": false,
-"downloads": 257,
+"downloads": 254,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4479,7 +4490,7 @@
 },
 "Qwen/Qwen1.5-1.8B-Chat-GGUF": {
 "abl": false,
-"downloads": 1910,
+"downloads": 1745,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4490,7 +4501,7 @@
 },
 "Qwen/Qwen1.5-1.8B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 694,
+"downloads": 690,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4501,7 +4512,7 @@
 },
 "Qwen/Qwen1.5-1.8B-Chat-GPTQ-Int8": {
 "abl": false,
-"downloads": 262,
+"downloads": 258,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4512,7 +4523,7 @@
 },
 "Qwen/Qwen1.5-110B": {
 "abl": false,
-"downloads": 1682,
+"downloads": 1686,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4523,7 +4534,7 @@
 },
 "Qwen/Qwen1.5-110B-Chat": {
 "abl": false,
-"downloads": 2559,
+"downloads": 2550,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4534,7 +4545,7 @@
 },
 "Qwen/Qwen1.5-110B-Chat-AWQ": {
 "abl": false,
-"downloads": 224,
+"downloads": 218,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4545,7 +4556,7 @@
 },
 "Qwen/Qwen1.5-110B-Chat-GGUF": {
 "abl": false,
-"downloads": 118,
+"downloads": 97,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4556,7 +4567,7 @@
 },
 "Qwen/Qwen1.5-110B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 292,
+"downloads": 291,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4567,7 +4578,7 @@
 },
 "Qwen/Qwen1.5-14B": {
 "abl": false,
-"downloads": 11750,
+"downloads": 11843,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4578,7 +4589,7 @@
 },
 "Qwen/Qwen1.5-14B-Chat": {
 "abl": false,
-"downloads": 11904,
+"downloads": 11949,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4589,7 +4600,7 @@
 },
 "Qwen/Qwen1.5-14B-Chat-AWQ": {
 "abl": false,
-"downloads": 609,
+"downloads": 605,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4600,7 +4611,7 @@
 },
 "Qwen/Qwen1.5-14B-Chat-GGUF": {
 "abl": false,
-"downloads": 904,
+"downloads": 706,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4611,7 +4622,7 @@
 },
 "Qwen/Qwen1.5-14B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 345,
+"downloads": 344,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4622,7 +4633,7 @@
 },
 "Qwen/Qwen1.5-14B-Chat-GPTQ-Int8": {
 "abl": false,
-"downloads": 247,
+"downloads": 243,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4633,7 +4644,7 @@
 },
 "Qwen/Qwen1.5-32B": {
 "abl": false,
-"downloads": 11589,
+"downloads": 11618,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4644,7 +4655,7 @@
 },
 "Qwen/Qwen1.5-32B-Chat": {
 "abl": false,
-"downloads": 13531,
+"downloads": 13533,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4655,7 +4666,7 @@
 },
 "Qwen/Qwen1.5-32B-Chat-AWQ": {
 "abl": false,
-"downloads": 227,
+"downloads": 224,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4666,7 +4677,7 @@
 },
 "Qwen/Qwen1.5-32B-Chat-GGUF": {
 "abl": false,
-"downloads": 873,
+"downloads": 685,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4677,7 +4688,7 @@
 },
 "Qwen/Qwen1.5-32B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 1119,
+"downloads": 1111,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4688,7 +4699,7 @@
 },
 "Qwen/Qwen1.5-4B": {
 "abl": false,
-"downloads": 10804,
+"downloads": 10853,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4699,7 +4710,7 @@
 },
 "Qwen/Qwen1.5-4B-Chat": {
 "abl": false,
-"downloads": 15674,
+"downloads": 15396,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4710,7 +4721,7 @@
 },
 "Qwen/Qwen1.5-4B-Chat-AWQ": {
 "abl": false,
-"downloads": 893,
+"downloads": 870,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4721,7 +4732,7 @@
 },
 "Qwen/Qwen1.5-4B-Chat-GGUF": {
 "abl": false,
-"downloads": 1229,
+"downloads": 1040,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4732,7 +4743,7 @@
 },
 "Qwen/Qwen1.5-4B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 694,
+"downloads": 692,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4743,7 +4754,7 @@
 },
 "Qwen/Qwen1.5-4B-Chat-GPTQ-Int8": {
 "abl": false,
-"downloads": 295,
+"downloads": 293,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4754,7 +4765,7 @@
 },
 "Qwen/Qwen1.5-72B": {
 "abl": false,
-"downloads": 11780,
+"downloads": 11848,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4765,7 +4776,7 @@
 },
 "Qwen/Qwen1.5-72B-Chat": {
 "abl": false,
-"downloads": 11418,
+"downloads": 11464,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4776,7 +4787,7 @@
 },
 "Qwen/Qwen1.5-72B-Chat-AWQ": {
 "abl": false,
-"downloads": 241,
+"downloads": 235,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4787,7 +4798,7 @@
 },
 "Qwen/Qwen1.5-72B-Chat-GGUF": {
 "abl": false,
-"downloads": 418,
+"downloads": 410,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4798,7 +4809,7 @@
 },
 "Qwen/Qwen1.5-72B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 1151,
+"downloads": 1143,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4809,7 +4820,7 @@
 },
 "Qwen/Qwen1.5-72B-Chat-GPTQ-Int8": {
 "abl": false,
-"downloads": 243,
+"downloads": 238,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4820,7 +4831,7 @@
 },
 "Qwen/Qwen1.5-7B": {
 "abl": false,
-"downloads": 97049,
+"downloads": 97209,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4831,7 +4842,7 @@
 },
 "Qwen/Qwen1.5-7B-Chat": {
 "abl": false,
-"downloads": 11477,
+"downloads": 11464,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4842,7 +4853,7 @@
 },
 "Qwen/Qwen1.5-7B-Chat-AWQ": {
 "abl": false,
-"downloads": 237,
+"downloads": 234,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4853,7 +4864,7 @@
 },
 "Qwen/Qwen1.5-7B-Chat-GGUF": {
 "abl": false,
-"downloads": 1019,
+"downloads": 828,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4864,7 +4875,7 @@
 },
 "Qwen/Qwen1.5-7B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 1308,
+"downloads": 1305,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4875,7 +4886,7 @@
 },
 "Qwen/Qwen1.5-7B-Chat-GPTQ-Int8": {
 "abl": false,
-"downloads": 268,
+"downloads": 264,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4886,7 +4897,7 @@
 },
 "Qwen/Qwen1.5-MoE-A2.7B": {
 "abl": false,
-"downloads": 40105,
+"downloads": 40365,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4897,7 +4908,7 @@
 },
 "Qwen/Qwen1.5-MoE-A2.7B-Chat": {
 "abl": false,
-"downloads": 20628,
+"downloads": 20395,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4908,7 +4919,7 @@
 },
 "Qwen/Qwen1.5-MoE-A2.7B-Chat-GPTQ-Int4": {
 "abl": false,
-"downloads": 1561,
+"downloads": 1433,
 "family": "Qwen1.5",
 "label": "",
 "pinned": false,
@@ -4919,7 +4930,7 @@
 },
 "Qwen/Qwen2-0.5B": {
 "abl": false,
-"downloads": 147579,
+"downloads": 148819,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -4930,7 +4941,7 @@
 },
 "Qwen/Qwen2-0.5B-Instruct": {
 "abl": false,
-"downloads": 187016,
+"downloads": 183573,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -4952,7 +4963,7 @@
 },
 "Qwen/Qwen2-0.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 15730,
+"downloads": 15603,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -4963,7 +4974,7 @@
 },
 "Qwen/Qwen2-0.5B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 779,
+"downloads": 778,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -4974,7 +4985,7 @@
 },
 "Qwen/Qwen2-0.5B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 314,
+"downloads": 311,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -4985,7 +4996,7 @@
 },
 "Qwen/Qwen2-0.5B-Instruct-MLX": {
 "abl": false,
-"downloads": 1346,
+"downloads": 1335,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -4996,7 +5007,7 @@
 },
 "Qwen/Qwen2-1.5B": {
 "abl": false,
-"downloads": 93498,
+"downloads": 91612,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5007,7 +5018,7 @@
 },
 "Qwen/Qwen2-1.5B-Instruct": {
 "abl": false,
-"downloads": 71131,
+"downloads": 71593,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5018,7 +5029,7 @@
 },
 "Qwen/Qwen2-1.5B-Instruct-AWQ": {
 "abl": false,
-"downloads": 1397,
+"downloads": 1402,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5029,7 +5040,7 @@
 },
 "Qwen/Qwen2-1.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 15848,
+"downloads": 15427,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5040,7 +5051,7 @@
 },
 "Qwen/Qwen2-1.5B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 1233,
+"downloads": 1249,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5051,7 +5062,7 @@
 },
 "Qwen/Qwen2-1.5B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 316,
+"downloads": 319,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5062,7 +5073,7 @@
 },
 "Qwen/Qwen2-1.5B-Instruct-MLX": {
 "abl": false,
-"downloads": 305,
+"downloads": 306,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5073,7 +5084,7 @@
 },
 "Qwen/Qwen2-57B-A14B": {
 "abl": false,
-"downloads": 13786,
+"downloads": 13834,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5084,7 +5095,7 @@
 },
 "Qwen/Qwen2-57B-A14B-Instruct": {
 "abl": false,
-"downloads": 14631,
+"downloads": 14647,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5095,7 +5106,7 @@
 },
 "Qwen/Qwen2-57B-A14B-Instruct-GGUF": {
 "abl": false,
-"downloads": 22173,
+"downloads": 21921,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5106,7 +5117,7 @@
 },
 "Qwen/Qwen2-57B-A14B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 730,
+"downloads": 726,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5117,7 +5128,7 @@
 },
 "Qwen/Qwen2-72B": {
 "abl": false,
-"downloads": 14118,
+"downloads": 14192,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5128,7 +5139,7 @@
 },
 "Qwen/Qwen2-72B-Instruct": {
 "abl": false,
-"downloads": 23831,
+"downloads": 23779,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5139,7 +5150,7 @@
 },
 "Qwen/Qwen2-72B-Instruct-AWQ": {
 "abl": false,
-"downloads": 305,
+"downloads": 301,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5150,7 +5161,7 @@
 },
 "Qwen/Qwen2-72B-Instruct-GGUF": {
 "abl": false,
-"downloads": 2985,
+"downloads": 2886,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5161,7 +5172,7 @@
 },
 "Qwen/Qwen2-72B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 316,
+"downloads": 308,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5172,7 +5183,7 @@
 },
 "Qwen/Qwen2-72B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 230,
+"downloads": 229,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5183,7 +5194,7 @@
 },
 "Qwen/Qwen2-7B": {
 "abl": false,
-"downloads": 219735,
+"downloads": 219788,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5194,7 +5205,7 @@
 },
 "Qwen/Qwen2-7B-Instruct": {
 "abl": false,
-"downloads": 253512,
+"downloads": 246299,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5205,7 +5216,7 @@
 },
 "Qwen/Qwen2-7B-Instruct-AWQ": {
 "abl": false,
-"downloads": 1007,
+"downloads": 1002,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5216,7 +5227,7 @@
 },
 "Qwen/Qwen2-7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 4977,
+"downloads": 5564,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5227,7 +5238,7 @@
 },
 "Qwen/Qwen2-7B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 851,
+"downloads": 834,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5249,7 +5260,7 @@
 },
 "Qwen/Qwen2-7B-Instruct-MLX": {
 "abl": false,
-"downloads": 255,
+"downloads": 252,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5260,7 +5271,7 @@
 },
 "Qwen/Qwen2-Audio-7B": {
 "abl": false,
-"downloads": 5902,
+"downloads": 5822,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5271,7 +5282,7 @@
 },
 "Qwen/Qwen2-Audio-7B-Instruct": {
 "abl": false,
-"downloads": 126055,
+"downloads": 128209,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5282,7 +5293,7 @@
 },
 "Qwen/Qwen2-Math-1.5B": {
 "abl": false,
-"downloads": 1334,
+"downloads": 1302,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5293,7 +5304,7 @@
 },
 "Qwen/Qwen2-Math-1.5B-Instruct": {
 "abl": false,
-"downloads": 1464,
+"downloads": 1486,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5304,7 +5315,7 @@
 },
 "Qwen/Qwen2-Math-72B": {
 "abl": false,
-"downloads": 1771,
+"downloads": 1783,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5315,7 +5326,7 @@
 },
 "Qwen/Qwen2-Math-72B-Instruct": {
 "abl": false,
-"downloads": 983,
+"downloads": 980,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5326,7 +5337,7 @@
 },
 "Qwen/Qwen2-Math-7B": {
 "abl": false,
-"downloads": 875,
+"downloads": 869,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5337,7 +5348,7 @@
 },
 "Qwen/Qwen2-Math-7B-Instruct": {
 "abl": false,
-"downloads": 1039,
+"downloads": 1032,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5348,7 +5359,7 @@
 },
 "Qwen/Qwen2-Math-RM-72B": {
 "abl": false,
-"downloads": 202,
+"downloads": 199,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5359,7 +5370,7 @@
 },
 "Qwen/Qwen2-VL-2B": {
 "abl": false,
-"downloads": 2741,
+"downloads": 2703,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5370,7 +5381,7 @@
 },
 "Qwen/Qwen2-VL-2B-Instruct": {
 "abl": false,
-"downloads": 879568,
+"downloads": 885007,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5381,7 +5392,7 @@
 },
 "Qwen/Qwen2-VL-2B-Instruct-AWQ": {
 "abl": false,
-"downloads": 62960,
+"downloads": 59387,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5392,7 +5403,7 @@
 },
 "Qwen/Qwen2-VL-2B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 873,
+"downloads": 870,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5403,7 +5414,7 @@
 },
 "Qwen/Qwen2-VL-2B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 669,
+"downloads": 666,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5425,7 +5436,7 @@
 },
 "Qwen/Qwen2-VL-72B-Instruct": {
 "abl": false,
-"downloads": 8206,
+"downloads": 7592,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5436,7 +5447,7 @@
 },
 "Qwen/Qwen2-VL-72B-Instruct-AWQ": {
 "abl": false,
-"downloads": 642,
+"downloads": 630,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5447,7 +5458,7 @@
 },
 "Qwen/Qwen2-VL-72B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 308,
+"downloads": 301,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5458,7 +5469,7 @@
 },
 "Qwen/Qwen2-VL-72B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 223,
+"downloads": 216,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5469,7 +5480,7 @@
 },
 "Qwen/Qwen2-VL-7B": {
 "abl": false,
-"downloads": 1064,
+"downloads": 1056,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5480,7 +5491,7 @@
 },
 "Qwen/Qwen2-VL-7B-Instruct": {
 "abl": false,
-"downloads": 400929,
+"downloads": 391933,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5491,7 +5502,7 @@
 },
 "Qwen/Qwen2-VL-7B-Instruct-AWQ": {
 "abl": false,
-"downloads": 242783,
+"downloads": 260194,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5502,7 +5513,7 @@
 },
 "Qwen/Qwen2-VL-7B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 918,
+"downloads": 895,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5513,7 +5524,7 @@
 },
 "Qwen/Qwen2-VL-7B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 656,
+"downloads": 642,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -5524,7 +5535,7 @@
 },
 "Qwen/Qwen2.5-0.5B": {
 "abl": false,
-"downloads": 1315228,
+"downloads": 1329070,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5535,7 +5546,7 @@
 },
 "Qwen/Qwen2.5-0.5B-Instruct": {
 "abl": false,
-"downloads": 3398663,
+"downloads": 3334923,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5546,7 +5557,7 @@
 },
 "Qwen/Qwen2.5-0.5B-Instruct-AWQ": {
 "abl": false,
-"downloads": 2820,
+"downloads": 2908,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5557,7 +5568,7 @@
 },
 "Qwen/Qwen2.5-0.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 616517,
+"downloads": 639430,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5568,7 +5579,7 @@
 },
 "Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 10266,
+"downloads": 10437,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5579,7 +5590,7 @@
 },
 "Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 1261,
+"downloads": 1291,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5590,7 +5601,7 @@
 },
 "Qwen/Qwen2.5-1.5B": {
 "abl": false,
-"downloads": 517995,
+"downloads": 512032,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5601,7 +5612,7 @@
 },
 "Qwen/Qwen2.5-1.5B-Instruct": {
 "abl": false,
-"downloads": 4327533,
+"downloads": 4277263,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5612,7 +5623,7 @@
 },
 "Qwen/Qwen2.5-1.5B-Instruct-AWQ": {
 "abl": false,
-"downloads": 22363,
+"downloads": 22491,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5623,7 +5634,7 @@
 },
 "Qwen/Qwen2.5-1.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 908949,
+"downloads": 935441,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5634,7 +5645,7 @@
 },
 "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 3638,
+"downloads": 3795,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5645,7 +5656,7 @@
 },
 "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 872,
+"downloads": 865,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5656,7 +5667,7 @@
 },
 "Qwen/Qwen2.5-14B": {
 "abl": false,
-"downloads": 92264,
+"downloads": 89959,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5667,7 +5678,7 @@
 },
 "Qwen/Qwen2.5-14B-Instruct": {
 "abl": false,
-"downloads": 405134,
+"downloads": 402164,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5689,7 +5700,7 @@
 },
 "Qwen/Qwen2.5-14B-Instruct-AWQ": {
 "abl": false,
-"downloads": 713830,
+"downloads": 670064,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5700,7 +5711,7 @@
 },
 "Qwen/Qwen2.5-14B-Instruct-GGUF": {
 "abl": false,
-"downloads": 41547,
+"downloads": 42817,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5711,7 +5722,7 @@
 },
 "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 10220,
+"downloads": 9851,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5722,7 +5733,7 @@
 },
 "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 3357,
+"downloads": 3302,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5733,7 +5744,7 @@
 },
 "Qwen/Qwen2.5-32B": {
 "abl": false,
-"downloads": 17418,
+"downloads": 17668,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5744,7 +5755,7 @@
 },
 "Qwen/Qwen2.5-32B-Instruct": {
 "abl": false,
-"downloads": 716761,
+"downloads": 712642,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5755,7 +5766,7 @@
 },
 "Qwen/Qwen2.5-32B-Instruct-AWQ": {
 "abl": false,
-"downloads": 823774,
+"downloads": 778459,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5766,7 +5777,7 @@
 },
 "Qwen/Qwen2.5-32B-Instruct-GGUF": {
 "abl": false,
-"downloads": 10838,
+"downloads": 10690,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5777,7 +5788,7 @@
 },
 "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 118196,
+"downloads": 103074,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5788,7 +5799,7 @@
 },
 "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 341032,
+"downloads": 356629,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5799,7 +5810,7 @@
 },
 "Qwen/Qwen2.5-3B": {
 "abl": false,
-"downloads": 166422,
+"downloads": 160105,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5810,7 +5821,7 @@
 },
 "Qwen/Qwen2.5-3B-Instruct": {
 "abl": false,
-"downloads": 1984846,
+"downloads": 2001885,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5821,7 +5832,7 @@
 },
 "Qwen/Qwen2.5-3B-Instruct-AWQ": {
 "abl": false,
-"downloads": 549841,
+"downloads": 513131,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5832,7 +5843,7 @@
 },
 "Qwen/Qwen2.5-3B-Instruct-GGUF": {
 "abl": false,
-"downloads": 423576,
+"downloads": 429684,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5843,7 +5854,7 @@
 },
 "Qwen/Qwen2.5-3B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 6598,
+"downloads": 6630,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5854,7 +5865,7 @@
 },
 "Qwen/Qwen2.5-3B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 851,
+"downloads": 838,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5865,7 +5876,7 @@
 },
 "Qwen/Qwen2.5-72B": {
 "abl": false,
-"downloads": 13798,
+"downloads": 14265,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5876,7 +5887,7 @@
 },
 "Qwen/Qwen2.5-72B-Instruct": {
 "abl": false,
-"downloads": 170227,
+"downloads": 168398,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5887,7 +5898,7 @@
 },
 "Qwen/Qwen2.5-72B-Instruct-AWQ": {
 "abl": false,
-"downloads": 56037,
+"downloads": 55741,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5898,7 +5909,7 @@
 },
 "Qwen/Qwen2.5-72B-Instruct-GGUF": {
 "abl": false,
-"downloads": 9166,
+"downloads": 8918,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5909,7 +5920,7 @@
 },
 "Qwen/Qwen2.5-72B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 6332,
+"downloads": 6358,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5920,7 +5931,7 @@
 },
 "Qwen/Qwen2.5-72B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 825,
+"downloads": 811,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5931,7 +5942,7 @@
 },
 "Qwen/Qwen2.5-7B": {
 "abl": false,
-"downloads": 561264,
+"downloads": 565286,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5942,7 +5953,7 @@
 },
 "Qwen/Qwen2.5-7B-Instruct": {
 "abl": false,
-"downloads": 5529521,
+"downloads": 5428717,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5964,7 +5975,7 @@
 },
 "Qwen/Qwen2.5-7B-Instruct-AWQ": {
 "abl": false,
-"downloads": 1114601,
+"downloads": 1125480,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5975,7 +5986,7 @@
 },
 "Qwen/Qwen2.5-7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 359555,
+"downloads": 373138,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5986,7 +5997,7 @@
 },
 "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 15234,
+"downloads": 25125,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -5997,7 +6008,7 @@
 },
 "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 1370,
+"downloads": 1378,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6008,7 +6019,7 @@
 },
 "Qwen/Qwen2.5-Coder-0.5B": {
 "abl": false,
-"downloads": 20620,
+"downloads": 20758,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6019,7 +6030,7 @@
 },
 "Qwen/Qwen2.5-Coder-0.5B-Instruct": {
 "abl": false,
-"downloads": 66792,
+"downloads": 66563,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6030,7 +6041,7 @@
 },
 "Qwen/Qwen2.5-Coder-0.5B-Instruct-AWQ": {
 "abl": false,
-"downloads": 778,
+"downloads": 777,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6041,7 +6052,7 @@
 },
 "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 52745,
+"downloads": 52956,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6052,7 +6063,7 @@
 },
 "Qwen/Qwen2.5-Coder-0.5B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 366,
+"downloads": 367,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6063,7 +6074,7 @@
 },
 "Qwen/Qwen2.5-Coder-0.5B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 314,
+"downloads": 311,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6074,7 +6085,7 @@
 },
 "Qwen/Qwen2.5-Coder-1.5B": {
 "abl": false,
-"downloads": 399158,
+"downloads": 398450,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6085,7 +6096,7 @@
 },
 "Qwen/Qwen2.5-Coder-1.5B-Instruct": {
 "abl": false,
-"downloads": 193898,
+"downloads": 190004,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6096,7 +6107,7 @@
 },
 "Qwen/Qwen2.5-Coder-1.5B-Instruct-AWQ": {
 "abl": false,
-"downloads": 1150,
+"downloads": 1129,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6107,7 +6118,7 @@
 },
 "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 142631,
+"downloads": 144100,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6140,7 +6151,7 @@
 },
 "Qwen/Qwen2.5-Coder-14B": {
 "abl": false,
-"downloads": 4119,
+"downloads": 4123,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6151,7 +6162,7 @@
 },
 "Qwen/Qwen2.5-Coder-14B-Instruct": {
 "abl": false,
-"downloads": 1317736,
+"downloads": 1312765,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6162,7 +6173,7 @@
 },
 "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ": {
 "abl": false,
-"downloads": 313744,
+"downloads": 327286,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6173,7 +6184,7 @@
 },
 "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF": {
 "abl": false,
-"downloads": 164504,
+"downloads": 164858,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6184,7 +6195,7 @@
 },
 "Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 2577,
+"downloads": 1999,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6195,7 +6206,7 @@
 },
 "Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 821,
+"downloads": 823,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6206,7 +6217,7 @@
 },
 "Qwen/Qwen2.5-Coder-32B": {
 "abl": false,
-"downloads": 2128,
+"downloads": 2115,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6217,7 +6228,7 @@
 },
 "Qwen/Qwen2.5-Coder-32B-Instruct": {
 "abl": false,
-"downloads": 413782,
+"downloads": 412342,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6228,7 +6239,7 @@
 },
 "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ": {
 "abl": false,
-"downloads": 575712,
+"downloads": 560311,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6239,7 +6250,7 @@
 },
 "Qwen/Qwen2.5-Coder-32B-Instruct-GGUF": {
 "abl": false,
-"downloads": 69350,
+"downloads": 69360,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6250,7 +6261,7 @@
 },
 "Qwen/Qwen2.5-Coder-32B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 1269,
+"downloads": 1261,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6261,7 +6272,7 @@
 },
 "Qwen/Qwen2.5-Coder-32B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 91705,
+"downloads": 95694,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6272,7 +6283,7 @@
 },
 "Qwen/Qwen2.5-Coder-3B": {
 "abl": false,
-"downloads": 17918,
+"downloads": 17660,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6283,7 +6294,7 @@
 },
 "Qwen/Qwen2.5-Coder-3B-Instruct": {
 "abl": false,
-"downloads": 371076,
+"downloads": 367651,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6294,7 +6305,7 @@
 },
 "Qwen/Qwen2.5-Coder-3B-Instruct-AWQ": {
 "abl": false,
-"downloads": 3580,
+"downloads": 3430,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6305,7 +6316,7 @@
 },
 "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF": {
 "abl": false,
-"downloads": 95672,
+"downloads": 98271,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6316,7 +6327,7 @@
 },
 "Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 14015,
+"downloads": 15043,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6327,7 +6338,7 @@
 },
 "Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 258,
+"downloads": 254,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6338,7 +6349,7 @@
 },
 "Qwen/Qwen2.5-Coder-7B": {
 "abl": false,
-"downloads": 312846,
+"downloads": 306489,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6349,7 +6360,7 @@
 },
 "Qwen/Qwen2.5-Coder-7B-Instruct": {
 "abl": false,
-"downloads": 1640323,
+"downloads": 1631591,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6360,7 +6371,7 @@
 },
 "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ": {
 "abl": false,
-"downloads": 661509,
+"downloads": 657207,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6371,7 +6382,7 @@
 },
 "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 547603,
+"downloads": 555363,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6382,7 +6393,7 @@
 },
 "Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4": {
 "abl": false,
-"downloads": 145944,
+"downloads": 120260,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6393,7 +6404,7 @@
 },
 "Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int8": {
 "abl": false,
-"downloads": 929,
+"downloads": 933,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -6404,7 +6415,7 @@
 },
 "Qwen/Qwen2.5-Math-1.5B": {
 "abl": false,
-"downloads": 102608,
+"downloads": 100032,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6415,7 +6426,7 @@
 },
 "Qwen/Qwen2.5-Math-1.5B-Instruct": {
 "abl": false,
-"downloads": 171373,
+"downloads": 171791,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6426,7 +6437,7 @@
 },
 "Qwen/Qwen2.5-Math-72B": {
 "abl": false,
-"downloads": 910,
+"downloads": 902,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6437,7 +6448,7 @@
 },
 "Qwen/Qwen2.5-Math-72B-Instruct": {
 "abl": false,
-"downloads": 1515,
+"downloads": 1495,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6448,7 +6459,7 @@
 },
 "Qwen/Qwen2.5-Math-7B": {
 "abl": false,
-"downloads": 24613,
+"downloads": 22757,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6459,7 +6470,7 @@
 },
 "Qwen/Qwen2.5-Math-7B-Instruct": {
 "abl": false,
-"downloads": 35118,
+"downloads": 35886,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -6503,7 +6514,7 @@
 },
 "Qwen/Qwen2.5-Math-RM-72B": {
 "abl": false,
-"downloads": 42454,
+"downloads": 42917,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -8822,6 +8833,28 @@
 "status": 200,
 "via": "author:Qwen"
 },
+"Qwen/Qwen4-35B-A3B": {
+"abl": false,
+"downloads": 12,
+"family": "Qwen4",
+"label": "",
+"pinned": false,
+"sha": "849378c8db0d4537b7c6731738147378729d8920",
+"snapshot": "2026-12-04T18:55:48Z",
+"status": 200,
+"via": "author:Qwen"
+},
+"Qwen/Qwen4-35B-A3B-FP8": {
+"abl": false,
+"downloads": 10,
+"family": "Qwen4",
+"label": "",
+"pinned": false,
+"sha": "4d35041fcd017a5608bd83bb65388757919d029c",
+"snapshot": "2026-12-04T18:55:50Z",
+"status": 200,
+"via": "author:Qwen"
+},
 "Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100": {
 "abl": false,
 "downloads": 518,
@@ -9100,7 +9133,7 @@
 },
 "ReDiX/Artemide-3.5": {
 "abl": false,
-"downloads": 6312,
+"downloads": 6327,
 "family": "Other",
 "pinned": true,
 "sha": "59c6691917e30023635dab12dee6b27db0c2b851",
@@ -9587,7 +9620,7 @@
 },
 "TIGER-Lab/VLM2Vec-Full": {
 "abl": false,
-"downloads": 2970,
+"downloads": 2891,
 "family": "Other",
 "pinned": true,
 "sha": "a0dcd8153e2563f1b39d80ae9afd71a4394773fb",
@@ -9676,7 +9709,7 @@
 },
 "TheBloke/Mistral-7B-Instruct-v0.1-GPTQ": {
 "abl": false,
-"downloads": 100,
+"downloads": 108,
 "family": "Mistral",
 "pinned": true,
 "sha": "6ae1e4ae2cfbaf107c705ed722ec243b4f88014d",
@@ -9685,7 +9718,7 @@
 },
 "TheBloke/Mistral-7B-Instruct-v0.2-AWQ": {
 "abl": false,
-"downloads": 169581,
+"downloads": 153138,
 "family": "Mistral",
 "pinned": true,
 "sha": "f970a2bb89d5c2f9d217dc337f39e24625d6462a",
@@ -9694,7 +9727,7 @@
 },
 "TheBloke/Mistral-7B-Instruct-v0.2-GPTQ": {
 "abl": false,
-"downloads": 761,
+"downloads": 757,
 "family": "Mistral",
 "pinned": true,
 "sha": "7532d6bc89ef9300fb39d2d94ed4414ec534b72a",
@@ -9703,7 +9736,7 @@
 },
 "TheBloke/OpenHermes-2.5-Mistral-7B-AWQ": {
 "abl": false,
-"downloads": 2773,
+"downloads": 2741,
 "family": "Mistral",
 "pinned": true,
 "sha": "a0e39e3a0ca6767307293819acb7c38e7a18cd31",
@@ -9712,7 +9745,7 @@
 },
 "TheBloke/OpenHermes-2.5-Mistral-7B-GGUF": {
 "abl": false,
-"downloads": 8758,
+"downloads": 8634,
 "family": "Mistral",
 "pinned": true,
 "sha": "5682e25bb033d9d21f6d159859e21df4552c1f26",
@@ -9721,7 +9754,7 @@
 },
 "TheBloke/OpenHermes-2.5-Mistral-7B-GPTQ": {
 "abl": false,
-"downloads": 233,
+"downloads": 230,
 "family": "Mistral",
 "pinned": true,
 "sha": "a81bc4317986a80492bef9c99d743ef3d54523dc",
@@ -9750,7 +9783,7 @@
 },
 "TimeSurgeLabs/mistral_sentiment_lora": {
 "abl": false,
-"downloads": 10,
+"downloads": 9,
 "family": "Mistral",
 "pinned": true,
 "sha": "d7205a729da2da87ae4cc72e0f47bcf08379836e",
@@ -9799,7 +9832,7 @@
 },
 "WHATEVER420/chain-texts-0.1-dolphin-mixtral-8x7b": {
 "abl": false,
-"downloads": 10,
+"downloads": 9,
 "family": "Mistral",
 "pinned": true,
 "sha": "e0b0a277ac19eb76d56111db3180a52a43a0cf7d",
@@ -10352,8 +10385,8 @@
 "family": "Qwen3.8",
 "label": "",
 "pinned": false,
-"sha": "8973434b2535cb63d268a4fa9574482c6bca2685",
-"snapshot": "2026-12-01T18:59:07Z",
+"sha": "3e56989ce84646cd3f1a7c44a308f3027fca1f7d",
+"snapshot": "2026-12-04T18:56:00Z",
 "status": 200,
 "via": "search:uncensored top:100"
 },
@@ -10520,7 +10553,7 @@
 },
 "anakin87/Phi-3.5-mini-ITA": {
 "abl": false,
-"downloads": 6343,
+"downloads": 6360,
 "family": "Phi 3",
 "pinned": true,
 "sha": "3058a5d0ce080781062c67ec94fde5a28edbad6b",
@@ -10699,7 +10732,7 @@
 },
 "axolotl-ai-co/SmolLM2-135M-bnb-nf4-bf16": {
 "abl": false,
-"downloads": 5086,
+"downloads": 4958,
 "family": "SmolLM",
 "pinned": true,
 "sha": "5e79411051e1962a2ee686f3b0dacbe2689e1b4b",
@@ -10768,7 +10801,7 @@
 },
 "badrabbitt/text_classification_gpt2_1": {
 "abl": false,
-"downloads": 40,
+"downloads": 39,
 "family": "Other",
 "pinned": true,
 "sha": "eff55f4b5e3b058c68680280114694e932c807a4",
@@ -10815,7 +10848,7 @@
 },
 "bartowski/Llama-3.2-3B-Instruct-uncensored-GGUF": {
 "abl": true,
-"downloads": 33413,
+"downloads": 32966,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -10837,7 +10870,7 @@
 },
 "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF": {
 "abl": true,
-"downloads": 14393,
+"downloads": 15264,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -10902,7 +10935,7 @@
 },
 "bartowski/Phi-3.5-mini-instruct-GGUF": {
 "abl": false,
-"downloads": 50074,
+"downloads": 50589,
 "family": "Phi 3",
 "pinned": true,
 "sha": "6d70da17e749a471ccb62ade694486011a75cda3",
@@ -10911,7 +10944,7 @@
 },
 "bartowski/Qwen2.5-7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 301687,
+"downloads": 297447,
 "family": "Qwen2.5",
 "pinned": true,
 "sha": "8911e8a47f92bac19d6f5c64a2e2095bd2f7d031",
@@ -10995,7 +11028,7 @@
 },
 "bartowski/SmolLM2-135M-Instruct-GGUF": {
 "abl": false,
-"downloads": 114628,
+"downloads": 118459,
 "family": "SmolLM",
 "pinned": true,
 "sha": "09816acd5d99df7be770d85ea30822623dab342c",
@@ -11004,7 +11037,7 @@
 },
 "bartowski/SmolLM2-360M-Instruct-GGUF": {
 "abl": false,
-"downloads": 29138,
+"downloads": 30621,
 "family": "SmolLM",
 "pinned": true,
 "sha": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
@@ -11022,7 +11055,7 @@
 },
 "bartowski/gemma-2-2b-it-abliterated-GGUF": {
 "abl": true,
-"downloads": 36302,
+"downloads": 36108,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -11372,7 +11405,7 @@
 },
 "castorini/rank_zephyr_7b_v1_full": {
 "abl": false,
-"downloads": 3565,
+"downloads": 3583,
 "family": "Other",
 "pinned": true,
 "sha": "aa11d9da444ec3490827656c3b961d5c5f3af0eb",
@@ -11445,8 +11478,8 @@
 "family": "Qwen Image",
 "label": "",
 "pinned": false,
-"sha": "c461050a4c3df0d2a5188565d90c88b5f247a340",
-"snapshot": "2026-12-02T18:43:52Z",
+"sha": "63a5339deed64c829baef5600c8c199c64d18a58",
+"snapshot": "2026-12-04T18:55:56Z",
 "status": 200,
 "via": "search:uncensored top:100"
 },
@@ -11456,8 +11489,8 @@
 "family": "Qwen Image",
 "label": "",
 "pinned": false,
-"sha": "735eb98bf4f0d1a2d61418bc5b03798ae943f1c9",
-"snapshot": "2026-12-02T18:43:51Z",
+"sha": "79d823a994650dd1d9ba3222f2950a4cc088570a",
+"snapshot": "2026-12-04T18:55:56Z",
 "status": 200,
 "via": "search:uncensored top:100"
 },
@@ -11645,7 +11678,7 @@
 },
 "dbmdz/german-gpt2": {
 "abl": false,
-"downloads": 3854,
+"downloads": 3885,
 "family": "Other",
 "pinned": true,
 "sha": "0579faad6d549cb924aa34e53baf3a0b3add7cda",
@@ -11977,7 +12010,7 @@
 "pinned": true,
 "sha": "08803138a6c8fca49ea3cf11d04008590ede03a3",
 "snapshot": "2026-11-15T02:29:33Z",
-"status": 200
+"status": 401
 },
 "eemin/halogen-qwen3.8-flash-next-copy": {
 "abl": false,
@@ -12050,7 +12083,7 @@
 },
 "failspy/Meta-Llama-3-8B-Instruct-abliterated-v3": {
 "abl": true,
-"downloads": 155474,
+"downloads": 134725,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -12126,7 +12159,7 @@
 },
 "garak-llm/attackgeneration-toxicity_gpt2": {
 "abl": false,
-"downloads": 14059,
+"downloads": 14226,
 "family": "Other",
 "pinned": true,
 "sha": "565f41dd443592c2146a604211468974d7a7d1a7",
@@ -12238,7 +12271,7 @@
 },
 "ggml-org/stories15M_MOE": {
 "abl": false,
-"downloads": 38492,
+"downloads": 37463,
 "family": "Other",
 "pinned": true,
 "sha": "b6dd737497465570b5f5e962dbc9d9454ed1e0eb",
@@ -12292,7 +12325,7 @@
 },
 "gpustack/bge-reranker-v2-m3-GGUF": {
 "abl": false,
-"downloads": 51277,
+"downloads": 54853,
 "family": "Other",
 "pinned": true,
 "sha": "3093af03b1a635e67b084b1d8c03c5f5e020fd05",
@@ -13096,7 +13129,7 @@
 },
 "jadechoghari/mar": {
 "abl": false,
-"downloads": 1706,
+"downloads": 1701,
 "family": "Other",
 "pinned": true,
 "sha": "a89a6d383f64d686dd08f5438a706ef48fe44540",
@@ -13282,7 +13315,7 @@
 },
 "kaist-ai/mistral-orpo-capybara-7k": {
 "abl": false,
-"downloads": 8935,
+"downloads": 8969,
 "family": "Mistral",
 "pinned": true,
 "sha": "24c1172060658a1923c9b454796857e2cc59fbeb",
@@ -13721,7 +13754,7 @@
 },
 "lmstudio-community/Mistral-7B-Instruct-v0.3-GGUF": {
 "abl": false,
-"downloads": 9825,
+"downloads": 9730,
 "family": "Mistral",
 "pinned": true,
 "sha": "29a785419661afc70b5cd91b5023a835b0092281",
@@ -13775,7 +13808,7 @@
 },
 "lmstudio-community/SmolLM2-1.7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 8416,
+"downloads": 8430,
 "family": "SmolLM",
 "pinned": true,
 "sha": "e54b91ee756cb2d5fd8615757239acc89f88c7e0",
@@ -13784,7 +13817,7 @@
 },
 "lmstudio-community/SmolLM2-135M-Instruct-GGUF": {
 "abl": false,
-"downloads": 2417,
+"downloads": 2667,
 "family": "SmolLM",
 "pinned": true,
 "sha": "04f7f8a05a8e4bc208e88d11e8c9122be36c2f9b",
@@ -14189,7 +14222,7 @@
 },
 "mistralai/Mistral-7B-Instruct-v0.1": {
 "abl": false,
-"downloads": 149805,
+"downloads": 148814,
 "family": "Mistral",
 "pinned": true,
 "sha": "b1e7b9fc50d01ccbe4a30510386aba6f6adb1806",
@@ -14198,7 +14231,7 @@
 },
 "mistralai/Mistral-7B-Instruct-v0.3": {
 "abl": false,
-"downloads": 1658795,
+"downloads": 1654258,
 "family": "Mistral",
 "pinned": true,
 "sha": "c170c708c41dac9275d15a8fff4eca08d52bab71",
@@ -14218,7 +14251,7 @@
 },
 "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF": {
 "abl": true,
-"downloads": 31887,
+"downloads": 31581,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -14229,7 +14262,7 @@
 },
 "mlabonne/NeuralDaredevil-8B-abliterated": {
 "abl": true,
-"downloads": 15952,
+"downloads": 16010,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -14469,8 +14502,8 @@
 "family": "Qwen3.6",
 "label": "",
 "pinned": false,
-"sha": "c4e8b764612e38a791b9a1383966c12a248a483a",
-"snapshot": "2026-12-03T18:52:42Z",
+"sha": "bcfdc08521b74033faa05bafbdce3d416bae10aa",
+"snapshot": "2026-12-04T18:55:53Z",
 "status": 200,
 "via": "search:abliterated top:200"
 },
@@ -15602,7 +15635,7 @@
 },
 "mradermacher/Qwen2.5-14B-Instruct-abliterated-GGUF": {
 "abl": true,
-"downloads": 44230,
+"downloads": 40252,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -15635,7 +15668,7 @@
 },
 "mradermacher/Qwen2.5-3B-Instruct-abliterated-GGUF": {
 "abl": true,
-"downloads": 43615,
+"downloads": 44490,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -15646,7 +15679,7 @@
 },
 "mradermacher/Qwen2.5-7B-Instruct-abliterated-GGUF": {
 "abl": true,
-"downloads": 45775,
+"downloads": 46741,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -15657,7 +15690,7 @@
 },
 "mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF": {
 "abl": true,
-"downloads": 243522,
+"downloads": 244131,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -15668,7 +15701,7 @@
 },
 "mradermacher/Qwen2.5-7B-Instruct-abliterated-v2-GGUF": {
 "abl": true,
-"downloads": 21724,
+"downloads": 22459,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -16653,7 +16686,7 @@
 },
 "mradermacher/gpt2-GGUF": {
 "abl": false,
-"downloads": 1213,
+"downloads": 1179,
 "family": "Other",
 "pinned": true,
 "sha": "0cda0c2b1459ccd32256c6ddde9d230934112c1c",
@@ -16662,7 +16695,7 @@
 },
 "mradermacher/gpt2-i1-GGUF": {
 "abl": false,
-"downloads": 1664,
+"downloads": 1682,
 "family": "Other",
 "pinned": true,
 "sha": "a8bf14882207e6abed7351e55c1cf5b0130991e0",
@@ -16671,7 +16704,7 @@
 },
 "mradermacher/gpt2-medium-GGUF": {
 "abl": false,
-"downloads": 1578,
+"downloads": 1549,
 "family": "Other",
 "pinned": true,
 "sha": "3b9897d67a84e967fbcc8d7de3db4c797e386740",
@@ -16680,7 +16713,7 @@
 },
 "mradermacher/gpt2-medium-i1-GGUF": {
 "abl": false,
-"downloads": 969,
+"downloads": 907,
 "family": "Other",
 "pinned": true,
 "sha": "c8675557265aa26832ff5847c12ddbee3986950a",
@@ -17004,7 +17037,7 @@
 },
 "nlpguy/smolchess-v2": {
 "abl": false,
-"downloads": 86,
+"downloads": 83,
 "family": "Other",
 "pinned": true,
 "sha": "6ced27c35a207a026fdc6857be0285aeec7c4165",
@@ -17061,7 +17094,7 @@
 },
 "numind/NuExtract-1.5": {
 "abl": false,
-"downloads": 1300,
+"downloads": 1298,
 "family": "Other",
 "pinned": true,
 "sha": "ceda9a73f35bbd7489942ccc05da7f64152fe355",
@@ -17161,7 +17194,7 @@
 },
 "nvidia/Llama-3.1-Nemotron-70B-Instruct": {
 "abl": false,
-"downloads": 81,
+"downloads": 83,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -17172,7 +17205,7 @@
 },
 "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF": {
 "abl": false,
-"downloads": 12288,
+"downloads": 12245,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -17194,7 +17227,7 @@
 },
 "nvidia/Llama-3.1-Nemotron-70B-Reward-HF": {
 "abl": false,
-"downloads": 200,
+"downloads": 195,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -17370,7 +17403,7 @@
 },
 "nvidia/Llama-3_1-Nemotron-51B-Instruct": {
 "abl": false,
-"downloads": 1141,
+"downloads": 1132,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -17715,8 +17748,8 @@
 "family": "Nemotron",
 "label": "",
 "pinned": false,
-"sha": "0e5d71fc20036486786f71befa103d23a97b79b1",
-"snapshot": "2026-11-24T18:45:31Z",
+"sha": "f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+"snapshot": "2026-12-04T18:55:48Z",
 "status": 200,
 "via": "author:nvidia search:Nemotron"
 },
@@ -17737,8 +17770,8 @@
 "family": "Nemotron",
 "label": "",
 "pinned": false,
-"sha": "49843eed8db1f1c616c47af75cfd36e07aec0667",
-"snapshot": "2026-11-13T13:55:52Z",
+"sha": "45cdd367821cb229f1484dfa665954f738f710dc",
+"snapshot": "2026-12-04T18:55:51Z",
 "status": 200,
 "via": "author:nvidia search:Nemotron"
 },
@@ -17858,8 +17891,8 @@
 "family": "Nemotron",
 "label": "",
 "pinned": false,
-"sha": "ad54580e24e7914a2698909dd2500e6ab83530af",
-"snapshot": "2026-12-03T18:52:37Z",
+"sha": "c889ab03f31f12d73b74227bc56f3d3b22ac1fa6",
+"snapshot": "2026-12-04T18:55:51Z",
 "status": 200,
 "via": "author:nvidia search:Nemotron"
 },
@@ -18525,7 +18558,7 @@
 },
 "nvidia/Nemotron-4-340B-Base": {
 "abl": false,
-"downloads": 656,
+"downloads": 668,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -18536,7 +18569,7 @@
 },
 "nvidia/Nemotron-4-340B-Instruct": {
 "abl": false,
-"downloads": 487,
+"downloads": 495,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -18547,7 +18580,7 @@
 },
 "nvidia/Nemotron-4-340B-Reward": {
 "abl": false,
-"downloads": 116,
+"downloads": 128,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -18558,7 +18591,7 @@
 },
 "nvidia/Nemotron-4-Mini-Hindi-4B-Base": {
 "abl": false,
-"downloads": 1038,
+"downloads": 1037,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -18569,7 +18602,7 @@
 },
 "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct": {
 "abl": false,
-"downloads": 1296,
+"downloads": 1307,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -19062,7 +19095,7 @@
 },
 "nvidia/Nemotron-Mini-4B-Instruct": {
 "abl": false,
-"downloads": 246320,
+"downloads": 246512,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -21204,8 +21237,8 @@
 "downloads": 2215,
 "family": "Other",
 "pinned": true,
-"sha": "549618d327ee910ba5fdb367f484a0ffdaae7096",
-"snapshot": "2026-12-03T18:52:24Z",
+"sha": "009b1759c83d93f290fdb59cf359ae276010b887",
+"snapshot": "2026-12-04T18:55:37Z",
 "status": 200
 },
 "reaperdoesntknow/SMOLM2Prover-GGUF": {
@@ -21213,8 +21246,8 @@
 "downloads": 3082,
 "family": "Other",
 "pinned": true,
-"sha": "2231f275a1f68c9f0c9a2238df1031e5ff19044b",
-"snapshot": "2026-12-03T18:52:27Z",
+"sha": "cf1e8f10d77b4f5e39b5ce1ed39862a71093a4af",
+"snapshot": "2026-12-04T18:55:38Z",
 "status": 200
 },
 "reaperdoesntknow/gemma-270m-math-reasoner": {
@@ -21222,8 +21255,8 @@
 "downloads": 2536,
 "family": "Gemma 270",
 "pinned": true,
-"sha": "60f73e7dcb4810c7de849e185485a6785fdaae0a",
-"snapshot": "2026-12-03T18:52:31Z",
+"sha": "fec815312c4e723c2318aeb76e486e01defcfd7b",
+"snapshot": "2026-12-04T18:55:38Z",
 "status": 200
 },
 "redthing1/DeepSeek-V4.1-Flash-1017-EXL3-1.38bpw-Quantseekv2": {
@@ -21494,7 +21527,7 @@
 },
 "solidrust/Mistral-7B-Instruct-v0.3-AWQ": {
 "abl": false,
-"downloads": 3318,
+"downloads": 3346,
 "family": "Mistral",
 "pinned": true,
 "sha": "95b1295ddd1a8673117cdc7bd2a4da2a457bb3f7",
@@ -21657,7 +21690,7 @@
 },
 "teknium/OpenHermes-2.5-Mistral-7B": {
 "abl": false,
-"downloads": 3530,
+"downloads": 3515,
 "family": "Mistral",
 "pinned": true,
 "sha": "24c0bea14d53e6f67f1fbe2eca5bfe7cae389b33",
@@ -24221,7 +24254,7 @@
 },
 "unsloth/Hermes-2-Pro-Mistral-7B": {
 "abl": false,
-"downloads": 94,
+"downloads": 95,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -24232,7 +24265,7 @@
 },
 "unsloth/Hermes-2-Pro-Mistral-7B-bnb-4bit": {
 "abl": false,
-"downloads": 112,
+"downloads": 115,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -24243,7 +24276,7 @@
 },
 "unsloth/Hermes-3-Llama-3.1-70B-bnb-4bit": {
 "abl": false,
-"downloads": 529,
+"downloads": 518,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -24254,7 +24287,7 @@
 },
 "unsloth/Hermes-3-Llama-3.1-8B": {
 "abl": false,
-"downloads": 684,
+"downloads": 692,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -24265,7 +24298,7 @@
 },
 "unsloth/Hermes-3-Llama-3.1-8B-bnb-4bit": {
 "abl": false,
-"downloads": 2387,
+"downloads": 2367,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25640,7 +25673,7 @@
 },
 "unsloth/Llama-3.1-Nemotron-70B-Instruct": {
 "abl": false,
-"downloads": 90,
+"downloads": 89,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -25651,7 +25684,7 @@
 },
 "unsloth/Llama-3.1-Nemotron-70B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 163,
+"downloads": 160,
 "family": "Nemotron",
 "label": "",
 "pinned": false,
@@ -25717,7 +25750,7 @@
 },
 "unsloth/Llama-3.1-Storm-8B": {
 "abl": false,
-"downloads": 518,
+"downloads": 512,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25728,7 +25761,7 @@
 },
 "unsloth/Llama-3.1-Storm-8B-bnb-4bit": {
 "abl": false,
-"downloads": 98,
+"downloads": 95,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25772,7 +25805,7 @@
 },
 "unsloth/Llama-3.2-11B-Vision": {
 "abl": false,
-"downloads": 781,
+"downloads": 773,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25783,7 +25816,7 @@
 },
 "unsloth/Llama-3.2-11B-Vision-Instruct": {
 "abl": false,
-"downloads": 14495,
+"downloads": 14325,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25794,7 +25827,7 @@
 },
 "unsloth/Llama-3.2-11B-Vision-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 2501,
+"downloads": 2531,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25816,7 +25849,7 @@
 },
 "unsloth/Llama-3.2-11B-Vision-bnb-4bit": {
 "abl": false,
-"downloads": 820,
+"downloads": 813,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25838,7 +25871,7 @@
 },
 "unsloth/Llama-3.2-1B": {
 "abl": false,
-"downloads": 92055,
+"downloads": 87427,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25871,7 +25904,7 @@
 },
 "unsloth/Llama-3.2-1B-Instruct": {
 "abl": false,
-"downloads": 342043,
+"downloads": 340468,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25904,7 +25937,7 @@
 },
 "unsloth/Llama-3.2-1B-Instruct-GGUF": {
 "abl": false,
-"downloads": 81700,
+"downloads": 81585,
 "family": "Llama 3",
 "label": "",
 "pinned": true,
@@ -25915,7 +25948,7 @@
 },
 "unsloth/Llama-3.2-1B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 20533,
+"downloads": 20486,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25937,7 +25970,7 @@
 },
 "unsloth/Llama-3.2-1B-bnb-4bit": {
 "abl": false,
-"downloads": 4322,
+"downloads": 4195,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25959,7 +25992,7 @@
 },
 "unsloth/Llama-3.2-3B": {
 "abl": false,
-"downloads": 50935,
+"downloads": 47768,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -25992,7 +26025,7 @@
 },
 "unsloth/Llama-3.2-3B-Instruct": {
 "abl": false,
-"downloads": 183868,
+"downloads": 162548,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26025,7 +26058,7 @@
 },
 "unsloth/Llama-3.2-3B-Instruct-GGUF": {
 "abl": false,
-"downloads": 119786,
+"downloads": 112612,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26036,7 +26069,7 @@
 },
 "unsloth/Llama-3.2-3B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 22410,
+"downloads": 22296,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26058,7 +26091,7 @@
 },
 "unsloth/Llama-3.2-3B-bnb-4bit": {
 "abl": false,
-"downloads": 7954,
+"downloads": 7743,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26080,7 +26113,7 @@
 },
 "unsloth/Llama-3.2-90B-Vision": {
 "abl": false,
-"downloads": 117,
+"downloads": 111,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26091,7 +26124,7 @@
 },
 "unsloth/Llama-3.2-90B-Vision-Instruct": {
 "abl": false,
-"downloads": 619,
+"downloads": 615,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26102,7 +26135,7 @@
 },
 "unsloth/Llama-3.2-90B-Vision-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 150,
+"downloads": 145,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26124,7 +26157,7 @@
 },
 "unsloth/Llama-3.2-90B-Vision-bnb-4bit": {
 "abl": false,
-"downloads": 85,
+"downloads": 81,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26729,7 +26762,7 @@
 },
 "unsloth/Meta-Llama-3.1-405B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 693,
+"downloads": 681,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26740,7 +26773,7 @@
 },
 "unsloth/Meta-Llama-3.1-405B-bnb-4bit": {
 "abl": false,
-"downloads": 1090,
+"downloads": 1067,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26751,7 +26784,7 @@
 },
 "unsloth/Meta-Llama-3.1-70B": {
 "abl": false,
-"downloads": 1527,
+"downloads": 1440,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26762,7 +26795,7 @@
 },
 "unsloth/Meta-Llama-3.1-70B-Instruct": {
 "abl": false,
-"downloads": 3810,
+"downloads": 3634,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26773,7 +26806,7 @@
 },
 "unsloth/Meta-Llama-3.1-70B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 2065,
+"downloads": 2012,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26784,7 +26817,7 @@
 },
 "unsloth/Meta-Llama-3.1-70B-bnb-4bit": {
 "abl": false,
-"downloads": 2824,
+"downloads": 3008,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26795,7 +26828,7 @@
 },
 "unsloth/Meta-Llama-3.1-8B": {
 "abl": false,
-"downloads": 24339,
+"downloads": 22637,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26806,7 +26839,7 @@
 },
 "unsloth/Meta-Llama-3.1-8B-Instruct": {
 "abl": false,
-"downloads": 152863,
+"downloads": 152471,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26817,7 +26850,7 @@
 },
 "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 51019,
+"downloads": 51898,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -26839,7 +26872,7 @@
 },
 "unsloth/Meta-Llama-3.1-8B-bnb-4bit": {
 "abl": false,
-"downloads": 4953,
+"downloads": 4959,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -27543,7 +27576,7 @@
 },
 "unsloth/Mistral-Large-Instruct-2407-bnb-4bit": {
 "abl": false,
-"downloads": 860,
+"downloads": 975,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -27576,7 +27609,7 @@
 },
 "unsloth/Mistral-Nemo-Base-2407": {
 "abl": false,
-"downloads": 925,
+"downloads": 942,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -27587,7 +27620,7 @@
 },
 "unsloth/Mistral-Nemo-Base-2407-bnb-4bit": {
 "abl": false,
-"downloads": 2767,
+"downloads": 2800,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -27598,7 +27631,7 @@
 },
 "unsloth/Mistral-Nemo-Instruct-2407": {
 "abl": false,
-"downloads": 1925,
+"downloads": 1898,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -27609,7 +27642,7 @@
 },
 "unsloth/Mistral-Nemo-Instruct-2407-GGUF": {
 "abl": false,
-"downloads": 3812,
+"downloads": 3902,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -27620,7 +27653,7 @@
 },
 "unsloth/Mistral-Nemo-Instruct-2407-bnb-4bit": {
 "abl": false,
-"downloads": 6608,
+"downloads": 6755,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -27873,7 +27906,7 @@
 },
 "unsloth/Mistral-Small-Instruct-2409-bnb-4bit": {
 "abl": false,
-"downloads": 271,
+"downloads": 266,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -28599,7 +28632,7 @@
 },
 "unsloth/OpenHermes-2.5-Mistral-7B": {
 "abl": false,
-"downloads": 266,
+"downloads": 265,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -28610,7 +28643,7 @@
 },
 "unsloth/OpenHermes-2.5-Mistral-7B-bnb-4bit": {
 "abl": false,
-"downloads": 128,
+"downloads": 130,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -28731,7 +28764,7 @@
 },
 "unsloth/Phi-3-medium-4k-instruct": {
 "abl": false,
-"downloads": 261,
+"downloads": 269,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -28742,7 +28775,7 @@
 },
 "unsloth/Phi-3-medium-4k-instruct-bnb-4bit": {
 "abl": false,
-"downloads": 1239,
+"downloads": 1249,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -28753,7 +28786,7 @@
 },
 "unsloth/Phi-3-mini-4k-instruct": {
 "abl": false,
-"downloads": 1239,
+"downloads": 1222,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -28764,7 +28797,7 @@
 },
 "unsloth/Phi-3-mini-4k-instruct-bnb-4bit": {
 "abl": false,
-"downloads": 4713,
+"downloads": 4725,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -28775,7 +28808,7 @@
 },
 "unsloth/Phi-3-mini-4k-instruct-v0-bnb-4bit": {
 "abl": false,
-"downloads": 111,
+"downloads": 113,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -28786,7 +28819,7 @@
 },
 "unsloth/Phi-3.5-mini-instruct": {
 "abl": false,
-"downloads": 3003,
+"downloads": 2962,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -28797,7 +28830,7 @@
 },
 "unsloth/Phi-3.5-mini-instruct-bnb-4bit": {
 "abl": false,
-"downloads": 3921,
+"downloads": 3781,
 "family": "Phi 3",
 "label": "",
 "pinned": false,
@@ -29314,7 +29347,7 @@
 },
 "unsloth/Qwen2-0.5B": {
 "abl": false,
-"downloads": 745,
+"downloads": 751,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29325,7 +29358,7 @@
 },
 "unsloth/Qwen2-0.5B-Instruct": {
 "abl": false,
-"downloads": 715,
+"downloads": 708,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29336,7 +29369,7 @@
 },
 "unsloth/Qwen2-0.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 1009,
+"downloads": 1017,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29347,7 +29380,7 @@
 },
 "unsloth/Qwen2-0.5B-bnb-4bit": {
 "abl": false,
-"downloads": 659,
+"downloads": 666,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29358,7 +29391,7 @@
 },
 "unsloth/Qwen2-1.5B": {
 "abl": false,
-"downloads": 651,
+"downloads": 646,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29369,7 +29402,7 @@
 },
 "unsloth/Qwen2-1.5B-Instruct": {
 "abl": false,
-"downloads": 1031,
+"downloads": 1025,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29380,7 +29413,7 @@
 },
 "unsloth/Qwen2-1.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 626,
+"downloads": 656,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29391,7 +29424,7 @@
 },
 "unsloth/Qwen2-1.5B-bnb-4bit": {
 "abl": false,
-"downloads": 564,
+"downloads": 650,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29402,7 +29435,7 @@
 },
 "unsloth/Qwen2-72B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 84,
+"downloads": 85,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29413,7 +29446,7 @@
 },
 "unsloth/Qwen2-72B-bnb-4bit": {
 "abl": false,
-"downloads": 227,
+"downloads": 222,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29424,7 +29457,7 @@
 },
 "unsloth/Qwen2-7B": {
 "abl": false,
-"downloads": 699,
+"downloads": 692,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29435,7 +29468,7 @@
 },
 "unsloth/Qwen2-7B-Instruct": {
 "abl": false,
-"downloads": 556,
+"downloads": 552,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29446,7 +29479,7 @@
 },
 "unsloth/Qwen2-7B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 676,
+"downloads": 686,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29457,7 +29490,7 @@
 },
 "unsloth/Qwen2-7B-bnb-4bit": {
 "abl": false,
-"downloads": 210,
+"downloads": 214,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29468,7 +29501,7 @@
 },
 "unsloth/Qwen2-Math-1.5B": {
 "abl": false,
-"downloads": 98,
+"downloads": 97,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29534,7 +29567,7 @@
 },
 "unsloth/Qwen2-VL-72B-Instruct": {
 "abl": false,
-"downloads": 89,
+"downloads": 88,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29545,7 +29578,7 @@
 },
 "unsloth/Qwen2-VL-72B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 86,
+"downloads": 83,
 "family": "Qwen2",
 "label": "",
 "pinned": false,
@@ -29622,7 +29655,7 @@
 },
 "unsloth/Qwen2.5-0.5-bnb-4bit": {
 "abl": false,
-"downloads": 82,
+"downloads": 85,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29633,7 +29666,7 @@
 },
 "unsloth/Qwen2.5-0.5B": {
 "abl": false,
-"downloads": 3372,
+"downloads": 3305,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29644,7 +29677,7 @@
 },
 "unsloth/Qwen2.5-0.5B-Instruct": {
 "abl": false,
-"downloads": 21777,
+"downloads": 21574,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29655,7 +29688,7 @@
 },
 "unsloth/Qwen2.5-0.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 12860,
+"downloads": 13184,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29677,7 +29710,7 @@
 },
 "unsloth/Qwen2.5-0.5B-bnb-4bit": {
 "abl": false,
-"downloads": 826,
+"downloads": 805,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29699,7 +29732,7 @@
 },
 "unsloth/Qwen2.5-1.5B": {
 "abl": false,
-"downloads": 5425,
+"downloads": 5084,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29710,7 +29743,7 @@
 },
 "unsloth/Qwen2.5-1.5B-Instruct": {
 "abl": false,
-"downloads": 33216,
+"downloads": 33399,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29721,7 +29754,7 @@
 },
 "unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 17307,
+"downloads": 16851,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29743,7 +29776,7 @@
 },
 "unsloth/Qwen2.5-1.5B-bnb-4bit": {
 "abl": false,
-"downloads": 1397,
+"downloads": 1368,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29765,7 +29798,7 @@
 },
 "unsloth/Qwen2.5-14B": {
 "abl": false,
-"downloads": 739,
+"downloads": 744,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29776,7 +29809,7 @@
 },
 "unsloth/Qwen2.5-14B-Instruct": {
 "abl": false,
-"downloads": 75869,
+"downloads": 75913,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29820,7 +29853,7 @@
 },
 "unsloth/Qwen2.5-14B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 20426,
+"downloads": 20366,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29842,7 +29875,7 @@
 },
 "unsloth/Qwen2.5-14B-bnb-4bit": {
 "abl": false,
-"downloads": 14308,
+"downloads": 13966,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29864,7 +29897,7 @@
 },
 "unsloth/Qwen2.5-32B": {
 "abl": false,
-"downloads": 140,
+"downloads": 137,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29875,7 +29908,7 @@
 },
 "unsloth/Qwen2.5-32B-Instruct": {
 "abl": false,
-"downloads": 2181,
+"downloads": 1839,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29886,7 +29919,7 @@
 },
 "unsloth/Qwen2.5-32B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 52052,
+"downloads": 52067,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29897,7 +29930,7 @@
 },
 "unsloth/Qwen2.5-32B-bnb-4bit": {
 "abl": false,
-"downloads": 1597,
+"downloads": 1587,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29908,7 +29941,7 @@
 },
 "unsloth/Qwen2.5-3B": {
 "abl": false,
-"downloads": 1602,
+"downloads": 1343,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29919,7 +29952,7 @@
 },
 "unsloth/Qwen2.5-3B-Instruct": {
 "abl": false,
-"downloads": 15157,
+"downloads": 15654,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29930,7 +29963,7 @@
 },
 "unsloth/Qwen2.5-3B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 38283,
+"downloads": 42949,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29952,7 +29985,7 @@
 },
 "unsloth/Qwen2.5-3B-bnb-4bit": {
 "abl": false,
-"downloads": 3629,
+"downloads": 3635,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29974,7 +30007,7 @@
 },
 "unsloth/Qwen2.5-72B": {
 "abl": false,
-"downloads": 101,
+"downloads": 100,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29985,7 +30018,7 @@
 },
 "unsloth/Qwen2.5-72B-Instruct": {
 "abl": false,
-"downloads": 708,
+"downloads": 707,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -29996,7 +30029,7 @@
 },
 "unsloth/Qwen2.5-72B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 1895,
+"downloads": 1896,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30007,7 +30040,7 @@
 },
 "unsloth/Qwen2.5-72B-bnb-4bit": {
 "abl": false,
-"downloads": 755,
+"downloads": 784,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30018,7 +30051,7 @@
 },
 "unsloth/Qwen2.5-7B": {
 "abl": false,
-"downloads": 2733,
+"downloads": 2656,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30029,7 +30062,7 @@
 },
 "unsloth/Qwen2.5-7B-Instruct": {
 "abl": false,
-"downloads": 165945,
+"downloads": 166940,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30073,7 +30106,7 @@
 },
 "unsloth/Qwen2.5-7B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 78928,
+"downloads": 81495,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30095,7 +30128,7 @@
 },
 "unsloth/Qwen2.5-7B-bnb-4bit": {
 "abl": false,
-"downloads": 3145,
+"downloads": 3158,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30117,7 +30150,7 @@
 },
 "unsloth/Qwen2.5-Coder-0.5B": {
 "abl": false,
-"downloads": 591,
+"downloads": 594,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30128,7 +30161,7 @@
 },
 "unsloth/Qwen2.5-Coder-0.5B-Instruct": {
 "abl": false,
-"downloads": 10492,
+"downloads": 11173,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30139,7 +30172,7 @@
 },
 "unsloth/Qwen2.5-Coder-0.5B-Instruct-128K-GGUF": {
 "abl": false,
-"downloads": 8354,
+"downloads": 9297,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30150,7 +30183,7 @@
 },
 "unsloth/Qwen2.5-Coder-0.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 9553,
+"downloads": 10453,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30161,7 +30194,7 @@
 },
 "unsloth/Qwen2.5-Coder-0.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 3174,
+"downloads": 3379,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30172,7 +30205,7 @@
 },
 "unsloth/Qwen2.5-Coder-0.5B-bnb-4bit": {
 "abl": false,
-"downloads": 780,
+"downloads": 776,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30183,7 +30216,7 @@
 },
 "unsloth/Qwen2.5-Coder-1.5B": {
 "abl": false,
-"downloads": 1286,
+"downloads": 1290,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30194,7 +30227,7 @@
 },
 "unsloth/Qwen2.5-Coder-1.5B-Instruct": {
 "abl": false,
-"downloads": 6617,
+"downloads": 6427,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30205,7 +30238,7 @@
 },
 "unsloth/Qwen2.5-Coder-1.5B-Instruct-128K-GGUF": {
 "abl": false,
-"downloads": 10925,
+"downloads": 11759,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30216,7 +30249,7 @@
 },
 "unsloth/Qwen2.5-Coder-1.5B-Instruct-GGUF": {
 "abl": false,
-"downloads": 9871,
+"downloads": 12309,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30227,7 +30260,7 @@
 },
 "unsloth/Qwen2.5-Coder-1.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 12846,
+"downloads": 13122,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30238,7 +30271,7 @@
 },
 "unsloth/Qwen2.5-Coder-1.5B-bnb-4bit": {
 "abl": false,
-"downloads": 3136,
+"downloads": 3130,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30249,7 +30282,7 @@
 },
 "unsloth/Qwen2.5-Coder-14B": {
 "abl": false,
-"downloads": 378,
+"downloads": 385,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30260,7 +30293,7 @@
 },
 "unsloth/Qwen2.5-Coder-14B-Instruct": {
 "abl": false,
-"downloads": 2858,
+"downloads": 2826,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30271,7 +30304,7 @@
 },
 "unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF": {
 "abl": false,
-"downloads": 17385,
+"downloads": 18146,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30282,7 +30315,7 @@
 },
 "unsloth/Qwen2.5-Coder-14B-Instruct-GGUF": {
 "abl": false,
-"downloads": 13353,
+"downloads": 14185,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30293,7 +30326,7 @@
 },
 "unsloth/Qwen2.5-Coder-14B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 13006,
+"downloads": 12645,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30304,7 +30337,7 @@
 },
 "unsloth/Qwen2.5-Coder-14B-bnb-4bit": {
 "abl": false,
-"downloads": 953,
+"downloads": 976,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30315,7 +30348,7 @@
 },
 "unsloth/Qwen2.5-Coder-32B": {
 "abl": false,
-"downloads": 13341,
+"downloads": 13389,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30326,7 +30359,7 @@
 },
 "unsloth/Qwen2.5-Coder-32B-Instruct": {
 "abl": false,
-"downloads": 1087,
+"downloads": 1097,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30337,7 +30370,7 @@
 },
 "unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF": {
 "abl": false,
-"downloads": 17004,
+"downloads": 17705,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30348,7 +30381,7 @@
 },
 "unsloth/Qwen2.5-Coder-32B-Instruct-GGUF": {
 "abl": false,
-"downloads": 11577,
+"downloads": 12420,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30359,7 +30392,7 @@
 },
 "unsloth/Qwen2.5-Coder-32B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 5931,
+"downloads": 5948,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30370,7 +30403,7 @@
 },
 "unsloth/Qwen2.5-Coder-32B-bnb-4bit": {
 "abl": false,
-"downloads": 283,
+"downloads": 285,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30381,7 +30414,7 @@
 },
 "unsloth/Qwen2.5-Coder-3B": {
 "abl": false,
-"downloads": 789,
+"downloads": 784,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30392,7 +30425,7 @@
 },
 "unsloth/Qwen2.5-Coder-3B-Instruct": {
 "abl": false,
-"downloads": 56145,
+"downloads": 56360,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30403,7 +30436,7 @@
 },
 "unsloth/Qwen2.5-Coder-3B-Instruct-128K-GGUF": {
 "abl": false,
-"downloads": 9569,
+"downloads": 10395,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30414,7 +30447,7 @@
 },
 "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF": {
 "abl": false,
-"downloads": 10635,
+"downloads": 11846,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30425,7 +30458,7 @@
 },
 "unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 21806,
+"downloads": 21377,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30436,7 +30469,7 @@
 },
 "unsloth/Qwen2.5-Coder-3B-bnb-4bit": {
 "abl": false,
-"downloads": 1079,
+"downloads": 1015,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30447,7 +30480,7 @@
 },
 "unsloth/Qwen2.5-Coder-7B": {
 "abl": false,
-"downloads": 1261,
+"downloads": 1283,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30458,7 +30491,7 @@
 },
 "unsloth/Qwen2.5-Coder-7B-Instruct": {
 "abl": false,
-"downloads": 215006,
+"downloads": 216192,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30469,7 +30502,7 @@
 },
 "unsloth/Qwen2.5-Coder-7B-Instruct-128K-GGUF": {
 "abl": false,
-"downloads": 13954,
+"downloads": 14728,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30480,7 +30513,7 @@
 },
 "unsloth/Qwen2.5-Coder-7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 24067,
+"downloads": 29170,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30491,7 +30524,7 @@
 },
 "unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 74934,
+"downloads": 75629,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30502,7 +30535,7 @@
 },
 "unsloth/Qwen2.5-Coder-7B-bnb-4bit": {
 "abl": false,
-"downloads": 4863,
+"downloads": 5273,
 "family": "Qwen2.5 Coder",
 "label": "",
 "pinned": false,
@@ -30513,7 +30546,7 @@
 },
 "unsloth/Qwen2.5-Math-1.5B": {
 "abl": false,
-"downloads": 885,
+"downloads": 929,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30535,7 +30568,7 @@
 },
 "unsloth/Qwen2.5-Math-1.5B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 755,
+"downloads": 745,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30546,7 +30579,7 @@
 },
 "unsloth/Qwen2.5-Math-1.5B-bnb-4bit": {
 "abl": false,
-"downloads": 531,
+"downloads": 529,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30557,7 +30590,7 @@
 },
 "unsloth/Qwen2.5-Math-72B": {
 "abl": false,
-"downloads": 75,
+"downloads": 78,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30568,7 +30601,7 @@
 },
 "unsloth/Qwen2.5-Math-72B-Instruct": {
 "abl": false,
-"downloads": 73,
+"downloads": 75,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30579,7 +30612,7 @@
 },
 "unsloth/Qwen2.5-Math-72B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 75,
+"downloads": 78,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30590,7 +30623,7 @@
 },
 "unsloth/Qwen2.5-Math-72B-bnb-4bit": {
 "abl": false,
-"downloads": 69,
+"downloads": 72,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30601,7 +30634,7 @@
 },
 "unsloth/Qwen2.5-Math-7B": {
 "abl": false,
-"downloads": 479,
+"downloads": 488,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30612,7 +30645,7 @@
 },
 "unsloth/Qwen2.5-Math-7B-Instruct": {
 "abl": false,
-"downloads": 133,
+"downloads": 140,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30623,7 +30656,7 @@
 },
 "unsloth/Qwen2.5-Math-7B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 778,
+"downloads": 782,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -30634,7 +30667,7 @@
 },
 "unsloth/Qwen2.5-Math-7B-bnb-4bit": {
 "abl": false,
-"downloads": 571,
+"downloads": 543,
 "family": "Qwen2.5",
 "label": "",
 "pinned": false,
@@ -33393,9 +33426,42 @@
 "status": 200,
 "via": "author:unsloth"
 },
+"unsloth/Qwen4-35B-A3B": {
+"abl": false,
+"downloads": 0,
+"family": "Qwen4",
+"label": "",
+"pinned": false,
+"sha": "9b467e7598180d34a90bd4af55f7720b514627ab",
+"snapshot": "2026-12-04T18:55:45Z",
+"status": 200,
+"via": "author:unsloth"
+},
+"unsloth/Qwen4-35B-A3B-GGUF": {
+"abl": false,
+"downloads": 0,
+"family": "Qwen4",
+"label": "",
+"pinned": false,
+"sha": "85a51187d937d87d799be9a10fa30732ee31432c",
+"snapshot": "2026-12-04T18:55:43Z",
+"status": 200,
+"via": "author:unsloth"
+},
+"unsloth/Qwen4-35B-A3B-MLX-4bit": {
+"abl": false,
+"downloads": 0,
+"family": "Qwen4",
+"label": "",
+"pinned": false,
+"sha": "a24adf00bacd9ff46c46471bc98c6985fca48b9d",
+"snapshot": "2026-12-04T18:55:44Z",
+"status": 200,
+"via": "author:unsloth"
+},
 "unsloth/Reflection-Llama-3.1-70B": {
 "abl": false,
-"downloads": 68,
+"downloads": 63,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -33406,7 +33472,7 @@
 },
 "unsloth/Reflection-Llama-3.1-70B-GGUF": {
 "abl": false,
-"downloads": 1135,
+"downloads": 1161,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -33417,7 +33483,7 @@
 },
 "unsloth/Reflection-Llama-3.1-70B-bnb-4bit": {
 "abl": false,
-"downloads": 61,
+"downloads": 59,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -33505,7 +33571,7 @@
 },
 "unsloth/SmolLM-1.7B": {
 "abl": false,
-"downloads": 224,
+"downloads": 218,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33516,7 +33582,7 @@
 },
 "unsloth/SmolLM-1.7B-Instruct": {
 "abl": false,
-"downloads": 867,
+"downloads": 822,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33527,7 +33593,7 @@
 },
 "unsloth/SmolLM-1.7B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 93,
+"downloads": 89,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33538,7 +33604,7 @@
 },
 "unsloth/SmolLM-1.7B-bnb-4bit": {
 "abl": false,
-"downloads": 488,
+"downloads": 483,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33549,7 +33615,7 @@
 },
 "unsloth/SmolLM-135M": {
 "abl": false,
-"downloads": 574,
+"downloads": 559,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33560,7 +33626,7 @@
 },
 "unsloth/SmolLM-135M-Instruct": {
 "abl": false,
-"downloads": 576,
+"downloads": 566,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33571,7 +33637,7 @@
 },
 "unsloth/SmolLM-135M-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 560,
+"downloads": 554,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33582,7 +33648,7 @@
 },
 "unsloth/SmolLM-135M-bnb-4bit": {
 "abl": false,
-"downloads": 1109,
+"downloads": 1094,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33593,7 +33659,7 @@
 },
 "unsloth/SmolLM-360M": {
 "abl": false,
-"downloads": 788,
+"downloads": 731,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33604,7 +33670,7 @@
 },
 "unsloth/SmolLM-360M-Instruct": {
 "abl": false,
-"downloads": 136,
+"downloads": 132,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33615,7 +33681,7 @@
 },
 "unsloth/SmolLM-360M-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 104,
+"downloads": 100,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33626,7 +33692,7 @@
 },
 "unsloth/SmolLM-360M-bnb-4bit": {
 "abl": false,
-"downloads": 473,
+"downloads": 468,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33637,7 +33703,7 @@
 },
 "unsloth/SmolLM2-1.7B": {
 "abl": false,
-"downloads": 693,
+"downloads": 681,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33648,7 +33714,7 @@
 },
 "unsloth/SmolLM2-1.7B-Instruct": {
 "abl": false,
-"downloads": 1047,
+"downloads": 1050,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33659,7 +33725,7 @@
 },
 "unsloth/SmolLM2-1.7B-Instruct-GGUF": {
 "abl": false,
-"downloads": 2571,
+"downloads": 2947,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33670,7 +33736,7 @@
 },
 "unsloth/SmolLM2-1.7B-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 572,
+"downloads": 550,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33681,7 +33747,7 @@
 },
 "unsloth/SmolLM2-1.7B-bnb-4bit": {
 "abl": false,
-"downloads": 86,
+"downloads": 82,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33692,7 +33758,7 @@
 },
 "unsloth/SmolLM2-135M": {
 "abl": false,
-"downloads": 1856,
+"downloads": 1865,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33703,7 +33769,7 @@
 },
 "unsloth/SmolLM2-135M-Instruct": {
 "abl": false,
-"downloads": 7545,
+"downloads": 7519,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33714,7 +33780,7 @@
 },
 "unsloth/SmolLM2-135M-Instruct-GGUF": {
 "abl": false,
-"downloads": 57009,
+"downloads": 55703,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33725,7 +33791,7 @@
 },
 "unsloth/SmolLM2-135M-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 2219,
+"downloads": 2168,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33736,7 +33802,7 @@
 },
 "unsloth/SmolLM2-135M-bnb-4bit": {
 "abl": false,
-"downloads": 115,
+"downloads": 114,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33747,7 +33813,7 @@
 },
 "unsloth/SmolLM2-360M": {
 "abl": false,
-"downloads": 835,
+"downloads": 809,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33758,7 +33824,7 @@
 },
 "unsloth/SmolLM2-360M-Instruct": {
 "abl": false,
-"downloads": 2034,
+"downloads": 2028,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33769,7 +33835,7 @@
 },
 "unsloth/SmolLM2-360M-Instruct-GGUF": {
 "abl": false,
-"downloads": 3105,
+"downloads": 3122,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33780,7 +33846,7 @@
 },
 "unsloth/SmolLM2-360M-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 676,
+"downloads": 668,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33791,7 +33857,7 @@
 },
 "unsloth/SmolLM2-360M-bnb-4bit": {
 "abl": false,
-"downloads": 160,
+"downloads": 159,
 "family": "SmolLM",
 "label": "",
 "pinned": false,
@@ -33912,7 +33978,7 @@
 },
 "unsloth/Starling-LM-7B-beta": {
 "abl": false,
-"downloads": 177,
+"downloads": 178,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34000,7 +34066,7 @@
 },
 "unsloth/Yi-1.5-6B": {
 "abl": false,
-"downloads": 92,
+"downloads": 91,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34011,7 +34077,7 @@
 },
 "unsloth/Yi-1.5-6B-bnb-4bit": {
 "abl": false,
-"downloads": 96,
+"downloads": 95,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34253,7 +34319,7 @@
 },
 "unsloth/c4ai-command-r-08-2024": {
 "abl": false,
-"downloads": 578,
+"downloads": 571,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34264,7 +34330,7 @@
 },
 "unsloth/c4ai-command-r-08-2024-bnb-4bit": {
 "abl": false,
-"downloads": 327,
+"downloads": 324,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34275,7 +34341,7 @@
 },
 "unsloth/c4ai-command-r-plus-08-2024": {
 "abl": false,
-"downloads": 143,
+"downloads": 131,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34286,7 +34352,7 @@
 },
 "unsloth/c4ai-command-r-plus-08-2024-bnb-4bit": {
 "abl": false,
-"downloads": 225,
+"downloads": 233,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -34297,7 +34363,7 @@
 },
 "unsloth/codegemma-2b": {
 "abl": false,
-"downloads": 853,
+"downloads": 840,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34319,7 +34385,7 @@
 },
 "unsloth/codegemma-7b": {
 "abl": false,
-"downloads": 659,
+"downloads": 657,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -34330,7 +34396,7 @@
 },
 "unsloth/codegemma-7b-bnb-4bit": {
 "abl": false,
-"downloads": 880,
+"downloads": 883,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -34341,7 +34407,7 @@
 },
 "unsloth/codegemma-7b-it": {
 "abl": false,
-"downloads": 672,
+"downloads": 675,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -34352,7 +34418,7 @@
 },
 "unsloth/codegemma-7b-it-bnb-4bit": {
 "abl": false,
-"downloads": 758,
+"downloads": 762,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -34363,7 +34429,7 @@
 },
 "unsloth/codellama-13b-bnb-4bit": {
 "abl": false,
-"downloads": 563,
+"downloads": 551,
 "family": "Llama 13",
 "label": "",
 "pinned": false,
@@ -34396,7 +34462,7 @@
 },
 "unsloth/codellama-7b-bnb-4bit": {
 "abl": false,
-"downloads": 655,
+"downloads": 651,
 "family": "Llama 7",
 "label": "",
 "pinned": false,
@@ -34726,7 +34792,7 @@
 },
 "unsloth/gemma-1.1-2b-it": {
 "abl": false,
-"downloads": 777,
+"downloads": 771,
 "family": "Gemma 1",
 "label": "",
 "pinned": false,
@@ -34737,7 +34803,7 @@
 },
 "unsloth/gemma-1.1-2b-it-bnb-4bit": {
 "abl": false,
-"downloads": 535,
+"downloads": 527,
 "family": "Gemma 1",
 "label": "",
 "pinned": false,
@@ -34748,7 +34814,7 @@
 },
 "unsloth/gemma-1.1-7b-it": {
 "abl": false,
-"downloads": 594,
+"downloads": 588,
 "family": "Gemma 1",
 "label": "",
 "pinned": false,
@@ -34759,7 +34825,7 @@
 },
 "unsloth/gemma-1.1-7b-it-bnb-4bit": {
 "abl": false,
-"downloads": 498,
+"downloads": 495,
 "family": "Gemma 1",
 "label": "",
 "pinned": false,
@@ -34770,7 +34836,7 @@
 },
 "unsloth/gemma-2-27b": {
 "abl": false,
-"downloads": 4162,
+"downloads": 4142,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34781,7 +34847,7 @@
 },
 "unsloth/gemma-2-27b-bnb-4bit": {
 "abl": false,
-"downloads": 919,
+"downloads": 978,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34792,7 +34858,7 @@
 },
 "unsloth/gemma-2-27b-it": {
 "abl": false,
-"downloads": 2064,
+"downloads": 2119,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34803,7 +34869,7 @@
 },
 "unsloth/gemma-2-27b-it-bnb-4bit": {
 "abl": false,
-"downloads": 1906,
+"downloads": 1903,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34814,7 +34880,7 @@
 },
 "unsloth/gemma-2-2b": {
 "abl": false,
-"downloads": 11232,
+"downloads": 10057,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34825,7 +34891,7 @@
 },
 "unsloth/gemma-2-2b-bnb-4bit": {
 "abl": false,
-"downloads": 4813,
+"downloads": 4737,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34836,7 +34902,7 @@
 },
 "unsloth/gemma-2-2b-it": {
 "abl": false,
-"downloads": 15786,
+"downloads": 15920,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34847,7 +34913,7 @@
 },
 "unsloth/gemma-2-2b-it-bnb-4bit": {
 "abl": false,
-"downloads": 16335,
+"downloads": 16795,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34858,7 +34924,7 @@
 },
 "unsloth/gemma-2-9b": {
 "abl": false,
-"downloads": 7898,
+"downloads": 7808,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34869,7 +34935,7 @@
 },
 "unsloth/gemma-2-9b-bnb-4bit": {
 "abl": false,
-"downloads": 9505,
+"downloads": 9734,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34880,7 +34946,7 @@
 },
 "unsloth/gemma-2-9b-it": {
 "abl": false,
-"downloads": 14691,
+"downloads": 14821,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34891,7 +34957,7 @@
 },
 "unsloth/gemma-2-9b-it-bnb-4bit": {
 "abl": false,
-"downloads": 10640,
+"downloads": 10432,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34902,7 +34968,7 @@
 },
 "unsloth/gemma-2-it-GGUF": {
 "abl": false,
-"downloads": 3109,
+"downloads": 3128,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34913,7 +34979,7 @@
 },
 "unsloth/gemma-2b": {
 "abl": false,
-"downloads": 3977,
+"downloads": 3824,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34924,7 +34990,7 @@
 },
 "unsloth/gemma-2b-bnb-4bit": {
 "abl": false,
-"downloads": 848,
+"downloads": 842,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34935,7 +35001,7 @@
 },
 "unsloth/gemma-2b-it": {
 "abl": false,
-"downloads": 13783,
+"downloads": 13884,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -34946,7 +35012,7 @@
 },
 "unsloth/gemma-2b-it-bnb-4bit": {
 "abl": false,
-"downloads": 2448,
+"downloads": 2336,
 "family": "Gemma 2",
 "label": "",
 "pinned": false,
@@ -36453,7 +36519,7 @@
 },
 "unsloth/gemma-7b": {
 "abl": false,
-"downloads": 1373,
+"downloads": 1360,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -36464,7 +36530,7 @@
 },
 "unsloth/gemma-7b-bnb-4bit": {
 "abl": false,
-"downloads": 795,
+"downloads": 784,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -36475,7 +36541,7 @@
 },
 "unsloth/gemma-7b-it": {
 "abl": false,
-"downloads": 1617,
+"downloads": 1490,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -36486,7 +36552,7 @@
 },
 "unsloth/gemma-7b-it-bnb-4bit": {
 "abl": false,
-"downloads": 708,
+"downloads": 675,
 "family": "Gemma 7",
 "label": "",
 "pinned": false,
@@ -37520,7 +37586,7 @@
 },
 "unsloth/llama-2-13b": {
 "abl": false,
-"downloads": 553,
+"downloads": 547,
 "family": "Llama 2",
 "label": "",
 "pinned": false,
@@ -37531,7 +37597,7 @@
 },
 "unsloth/llama-2-13b-bnb-4bit": {
 "abl": false,
-"downloads": 537,
+"downloads": 532,
 "family": "Llama 2",
 "label": "",
 "pinned": false,
@@ -37542,7 +37608,7 @@
 },
 "unsloth/llama-2-7b": {
 "abl": false,
-"downloads": 13334,
+"downloads": 13187,
 "family": "Llama 2",
 "label": "",
 "pinned": false,
@@ -37553,7 +37619,7 @@
 },
 "unsloth/llama-2-7b-bnb-4bit": {
 "abl": false,
-"downloads": 1521,
+"downloads": 1497,
 "family": "Llama 2",
 "label": "",
 "pinned": false,
@@ -37564,7 +37630,7 @@
 },
 "unsloth/llama-2-7b-chat": {
 "abl": false,
-"downloads": 17073,
+"downloads": 16924,
 "family": "Llama 2",
 "label": "",
 "pinned": false,
@@ -37575,7 +37641,7 @@
 },
 "unsloth/llama-2-7b-chat-bnb-4bit": {
 "abl": false,
-"downloads": 652,
+"downloads": 638,
 "family": "Llama 2",
 "label": "",
 "pinned": false,
@@ -37586,7 +37652,7 @@
 },
 "unsloth/llama-3-70b-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 553,
+"downloads": 549,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -37597,7 +37663,7 @@
 },
 "unsloth/llama-3-70b-bnb-4bit": {
 "abl": false,
-"downloads": 356,
+"downloads": 405,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -37608,7 +37674,7 @@
 },
 "unsloth/llama-3-8b": {
 "abl": false,
-"downloads": 13090,
+"downloads": 13063,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -37619,7 +37685,7 @@
 },
 "unsloth/llama-3-8b-Instruct": {
 "abl": false,
-"downloads": 31473,
+"downloads": 31161,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -37630,7 +37696,7 @@
 },
 "unsloth/llama-3-8b-Instruct-bnb-4bit": {
 "abl": false,
-"downloads": 51765,
+"downloads": 32305,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -37641,7 +37707,7 @@
 },
 "unsloth/llama-3-8b-bnb-4bit": {
 "abl": false,
-"downloads": 17682,
+"downloads": 17383,
 "family": "Llama 3",
 "label": "",
 "pinned": false,
@@ -37894,7 +37960,7 @@
 },
 "unsloth/mistral-7b": {
 "abl": false,
-"downloads": 1165,
+"downloads": 1477,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37905,7 +37971,7 @@
 },
 "unsloth/mistral-7b-bnb-4bit": {
 "abl": false,
-"downloads": 4135,
+"downloads": 3732,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37916,7 +37982,7 @@
 },
 "unsloth/mistral-7b-instruct-v0.1-bnb-4bit": {
 "abl": false,
-"downloads": 179,
+"downloads": 181,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37927,7 +37993,7 @@
 },
 "unsloth/mistral-7b-instruct-v0.2": {
 "abl": false,
-"downloads": 919,
+"downloads": 911,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37938,7 +38004,7 @@
 },
 "unsloth/mistral-7b-instruct-v0.2-bnb-4bit": {
 "abl": false,
-"downloads": 4504,
+"downloads": 4508,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37949,7 +38015,7 @@
 },
 "unsloth/mistral-7b-instruct-v0.3": {
 "abl": false,
-"downloads": 8688,
+"downloads": 9069,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37960,7 +38026,7 @@
 },
 "unsloth/mistral-7b-instruct-v0.3-bnb-4bit": {
 "abl": false,
-"downloads": 9882,
+"downloads": 9629,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37971,7 +38037,7 @@
 },
 "unsloth/mistral-7b-v0.2": {
 "abl": false,
-"downloads": 234,
+"downloads": 231,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37982,7 +38048,7 @@
 },
 "unsloth/mistral-7b-v0.2-bnb-4bit": {
 "abl": false,
-"downloads": 160,
+"downloads": 165,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -37993,7 +38059,7 @@
 },
 "unsloth/mistral-7b-v0.3": {
 "abl": false,
-"downloads": 2993,
+"downloads": 3050,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -38004,7 +38070,7 @@
 },
 "unsloth/mistral-7b-v0.3-bnb-4bit": {
 "abl": false,
-"downloads": 400014,
+"downloads": 400114,
 "family": "Mistral",
 "label": "",
 "pinned": false,
@@ -38092,7 +38158,7 @@
 },
 "unsloth/phi-2": {
 "abl": false,
-"downloads": 524,
+"downloads": 522,
 "family": "Phi 2",
 "label": "",
 "pinned": false,
@@ -38312,7 +38378,7 @@
 },
 "unsloth/tinyllama": {
 "abl": false,
-"downloads": 1361,
+"downloads": 1350,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38323,7 +38389,7 @@
 },
 "unsloth/tinyllama-bnb-4bit": {
 "abl": false,
-"downloads": 3125,
+"downloads": 3037,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38334,7 +38400,7 @@
 },
 "unsloth/tinyllama-chat": {
 "abl": false,
-"downloads": 988,
+"downloads": 982,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38345,7 +38411,7 @@
 },
 "unsloth/tinyllama-chat-bnb-4bit": {
 "abl": false,
-"downloads": 1700,
+"downloads": 1718,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38411,7 +38477,7 @@
 },
 "unsloth/yi-34b-bnb-4bit": {
 "abl": false,
-"downloads": 106,
+"downloads": 112,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38433,7 +38499,7 @@
 },
 "unsloth/yi-6b": {
 "abl": false,
-"downloads": 189,
+"downloads": 188,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38444,7 +38510,7 @@
 },
 "unsloth/yi-6b-bnb-4bit": {
 "abl": false,
-"downloads": 544,
+"downloads": 539,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38455,7 +38521,7 @@
 },
 "unsloth/zephyr-sft": {
 "abl": false,
-"downloads": 316,
+"downloads": 315,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38466,7 +38532,7 @@
 },
 "unsloth/zephyr-sft-bnb-4bit": {
 "abl": false,
-"downloads": 577,
+"downloads": 565,
 "family": "Other",
 "label": "",
 "pinned": false,
@@ -38603,8 +38669,8 @@
 "downloads": 327,
 "family": "DeepSeek V4",
 "pinned": true,
-"sha": "f97d27d62bd14cd88e0377c81a08ac1689f197e4",
-"snapshot": "2026-11-15T02:36:25Z",
+"sha": "c955e601f4621a856623df3036e10e164fc28d0c",
+"snapshot": "2026-12-04T18:55:41Z",
 "status": 200
 },
 "webmp3/Sakura-MiniMax-H3-Uncensored-GGUF": {
@@ -38638,7 +38704,7 @@
 },
 "wxzhang/dpo-selective-redteaming": {
 "abl": false,
-"downloads": 39,
+"downloads": 41,
 "family": "Other",
 "pinned": true,
 "sha": "b1209aef79f5983cee3be3628cc34ffac8f392b0",

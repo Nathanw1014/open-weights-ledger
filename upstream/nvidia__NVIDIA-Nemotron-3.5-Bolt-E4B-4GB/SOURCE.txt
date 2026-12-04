@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB
-main commit at snapshot: 0e5d71fc20036486786f71befa103d23a97b79b1
-snapshot taken: 2026-11-24T18:45:28Z
+main commit at snapshot: f42033d1f1cbbb6c01610ee05d33644e7a611f49
+snapshot taken: 2026-12-04T18:55:46Z

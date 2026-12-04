@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Jerome-Dej/Caveling-2-Mini-Gufo-GGUF
+main commit at snapshot: 9fb91f316b9dd736a514019cc42f5c4bb6a5dbfb
+snapshot taken: 2026-12-04T18:55:54Z

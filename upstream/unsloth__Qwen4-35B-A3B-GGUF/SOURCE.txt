@@ -1,0 +1,3 @@
+repo: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+main commit at snapshot: 85a51187d937d87d799be9a10fa30732ee31432c
+snapshot taken: 2026-12-04T18:55:39Z
