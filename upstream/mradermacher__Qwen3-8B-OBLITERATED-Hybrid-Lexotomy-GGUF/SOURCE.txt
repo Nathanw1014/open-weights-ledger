@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwen3-8B-OBLITERATED-Hybrid-Lexotomy-GGUF
+main commit at snapshot: 0f83d664689d92b7a996ec33e6a01748a794fa04
+snapshot taken: 2026-12-05T18:58:34Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Rioky/Mistral-Small-4-119B-2603-heretic-gguf
+main commit at snapshot: b3b973b5728c8c176d2c9be6fcfb2e334682033d
+snapshot taken: 2026-12-05T18:58:41Z

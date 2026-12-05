@@ -1,0 +1,3 @@
+repo: https://huggingface.co/llmfan46/LongCat-Flash-Lite-Sparse-Ultra-Uncensored-Heretic-Native-MTP-And-LSA-Preserved-GGUF
+main commit at snapshot: dfaf098a312fe15b5d53876b2b9fdd35cb67de65
+snapshot taken: 2026-12-05T18:58:45Z

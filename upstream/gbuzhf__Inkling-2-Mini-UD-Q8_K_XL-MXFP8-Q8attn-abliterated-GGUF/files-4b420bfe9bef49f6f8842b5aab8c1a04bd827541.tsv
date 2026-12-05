@@ -1,0 +1,10 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Inkling-2-Mini-UD-Q8_K_XL-MXFP8-Q8attn-ablit-orcarouter.gguf	17899852512	71f835c83465c809b5af862feef4c483dd9507f5632f4d49e79e7e05085194d5	sha256
+Inkling-2-Mini-UD-Q8_K_XL-MXFP8-Q8attn-ablit.gguf	17899852512	f8bd8947d29c4063127fc4d3553372249102cec1de33457f7c045c02e1fd7673	sha256
+Inkling-2-Mini-UD-Q8_K_XL-MXFP8-Q8attn.gguf	17899852512	9a0a84264958a3750e57378d94e087f830397a213de65a222e10bd34e2acc4c6	sha256
+cp12_banner.png	527144	7096406a66e035a11bc5d1fededbb9d536ff75e9e5f0d5444dcf7bb7cc4bfc11	sha256
+dspark-Inkling-2-Mini-Q8_0.gguf	402278560	2ec78510da837e8fc3be54a14757a0c5fbd2d8d9e85a0d92853fafdf674f3773	sha256
+llamacpp-unsloth-inkling-cp12-linux.tar.xz	556489724	8c8580c6a9619e0fee3e8b9571873dc8b8bb38305a278c218681aece0c1dfb5c	sha256
+llamacpp-unsloth-inkling-cp12.tar.xz	549840324	cb375ff0a294f47266dda976ad1642a0e0390e3ab4e688847f0fe4107d5545e7	sha256
+mmproj-F16.gguf	639348160	3bff75ffeb2d6e0371ba7bd42e30d26a7d98aea681fa44b03b5a20891cfa2c5f	sha256
+mmproj-Q8_0.gguf	343453120	989fa85ab2e3ebdf86c82ab54ef17a29de387234a49c51c4045021c2d7ee7cb5	sha256

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/PersonneAdmin/Qwen4-35B-A3B-OBLITERATED-GGUF
+main commit at snapshot: acde1b84d9f59c85ab58fb7b6413633a23a6b685
+snapshot taken: 2026-12-05T18:58:32Z

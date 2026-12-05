@@ -1,0 +1,9 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+MoziAier-35B-A3B-V4.0-IQ3_XXS-Qwen4-35B-A3B.gguf	26495695904	2cbe34d30df4ad0ed77c1b2fbe9352040d3656e37132baf88e454e1f007ba333	sha256
+MoziAier-35B-V4.0-mmproj-Q8_0-qwen4.0-35B.gguf	614194272	90608999f4718fcb68f02efb7ebe0268c30cee68a2e7004c82621c2a68dc0aea	sha256
+V4.0/assets/bench_qwen4_official.png	140697	2e8b223fd78987c26a42263fb1af2fc24628a81c78dacd5ed3f22734dcacd61c	sha256
+V4.0/assets/poster-dark-1200x630.png	464259	d037ca563bed2496bf804adb0c47cc24d1c43a15e83de85d0f1a3d909d67b951	sha256
+V4.0/assets/poster-dark-1600x900.png	708651	cb6d05ade2bf057c12cbad860b61b1e4fb678df7c5e7cc01c70c57a2f8f3bbd7	sha256
+V4.0/assets/poster-light-1200x630.png	359211	421b91e68dda233276db73cea80f3fa92fc355e32e7468add899e6a81b4b57f2	sha256
+V4.0/assets/poster-light-1600x900.png	531524	8d04349f49f0bbcdeff46430b47456c686d9790cfd757eb119147a88164573d0	sha256
+V4.0/assets/quant_vs_ppl.png	141732	35a4e6a7e785ff815353d2fb6ce83ff922458924422698c1d0bbbfb9ad300f53	sha256

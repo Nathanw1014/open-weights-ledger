@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Userb1az/gpt-oss-120b-BF16-abliterated-GGUF
+main commit at snapshot: df9e70417048429e78c98d40aab36c4406c6a491
+snapshot taken: 2026-12-05T18:58:16Z

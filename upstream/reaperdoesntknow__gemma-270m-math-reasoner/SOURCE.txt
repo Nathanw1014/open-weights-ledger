@@ -1,3 +1,3 @@
 repo: https://huggingface.co/reaperdoesntknow/gemma-270m-math-reasoner
-main commit at snapshot: fec815312c4e723c2318aeb76e486e01defcfd7b
-snapshot taken: 2026-12-04T18:55:36Z
+main commit at snapshot: 98aa1350a5f6a1c8c01778009615978e2e2db547
+snapshot taken: 2026-12-05T18:57:42Z

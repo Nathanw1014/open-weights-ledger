@@ -1,0 +1,3 @@
+repo: https://huggingface.co/dmognie/Qwen4-35B-A3B-OBLITERATED-GGUF
+main commit at snapshot: 6a04ed5bc9d472aec0bd130ad5d40d6bc7143d66
+snapshot taken: 2026-12-05T18:58:32Z

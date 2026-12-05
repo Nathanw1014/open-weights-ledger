@@ -1,0 +1,3 @@
+repo: https://huggingface.co/fairy322/Total04-DeepSeek-R1-Distill-Llama-70B-heretic-i1-GGUF
+main commit at snapshot: 42931d43d0874208f7472a11cb739d7261a5520c
+snapshot taken: 2026-12-05T18:58:44Z

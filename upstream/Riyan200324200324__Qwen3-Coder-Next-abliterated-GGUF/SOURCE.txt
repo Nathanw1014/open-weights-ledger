@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Riyan200324200324/Qwen3-Coder-Next-abliterated-GGUF
+main commit at snapshot: c738b7e187222999808f7503f0923706d892782a
+snapshot taken: 2026-12-05T18:58:13Z

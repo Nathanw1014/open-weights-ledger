@@ -1,0 +1,3 @@
+repo: https://huggingface.co/IceKnight/Qwen4-35B-A3B-OBLITERATED-GGUF
+main commit at snapshot: f1e47ad09b73488f9f4373fd2faac69609ff4857
+snapshot taken: 2026-12-05T18:58:36Z

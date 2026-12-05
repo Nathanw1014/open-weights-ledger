@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-i1-GGUF
-main commit at snapshot: ae4c2eaf54fecb065b253fdb0dadeaaf17e40b6e
-snapshot taken: 2026-11-23T18:43:19Z
+main commit at snapshot: ccd4f30188f26a0e2bab7ce47a3a986f3697ed31
+snapshot taken: 2026-12-05T18:58:44Z
