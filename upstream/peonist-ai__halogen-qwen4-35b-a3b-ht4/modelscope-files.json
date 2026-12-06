@@ -1,0 +1,20 @@
+[
+{
+"Path": "qwen4-35b-a3b-drafter-v1.hgn",
+"Sha256": "d599ff0012f21ab9bb04b54cc30a82a6101034f0e8e7c8977dc15b03206e0d40",
+"IsLFS": true,
+"CommittedDate": 1796535924
+},
+{
+"Path": "qwen4-35b-a3b-ht4-ngram.hgn",
+"Sha256": "a26a3cbd62b7fcf0c2a0ce612c73485d309ba390118e48eee01bdc6549f84ec0",
+"IsLFS": true,
+"CommittedDate": 1796535924
+},
+{
+"Path": "qwen4-35b-a3b-ht4.hgn",
+"Sha256": "77fe2562e9003e52ec0029a947a90f110a2f6f758ff49c0d8d30be1b2827bab4",
+"IsLFS": true,
+"CommittedDate": 1796535924
+}
+]

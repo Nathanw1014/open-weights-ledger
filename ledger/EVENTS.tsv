@@ -5728,3 +5728,116 @@ time	repo	event	detail
 2026-12-05T20:12:09Z	unsloth/ERNIE-4.5-21B-A3B-PT-GGUF	PF-TORRENT-ADDED	torrent btih:c76a109e7610b0913bcae77c06cdc878140d28e2, pinned to de45a831ceac3c876bb63f39bc60406a7d07e3bb, 0 seeds
 2026-12-05T20:12:11Z	unsloth/ERNIE-4.5-21B-A3B-Thinking-GGUF	PF-TORRENT-ADDED	torrent btih:bd8c70c5b2b54807c21c26b9dace74c51ffad4e3, pinned to b1fa62d9e5864da596c78a0fb5cc02e5ffba336c, 0 seeds
 2026-12-05T20:15:17Z	unsloth/gemma-2b-bnb-4bit	PF-TORRENT-ADDED	torrent btih:a4ae367043b4b9cb2fde1a5e22f696d7a829355d, pinned to ee801bdc9451d4427d251f6377f5df1f67785e19, 0 seeds
+2026-12-06T18:45:19Z	beamster/DeepSeek-V4.1-Flash-1017-Sushi-STQ-1.75bpw	MAIN-MOVED	321924e0715ba43ce3744758762c52f00b7a7324 -> 609b425cb2028453350f81c8940f949b50e6c50f
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	MAIN-MOVED	46f78c5d12c03db84f6df5b50af88bbd5fb86e43 -> 549c10e1d31fb691cfbbedadaf70f39f7edf65b9
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-IQ2_XXS.gguf 9f3834462d6a82fe258a3134746ff5cadb5fa7b5b9a001fc73e58de3125cf1f3 -> fad7f84e1b445eb2363ac62360493b27eb19b1bb041743beafd0cf262db73331
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-IQ4_XS.gguf bed5ddc56e5db17d1bbdd077271735c38596909e5d0f2498d89bf35cb8affe32 -> 2be439964d9220d80b6f5730ada901efbaf556a5f28c1073a15d920e4d298347
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-Q4_K_L.gguf cd9a0262aa076cd8e01eed27ce9bc218d18e7c03a2ed8b637bab147eab992b56 -> 23960993e219861f2b3e64d8d999437e408f00ad7f98c4f3bd059f0f55f66e78
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-Q4_K_M.gguf bdae71debb3ba04550ba5841b12b6c2d7657a2aed4676de8270f042b4e532580 -> 8d5eb9ead640778a3b5972edfc5d93f1ec3aed1a77d037e5670cacbe03df8862
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-Q5_K_L.gguf 520fe5d6aa1789528622b37954cfea2308ae838771b1f0e5aeaf9dd5dcaaa40c -> 812ba7b601def61f2e66d1840a502582dc2ed0056376223c39cfd52c0c20c181
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-Q5_K_M.gguf 8fc6f9076d2150ac1e49a268e493cda8bc46a475ac697030b11cfb62ccd103bf -> 42fa5034593934567a9b40a4ac5df26dd3d77b1906f625c26215f0febd46b43e
+2026-12-06T18:45:19Z	ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF	REUPLOAD	Qwen3.8-27B-Omnimerge-v6-Q6_K.gguf c95858a9b5ab6dc23af0219cfa9a062805f6a593e6ad5d344160783886720f86 -> b6c9579d568aad269692fa3d92bd145519068977181850b670e321d2d783e578
+2026-12-06T18:45:19Z	reaperdoesntknow/SMOLM2Prover	MAIN-MOVED	afd7278e15e10f26a13ba95f762c3bca0aaa1f90 -> 2c0a767eb431d8230b6c92f849d2acd769803683
+2026-12-06T18:45:21Z	reaperdoesntknow/SMOLM2Prover-GGUF	MAIN-MOVED	223ccc6e0a10b2b861b354c49056d30b03e67748 -> 86f52ae23a2811188a904bdcdb9722aa2dada5a2
+2026-12-06T18:45:22Z	reaperdoesntknow/gemma-270m-math-reasoner	MAIN-MOVED	98aa1350a5f6a1c8c01778009615978e2e2db547 -> b04668272dcaa8cd4507277b884207f9019c0400
+2026-12-06T18:45:24Z	nvidia/Nemotron-Labs-Sigma-3B-instruct	MAIN-MOVED	a291d85d0043eccf8d9e5526085abe898c4ffc5d -> 82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30
+2026-12-06T18:45:25Z	unsloth/Qwen4-35B-A3B-MLX-4bit	MAIN-MOVED	a24adf00bacd9ff46c46471bc98c6985fca48b9d -> f8a506500fc92edbc677b9155bf561745b85d942
+2026-12-06T18:45:26Z	nvidia/Nemotron-Labs-Sigma-distill-spec-3B	MAIN-MOVED	e859a2f8c8db311ca3616adc7948ab559fcdc0cd -> a940bf298d9e3a9674b418a73a14c2447061b5a6
+2026-12-06T18:45:28Z	nvidia/Nemotron-Labs-Sigma-8B-instruct	MAIN-MOVED	464f55dc9600e3264fc6475d9c05d62d975bb18f -> cd032e1bb5e3890d285b0e30ea189ebd1f889f12
+2026-12-06T18:45:29Z	nvidia/Nemotron-Labs-Sigma-distill-3B-nfe4	MAIN-MOVED	09c48123f86198992277409f433fb1a6c19fccff -> c57bed9b80e3630c8f11f7c6e0df80884e9279b3
+2026-12-06T18:45:31Z	nvidia/Nemotron-Labs-Sigma-3B	MAIN-MOVED	0a02a4e90e3fd4fce5d8b301596fc630212d8b21 -> a1ce62ecb9fcc25e5cfba7eff81e3e6ee5173ebd
+2026-12-06T18:45:32Z	nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8	MAIN-MOVED	d803314ccba19fadd7b48fddca9e127b75ad3c7c -> f97bbf6d2d333296241a5587cb03568f6a0e944a
+2026-12-06T18:45:32Z	nvidia/Nemotron-Labs-Sigma-8B	MAIN-MOVED	3371109334eefa32badda18b095b0d02bc20c638 -> 1ce07d33fb6af06b6d2bf8a60decd360f114caa8
+2026-12-06T18:45:35Z	nvidia/Nemotron-Labs-Sigma-distill-8B-nfe4	MAIN-MOVED	790c3cce5c802db8123f8cfe9c44a98c85a84662 -> a0d7c889d6087e293857748b5a18c7ce37ed2f10
+2026-12-06T18:45:35Z	nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16	MAIN-MOVED	f81bb4772578df3899b3f3727d4c00d25457759c -> 46fc66b26da987151c54697630c33d3ff4b8b4f9
+2026-12-06T18:45:37Z	nvidia/Nemotron-Labs-Sigma-distill-spec-8B	MAIN-MOVED	8138dc99c0b75177e8bfebc2423b2d5dcec0ddbb -> 2127d610bf64316807d120420025f1fdd2db78ae
+2026-12-06T18:45:38Z	nvidia/Nemotron-Labs-Sigma-distill-8B-nfe2	MAIN-MOVED	1b046c494833e552bb259ee7e5722414cf6476b8 -> 22b79cc558b90af79c259b811a56f28ee52addb3
+2026-12-06T18:45:39Z	nvidia/Nemotron-Labs-Sigma-distill-3B-nfe16	MAIN-MOVED	4b37cdc580746931536c5d76856bddd518bd7975 -> 82add3b03306c79a5c339a51a8534abd3c96ab37
+2026-12-06T18:45:40Z	nvidia/Nemotron-Labs-Sigma-distill-3B-nfe8	MAIN-MOVED	acccc259d6628fba589754444ba95e70a2d6d4a0 -> 7aba5fd3190b026e21ac7864d27010ac2b4590cd
+2026-12-06T18:45:42Z	nvidia/Nemotron-Labs-Sigma-distill-3B-nfe2	MAIN-MOVED	f5589db3d533c74e9696db6f4291ea8705e4fb1b -> 851fe8c57132f57efd2c90e9f0c787558cb47eeb
+2026-12-06T18:45:42Z	SC117/Qwen4-35B-A3B-abliterated-UD-GGUF	MAIN-MOVED	e37cb4dda0a125f1c3e62d882235c7513ee670f6 -> d233ec9c6dfd4a9057409e58a7bd2a007f70f9c0
+2026-12-06T18:45:43Z	SC117/Qwen4-35B-A3B-abliterated-Strata	MAIN-MOVED	351f55eaa07218d7d43b9d68cfcc56e3bd1b7af8 -> 9a1cd5b5a7d0df6f1faf4140c79a7abe2ac69304
+2026-12-06T18:45:45Z	Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF	NEW-REPO	main c2985efe37c42e581ccc93eebf6f13bbb5cfacea, 36 weight files, 39 hash versions in history
+2026-12-06T18:45:45Z	dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF	NEW-REPO	main 8fe238d3b4108489536ac46a50f2b7f59f104ca0, 9 weight files, 9 hash versions in history
+2026-12-06T18:45:47Z	mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF	MAIN-MOVED	8f8399e0a52fb2cfd562797ae55cc4881bab105a -> 76b4e1a2a0d16c992138080a966aa00427064904
+2026-12-06T18:45:48Z	mr-andrey-isachenko/Tenet-Qwen3.6-35B-A3B-Abliterated-Unslop-v3-GGUF	MAIN-MOVED	decadb17450021512fce5faac531a7be44c44e08 -> 216023d96b4d731b65ca96989f18b957ca8cb6b2
+2026-12-06T18:45:48Z	IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF	NEW-REPO	main d055229bd243badba4a45ff074b2a403c80b1077, 8 weight files, 10 hash versions in history
+2026-12-06T18:45:50Z	OBLITERATUS/Qwen4-35B-A3B-OBLITERATED	NEW-REPO	main f0e908ccd78b6138c1282bf95c45c3750c72a148, 7 weight files, 7 hash versions in history
+2026-12-06T18:45:50Z	mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-i1-GGUF	NEW-REPO	main f27bbef07264b49436337e4e0e552b8e43ce3600, 25 weight files, 25 hash versions in history
+2026-12-06T18:45:50Z	mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-i1-GGUF	NEW-REPO	main 80c5eda24b14ae9a9e0ad6b9979305cdb89d59ac, 25 weight files, 25 hash versions in history
+2026-12-06T18:45:53Z	mradermacher/Qwen4-35B-A3B-OBLITERATED-GGUF	NEW-REPO	main e1112a2f493d366e3bca4f36dc8b9c89e4ad4187, 13 weight files, 13 hash versions in history
+2026-12-06T18:45:54Z	mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-GGUF	NEW-REPO	main 800cf925948ceaca97373eb7104c9ce2c5b886ba, 11 weight files, 11 hash versions in history
+2026-12-06T18:45:54Z	mradermacher/Qwen2.5-7B-Instruct-OBLITERATED-BF16-v1-i1-GGUF	NEW-REPO	main 42cd2b0104d64cc04730891500f0e167e4a84418, 25 weight files, 25 hash versions in history
+2026-12-06T18:45:58Z	mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-GGUF	NEW-REPO	main 919b250db9abbf1c6e7bbd67e76a26bc143849fd, 11 weight files, 11 hash versions in history
+2026-12-06T18:45:58Z	mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-GGUF	NEW-REPO	main 3623491a1cda828dfb60c34e68a82797b14e96f8, 29 weight files, 29 hash versions in history
+2026-12-06T18:45:58Z	Aurealibe/Qwen4-35B-A3B-OBLITERATED-GGUF	NEW-REPO	main 83b0176535f2b14367eaf89edb33257444de199d, 1 weight files, 1 hash versions in history
+2026-12-06T18:46:00Z	mradermacher/Qwen3.8-Flash-Next-OBLITERATED-BF16-v1-i1-GGUF	NEW-REPO	main d2ffa13fc1ad62f2b545e0532a95c4cf08d2d38f, 43 weight files, 43 hash versions in history
+2026-12-06T18:46:01Z	mradermacher/Qwen4-35B-A3B-OBLITERATED-i1-GGUF	NEW-REPO	main dc78efc73737c9d65ffeed34995082e0505072da, 24 weight files, 24 hash versions in history
+2026-12-06T18:46:01Z	OBLITERATUS/Qwen4-35B-A3B-OBLITERATED-GGUF	NEW-REPO	main 3a17b19e4d9a68de131b33bb14e1fda44ec41a34, 3 weight files, 3 hash versions in history
+2026-12-06T18:46:04Z	mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF	MAIN-MOVED	c6453f674da4d30f5737092d9371114cae3ca063 -> e3a9111856b987a3863334d521f1d7472e6ec3b1
+2026-12-06T18:46:05Z	OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF	MAIN-MOVED	22b3c11c2697ae61c130e0dccda436f85d51557a -> a7805ef09980780ec6bdfbbbe2568bbafb5c10e7
+2026-12-06T18:46:05Z	yanauto/Qwen4-35B-A3B-Heretic	NEW-REPO	main dbf507377795c4c67242b4b1b5aa64e34f2c9688, 48 weight files, 53 hash versions in history
+2026-12-06T18:46:07Z	AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF	MAIN-MOVED	cad1f6be6a0dfaf5fa1fbdd47b2f7a18dd547681 -> ba0c5c9d155d34392e68273e50d182deee651f1d
+2026-12-06T18:46:07Z	aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF	NEW-REPO	main a3f8a3a4175c8090f80855fce7b71f5fb447e081, 11 weight files, 11 hash versions in history
+2026-12-06T18:46:08Z	Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt	MAIN-MOVED	637d4340a1dc1b867e0afc01c53f094e04b4db57 -> de23d1766018592300672d53290b119fc8f467ca
+2026-12-06T18:46:08Z	Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt	REUPLOAD	Qwen4-35B-A3B-Uncensored-NVFP4.basalt 599931565d9400577d632e2fa5eac03b17a182e0195dbd5f2dd9f1f1dc14113f -> ce2369c08994d2dcd061969daea6cbb1cd082a0a94c84307a7e136dadc616229
+2026-12-06T18:46:12Z	peonist-ai/halogen-qwen3.8-27b-ht4	MAIN-MOVED	d58208ae914c5f73abafeb06231e12c02c19d9ef -> 467fa0f730907dbdf47efb5df7e180ee5fcd4051
+2026-12-06T18:46:12Z	peonist-ai/halogen-qwen3.8-flash-next	MAIN-MOVED	3842e1096091b74d1e62c1651bc6cf88dd6e063b -> 3cd2e5fd0d894bcbaa1986a1d7068e7b9064ef29
+2026-12-06T18:46:14Z	dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF	NEW-REPO	main 0f8c3565aecedec3d233f20a5bd5ffb1f7b4fa1a, 19 weight files, 19 hash versions in history
+2026-12-06T18:46:15Z	Quat3rnion/Qwen4-35B-A3B-abliterated-Halogen	NEW-REPO	main fbda15069e3f5ab08eedfde49de638e233f28aad, 0 weight files, 0 hash versions in history
+2026-12-06T18:46:16Z	peonist-ai/halogen-qwen4-35b-a3b-ht4	NEW-REPO	main 62321d54c416ef85165977efba0c3e96d542b9a1, 5 weight files, 5 hash versions in history
+2026-12-06T18:46:17Z	mradermacher/Huihui-Qwen3.8-Flash-Next-abliterated-i1-GGUF	MAIN-MOVED	b171d56e48e3c9095c31dee38c53d80333bf9213 -> 04b99e7bba0a16ce479afae592bceb9e781de5ff
+2026-12-06T19:44:17Z	unsloth/MOSS-Image-Base-GGUF	PF-TORRENT-UPDATED	pinned 63e7dee4bdc4254f125a704913edd84a3291b80f -> f621aa285f779e8305553686c8fe8826d3b65bde; btih:18962174e04fe1f12917c398bbfd3b74ec4484ca -> btih:425df06831712566d59311cf610d3c54ab81811b
+2026-12-06T19:44:21Z	unsloth/MOSS-Image-SFT-GGUF	PF-TORRENT-UPDATED	pinned a013f7442e672e67b21f485b4b4f369df5500847 -> 40d3b35cea314e6069cd09bd5ac9a4005760b3b1; btih:7947eb32c55449053a6a6e21a85d24a5768d0d35 -> btih:a1efa81e327e6dda6cdeaffc1884bebafe309bc4
+2026-12-06T19:55:53Z	unsloth/gemma-4-12b	PF-TORRENT-ADDED	torrent btih:8ccaaeeaa03656d45852923d7a209fbf6c4c608e, pinned to 58b3dce752dde870e08f7ef63214e599ecd6e762, 0 seeds
+2026-12-06T19:55:58Z	unsloth/gemma-4-26B-A4B	PF-TORRENT-ADDED	torrent btih:a46a755339e42d599ca85a059d2f0cca5d9106b4, pinned to 86ff644f1d9ae47939ea7d980ba5390a36d6e662, 0 seeds
+2026-12-06T19:56:00Z	unsloth/gemma-4-26b-a4b-it-MLX-8bit	PF-TORRENT-ADDED	torrent btih:a0d2055aed234c2892f5f4f86fa47c4955cdb249, pinned to 4b2f789bb64eded9c1773765dbd8b3e23c176d40, 0 seeds
+2026-12-06T19:56:08Z	unsloth/gemma-4-26b-a4b-it-UD-MLX-4bit	PF-TORRENT-ADDED	torrent btih:33b7579371dd1bab92de1d9d1557776fde220a8a, pinned to ea6005b2a9b3dda91bcb26cb94a6ddf3a2eea4df, 0 seeds
+2026-12-06T19:56:10Z	unsloth/gemma-4-31B	PF-TORRENT-ADDED	torrent btih:4423c598ad3eee1dea3efc337732fb7389c5fd26, pinned to 1d29c62af66a0ec508379d2ef62f6d131fb42814, 0 seeds
+2026-12-06T19:56:13Z	unsloth/gemma-4-31B-it	PF-TORRENT-ADDED	torrent btih:705004bf3805c0e9c670dc3a6bf1878e52784d8f, pinned to 51c9f6265ea38755c708a6e356dfc1af4a436e35, 0 seeds
+2026-12-06T19:56:15Z	unsloth/gemma-4-31b-it-MLX-8bit	PF-TORRENT-ADDED	torrent btih:8c1fe10c8604495e5a07fb2cb9e1640a61e137d7, pinned to 916f07ca865a29feef20d96a31de3cac830748b1, 0 seeds
+2026-12-06T19:56:17Z	unsloth/gemma-4-31B-it-NVFP4	PF-TORRENT-ADDED	torrent btih:8f5bfa17f97d0bb063f08bb4987fe526388fc432, pinned to 373c00b5ecb0a8ee43942b5ca08b93805de8eee4, 0 seeds
+2026-12-06T19:56:26Z	unsloth/gemma-4-31b-it-UD-MLX-4bit	PF-TORRENT-ADDED	torrent btih:a1e37116164b7bb83f615f82ac2de780acc00dfd, pinned to 11b7273c35300799e2d77476590cd676c17c1c6b, 0 seeds
+2026-12-06T19:56:28Z	unsloth/gemma-4-31B-it-unsloth-bnb-4bit	PF-TORRENT-ADDED	torrent btih:c4c5638430ccd4cbe0932b76868d367ddbcc598e, pinned to 8e256fc6d63003fc0ca8c91b976e6dcc38433385, 0 seeds
+2026-12-06T19:56:33Z	unsloth/gemma-4-E2B	PF-TORRENT-ADDED	torrent btih:a0e7f63ddbec13a6bb49ea4ccdfb51336fded165, pinned to ed37665cc131cb31ef861575ad9669587d2b5a07, 0 seeds
+2026-12-06T19:56:49Z	unsloth/gemma-4-E2B-it-UD-MLX-4bit	PF-TORRENT-ADDED	torrent btih:183c74a1eb822c4570415de7d65431aca39575b2, pinned to 4d0996cddd2f1fd9a28a9c76643b5a2bdbb51feb, 0 seeds
+2026-12-06T19:56:54Z	unsloth/gemma-4-E4B	PF-TORRENT-ADDED	torrent btih:c4805e2cb9ab158eb5f5e2433bf0869e7fa73820, pinned to 5bf6a20911f0f1ae1762c8c42419aad9efa37cbe, 0 seeds
+2026-12-06T19:56:56Z	unsloth/gemma-4-E4B-it-MLX-8bit	PF-TORRENT-ADDED	torrent btih:d10c4d19364481e37f8436f376b323531cfc4189, pinned to 987eb79bae8954b009ebc467ace68e6abc73c9ea, 0 seeds
+2026-12-06T19:57:08Z	unsloth/gemma-7b	PF-TORRENT-ADDED	torrent btih:c62636ed5a55519ce7a985031b35711df26294da, pinned to a0aa8221f534401bd60aa694dd8dd3022dbaf47a, 0 seeds
+2026-12-06T19:57:10Z	unsloth/gemma-7b-bnb-4bit	PF-TORRENT-ADDED	torrent btih:7c3b7fad89d7962991877dba6616ef98fffddd6f, pinned to 1eee0c076e000bb00794d0c86227c3439e448ad1, 0 seeds
+2026-12-06T19:57:15Z	unsloth/gemma-7b-it-bnb-4bit	PF-TORRENT-ADDED	torrent btih:17e3d6b0819c5649a8db92c66207078f7acbcd38, pinned to 954d1406115af7ef1d200569897447ea334d0000, 0 seeds
+2026-12-06T19:57:25Z	llmfan46/Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v1-GGUF	PF-TORRENT-ADDED	torrent btih:5e1caa1e8356c4c01575201a4bcce8502332f845, pinned to e27227bf3855c461e939f1bfa4a5ff422048152e, 0 seeds
+2026-12-06T19:57:32Z	Abiray/Qwen3.8-27B-Q4_K_M-GGUF	PF-TORRENT-ADDED	torrent btih:35c169ae2fa0493fdcf7e2dcba8b2b9b60fb2e14, pinned to f7a1cda580fe828415151042bf9f3dc5bb8b0d76, 0 seeds
+2026-12-06T19:57:34Z	aieng-lab/gpt2_comment-type-python	PF-TORRENT-ADDED	torrent btih:7e3fa7ae32f25ebb51ba51070e5fd3b2cd3c0504, pinned to 7dde8a550e0ce498c2d52892b2afa4e00538f1a3, 1 seeds
+2026-12-06T19:57:36Z	bartowski/google_gemma-4-26B-A4B-it-GGUF	PF-TORRENT-ADDED	torrent btih:c519986c8f8c0f48098e3b156a63fb62cfca7b72, pinned to 10f3b41bcf8d3047f4e136e7197ffc2dd1654c9d, 1 seeds
+2026-12-06T19:57:38Z	bartowski/huihui-ai_Qwen3-14B-abliterated-GGUF	PF-TORRENT-ADDED	torrent btih:ea30b37b103bdfbe3324d0cd6bc9f9f743f104fd, pinned to 623c0f3fc42a4699d4583fb16e022942c003d1b7, 0 seeds
+2026-12-06T19:57:40Z	bartowski/kldzj_gpt-oss-120b-heretic-v2-GGUF	PF-TORRENT-ADDED	torrent btih:58c7c7b85b7f87ee14375b8d8e7e3435b302187e, pinned to 052a858e93be93ec15bf51275421dd9ade27381f, 1 seeds
+2026-12-06T19:57:42Z	bartowski/mlabonne_Qwen3-14B-abliterated-GGUF	PF-TORRENT-ADDED	torrent btih:bc3c146bd05d54d6ed773fcf3474e2a3f3b38b35, pinned to e42ad8d737563dc9c98f4cadf69b076394cec802, 1 seeds
+2026-12-06T19:57:45Z	bartowski/mlabonne_Qwen3-8B-abliterated-GGUF	PF-TORRENT-ADDED	torrent btih:02b5fa451c935187b1f36f765030f167f8cfb5ea, pinned to 0e66e6f836c802246b69941780ec8ef32670dc09, 0 seeds
+2026-12-06T19:57:47Z	bartowski/NousResearch_Arete-27B-GGUF	PF-TORRENT-ADDED	torrent btih:f8079d8adce897c1b5a10a890e77c77fd3bba981, pinned to 9762c8502a79bd2b8634735d75f426b9febe092c, 0 seeds
+2026-12-06T19:57:49Z	bartowski/orcarouter_Qwen3.8-27B-Uncensored-GGUF	PF-TORRENT-ADDED	torrent btih:0e6cde25ccff79939adb7893b845e74f9bd8f45f, pinned to 87d37daf5e5eb72a926d8b413e08809a57f1a120, 3 seeds
+2026-12-06T19:57:50Z	jc-builds/SmolLM2-135M-Instruct-Q4_K_M-GGUF	PF-TORRENT-ADDED	torrent btih:d693f76c584cb6972297185541e5e8cfea24dd88, pinned to 62aa73156aea1ea66d752916ad281b9e344115b3, 1 seeds
+2026-12-06T19:57:53Z	jenerallee78/Mistral-Small-4-119B-2603-obliterated-Q4_K_M-GGUF	PF-TORRENT-ADDED	torrent btih:83e7a1cf2386ac52233e8099e45171152b01121f, pinned to e2eb1ee9d356405cd70577699cda8b0276839efe, 0 seeds
+2026-12-06T19:57:56Z	jenerallee78/Qwen3.8-27B-hf2q-Q4_K_M	PF-TORRENT-ADDED	torrent btih:25a3973d6a2b85bfd031eba234b383203ddab9ff, pinned to 840dc4196706714939679630d137b04fb33c0c9f, 0 seeds
+2026-12-06T19:57:58Z	jimmy31chen/RVN-Qwen3.8-Flash-Next-Abliterated-Uncensored-IQ3_S-Strata	PF-TORRENT-ADDED	torrent btih:4a38ee8146ce361ab0bb54563453361005b90982, pinned to 17876139539724fc6f0b0fbfdcf7b1daa494d045, 2 seeds
+2026-12-06T19:58:00Z	marcorez8/GLM-5.3-Flash-Abliterated-Heretic-V2-UD-IQ4_XS	PF-TORRENT-ADDED	torrent btih:514dda3833a39ecfc1b0b27a075ca2236efb38dd, pinned to fa7f285225cb71e40915cb25ba8a3555fddb1bf0, 0 seeds
+2026-12-06T19:58:03Z	meshllm/Ornith-1.5-35B-Q4_K_M-layers	PF-TORRENT-ADDED	torrent btih:3be118ec144a96cc84c0d0de19631c44b39b3252, pinned to 7048d10d0d91196d42d344674786a0f370d63ceb, 1 seeds
+2026-12-06T19:58:04Z	sleepyeldrazi/Qwen3.8-Flash-Next-GSQ-RCO-Q8_0-PLE-GGUF	PF-TORRENT-ADDED	torrent btih:6533cd9076ff69f03c61fe792f31ee11c43640a0, pinned to 11bbd8e8dad2c24c449418d6ef18043ff041f548, 0 seeds
+2026-12-06T19:58:06Z	sudoingx/Ternary-Bonsai-2-27B-PTQ1_0-MTP-GGUF	PF-TORRENT-ADDED	torrent btih:ac47c34dcf11b316031866619939c8cfeaa98712, pinned to e9c159a6bc69b927021a7288ca7d451e192d4db1, 2 seeds
+2026-12-06T19:58:21Z	unsloth/GLM-4.5-Air	PF-TORRENT-ADDED	torrent btih:d8e21167666b92377d85c077679473e4ce3cc263, pinned to 76256af5102bd45465a8f70d3554db5d2ff31ecf, 0 seeds
+2026-12-06T19:58:48Z	unsloth/GLM-4.7-REAP-218B-A32B-GGUF	PF-TORRENT-ADDED	torrent btih:edc9550f45d3b98980d6bf0670714a0756bf877f, pinned to 0f78119a65691f14e086f9d80c0348a8490daf19, 0 seeds
+2026-12-06T19:59:17Z	unsloth/GLM-5.2	PF-TORRENT-ADDED	torrent btih:a5b9a77b8c95b95cf2e9d5ed9967e30b5b039c41, pinned to 0116cd74fe68ea3cdb04f181840a37c4beb82ca8, 0 seeds
+2026-12-06T19:59:26Z	unsloth/GLM-5.3-Flash-FP8	PF-TORRENT-ADDED	torrent btih:80a892e36816634aa0fe174b54cdee07a81c3e2b, pinned to a160e2291674d9e3e92e98fd82faa2544a2867a3, 0 seeds
+2026-12-06T19:59:34Z	mradermacher/Qwen3.5-122B-A10B-heretic-v2-GGUF	PF-TORRENT-ADDED	torrent btih:dca5784c15d53d88d11076abcd1565e0388eea8e, pinned to 214810bd43efea922e87e55e2117a78db3536a88, 0 seeds
+2026-12-06T19:59:53Z	unsloth/gpt-oss-120b	PF-TORRENT-ADDED	torrent btih:46c3fefd561aff8ef7e261d510eefefe39c90063, pinned to 3f6cfd4bfff262c34723dc9e32a99d4fab061159, 0 seeds
+2026-12-06T19:59:57Z	unsloth/gpt-oss-120b-unsloth-bnb-4bit	PF-TORRENT-ADDED	torrent btih:34b4bce8907c0e8b5bbfca0b8e176bfa66d77af5, pinned to 13234b7e8100cf5513ef743648c325d85facdd8c, 0 seeds
+2026-12-06T19:59:59Z	unsloth/gpt-oss-20b	PF-TORRENT-ADDED	torrent btih:30dfb959fb90a1cad3a59b7c7920f05f50521596, pinned to 30061408d1b88e5da5a2ca4583adc4ee93028781, 0 seeds
+2026-12-06T20:00:01Z	unsloth/gpt-oss-20b-bnb-4bit	PF-TORRENT-ADDED	torrent btih:819ba0f3b2cf18bb75de3557337083f037629d9e, pinned to be237a84b32e407d54531dd6c8cb9c0f7d78bfcb, 0 seeds
+2026-12-06T20:00:16Z	unsloth/gpt-oss-safeguard-20b-GGUF	PF-TORRENT-ADDED	torrent btih:57d3cd72edfd8d3fac21314aca85d314f34806b8, pinned to 8663c2039e7dab29d93bdf6d1827c9ce882721da, 0 seeds
+2026-12-06T20:01:35Z	unsloth/granite-4.0-h-micro-GGUF	PF-TORRENT-ADDED	torrent btih:b967404bba7c3b1655efdf1d85ba1138ba53559e, pinned to 0577b1ba05f77dc2b7f554cf427a69dd0c8f18af, 0 seeds
+2026-12-06T20:02:17Z	unsloth/granite-4.0-micro-GGUF	PF-TORRENT-ADDED	torrent btih:da0af3fad4409ebbfbc5dcee0e705a20f2c21af7, pinned to 3fd2564a260668ade578e8f035000066e61a634e, 0 seeds
+2026-12-06T20:02:24Z	unsloth/granite-4.1-30b-GGUF	PF-TORRENT-ADDED	torrent btih:c834d5743817f60cefa14501d023d4b17bdef148, pinned to 6cb34f31b11ca4c1433de1af7391dac46de4e666, 0 seeds
+2026-12-06T20:03:45Z	unsloth/inkling-NVFP4	PF-TORRENT-ADDED	torrent btih:8f5bb6e8b9eff03314aa387c0350c98060a46b31, pinned to 7cb05eebdfc064b00d1413ac4a0d9ae766d554d6, 0 seeds
+2026-12-06T20:04:14Z	unsloth/InternVL3-38B-Instruct-GGUF	PF-TORRENT-ADDED	torrent btih:276ba4e01cda3ea5691bcedadfed2e2925d1c4cd, pinned to e9279cbbc087b1d1fb1a68ad0d138f12316bc16a, 0 seeds
+2026-12-06T20:04:33Z	unsloth/Jan-nano-128k-GGUF	PF-TORRENT-ADDED	torrent btih:bb2036628679083bd99dcfce5d0dae7c60bc9118, pinned to f9b6ebb8dfec211cc06789c2718c1623fd82eaab, 0 seeds
+2026-12-06T20:04:35Z	unsloth/Jan-nano-GGUF	PF-TORRENT-ADDED	torrent btih:f13a25ecb907abd3654cd036f58c511bc6b91925, pinned to 58c721d228389c5256c8c18d562153fb177b8789, 0 seeds

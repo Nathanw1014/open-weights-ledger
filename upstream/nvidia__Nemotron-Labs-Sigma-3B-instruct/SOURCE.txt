@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct
-main commit at snapshot: a291d85d0043eccf8d9e5526085abe898c4ffc5d
-snapshot taken: 2026-12-05T18:57:46Z
+main commit at snapshot: 82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30
+snapshot taken: 2026-12-06T18:45:23Z

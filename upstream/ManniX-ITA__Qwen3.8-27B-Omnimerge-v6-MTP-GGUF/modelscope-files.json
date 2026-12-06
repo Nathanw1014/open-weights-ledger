@@ -25,9 +25,15 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XXS.gguf",
-"Sha256": "9f3834462d6a82fe258a3134746ff5cadb5fa7b5b9a001fc73e58de3125cf1f3",
+"Sha256": "fad7f84e1b445eb2363ac62360493b27eb19b1bb041743beafd0cf262db73331",
 "IsLFS": true,
-"CommittedDate": 1796057019
+"CommittedDate": 1796566439
+},
+{
+"Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XXS.imatrix.gguf",
+"Sha256": "ff59908e0580c15ec5966278cac58fea3d5d59dc2916dd127507215e0ff1c5b8",
+"IsLFS": true,
+"CommittedDate": 1796566439
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_M.gguf",
@@ -97,9 +103,9 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_M.gguf",
-"Sha256": "bdae71debb3ba04550ba5841b12b6c2d7657a2aed4676de8270f042b4e532580",
+"Sha256": "8d5eb9ead640778a3b5972edfc5d93f1ec3aed1a77d037e5670cacbe03df8862",
 "IsLFS": true,
-"CommittedDate": 1796057443
+"CommittedDate": 1796566439
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_S.gguf",
@@ -127,9 +133,9 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K.gguf",
-"Sha256": "c95858a9b5ab6dc23af0219cfa9a062805f6a593e6ad5d344160783886720f86",
+"Sha256": "b6c9579d568aad269692fa3d92bd145519068977181850b670e321d2d783e578",
 "IsLFS": true,
-"CommittedDate": 1796058022
+"CommittedDate": 1796566439
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K_L.gguf",

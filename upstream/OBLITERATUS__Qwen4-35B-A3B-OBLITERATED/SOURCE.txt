@@ -1,0 +1,3 @@
+repo: https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
+main commit at snapshot: f0e908ccd78b6138c1282bf95c45c3750c72a148
+snapshot taken: 2026-12-06T18:45:49Z

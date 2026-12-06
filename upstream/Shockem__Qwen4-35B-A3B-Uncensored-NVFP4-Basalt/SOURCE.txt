@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Shockem/Qwen4-35B-A3B-Uncensored-NVFP4-Basalt
-main commit at snapshot: 637d4340a1dc1b867e0afc01c53f094e04b4db57
-snapshot taken: 2026-12-05T18:58:51Z
+main commit at snapshot: de23d1766018592300672d53290b119fc8f467ca
+snapshot taken: 2026-12-06T18:46:07Z

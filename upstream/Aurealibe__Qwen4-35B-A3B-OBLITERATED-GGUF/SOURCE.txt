@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Aurealibe/Qwen4-35B-A3B-OBLITERATED-GGUF
+main commit at snapshot: 83b0176535f2b14367eaf89edb33257444de199d
+snapshot taken: 2026-12-06T18:45:55Z

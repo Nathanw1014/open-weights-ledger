@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Moonlight-16B-OBLITERATED-Full-BF16-v1-GGUF
+main commit at snapshot: 800cf925948ceaca97373eb7104c9ce2c5b886ba
+snapshot taken: 2026-12-06T18:45:51Z

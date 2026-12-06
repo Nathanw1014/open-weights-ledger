@@ -1,0 +1,3 @@
+repo: https://huggingface.co/dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF
+main commit at snapshot: 8fe238d3b4108489536ac46a50f2b7f59f104ca0
+snapshot taken: 2026-12-06T18:45:43Z

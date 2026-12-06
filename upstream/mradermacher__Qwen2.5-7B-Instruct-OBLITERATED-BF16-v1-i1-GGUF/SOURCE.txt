@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-OBLITERATED-BF16-v1-i1-GGUF
+main commit at snapshot: 42cd2b0104d64cc04730891500f0e167e4a84418
+snapshot taken: 2026-12-06T18:45:52Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mradermacher/Huihui-Qwen3.8-Flash-Next-abliterated-i1-GGUF
-main commit at snapshot: b171d56e48e3c9095c31dee38c53d80333bf9213
-snapshot taken: 2026-11-27T18:57:41Z
+main commit at snapshot: 04b99e7bba0a16ce479afae592bceb9e781de5ff
+snapshot taken: 2026-12-06T18:46:15Z

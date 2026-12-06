@@ -1,0 +1,12 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-heretic-uncensored-IQ2_M.gguf	23966879520	120bf651eb5d1389e3828f7dcbba51c47ea6d1f7e442666b679e97c8a9b89d3f	sha256
+Qwen4-35B-A3B-heretic-uncensored-IQ4_XS.gguf	31018389280	45383eb028a851895d6f8839e3891f203b727633525465818bca7034558cbf91	sha256
+Qwen4-35B-A3B-heretic-uncensored-Q3_K_M.gguf	29048844064	946352a620aff5f4c14e60a5b61af85aa064f635ab05e92e493822878e74e152	sha256
+Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf	36007915296	06107258a790a46bf2157e1fd429580d5fca447a4e3af9f8af94bfc9a5124822	sha256
+Qwen4-35B-A3B-heretic-uncensored-Q5_K_M.gguf	40837766944	b495522e7687d75971c832c654d321e2f45660ddea5485042eebc026ff6e320b	sha256
+Qwen4-35B-A3B-heretic-uncensored-Q6_K.gguf	51009597216	fefe04befa411801cf5f32f5efc1c00ca5814ec301556fed811b0b95081cbe75	sha256
+Qwen4-35B-A3B-heretic-uncensored-Q8_0.gguf	59402710560	d17dfc1c3a05074dbc10fd36a47bc1fdb541e77d00b32b9d8aab607d6ed8ea0b	sha256
+imatrix-Qwen4-35B-A3B-heretic-uncensored.gguf	389436448	93eb31fb3759bd1eacc439fb5c31520e7758613095365301ec8b7782e2cd3a03	sha256
+mmproj-Qwen4-35B-A3B-heretic-uncensored-BF16.gguf	902822528	f7d106ec4c3132c6d3a31687da566bd403e46933fa31a15d934343edb4fe2dd2	sha256
+mtp-Qwen4-35B-A3B-heretic-uncensored-Q4_K_M.gguf	1288913024	a564157ff5947358951d27084236e764009474e84ccf8e7c7454f898a3d30a99	sha256
+mtp-Qwen4-35B-A3B-heretic-uncensored-Q8_0.gguf	2018664576	58d740ea06481b3db6badf5517023383eb8d7ffe279e09d30f54c248fb11fb46	sha256

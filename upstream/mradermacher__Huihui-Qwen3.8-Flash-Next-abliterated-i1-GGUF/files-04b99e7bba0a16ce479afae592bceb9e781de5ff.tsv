@@ -1,8 +1,17 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ1_M.gguf	75317354080	499af78934efa594eeb98a52aac98bf4ade439734dbd3c091f2ff7870a571fcc	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ1_S.gguf	73402975840	404b25d842bef00921be217d538f367d9f3d6773a6e1cf521b573568cddcf591	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ2_M.gguf	83709996640	bff5a0f72055072a645f570e76b83e715d4ec8c365f501499c8b5c2d07b243f9	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ2_S.gguf	81157492320	f6aa689bbaa7cabf39cecbdd01b5a5a1501b3981bcf9e9bbe0b18ced2dfb1bcb	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ2_XS.gguf	81066387040	d5cb1a0626bd4c45fc3db7d7466117af68a9d04741e917560084dc17f2f13b35	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ2_XXS.gguf	78507984480	81dcd8b76755af7616d0c03fe100fe9e75fd068e7ca3b8258856b434e7f28ab3	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ3_M.gguf	89540818752	00807feb8bed24b12df9d342c3efba0e33e1e704b04059082daf7d834690f494	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ3_S.gguf	88882765632	3257483fa646483e5283c322bee6e9aa7a4a863df4650a4e27ee5783cc8d4bcb	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ3_XS.gguf	89873073760	eeb8163abb4c60204477ab8f82d1a816efb518b07f0634c3e4e6339df8fb80a5	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ3_XXS.gguf	88790429280	2632167e2cc414b13eb7b0182e49acb6806ddd7310de071f30cf13a7ab611941	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-IQ4_XS.gguf	97473155392	664c27a7f2ec0e4cb07edfbaf9b0170dab00ae28f0e93cef1d3ef5cdb3810d04	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-Q2_K.gguf	80447450432	ed8ca16ba35cff3fa52a41bdee8742c17ca638b5bf324716b5a3e37bf1a83ee9	sha256
+Huihui-Qwen3.8-Flash-Next-abliterated.i1-Q2_K_S.gguf	84979193440	5d64fb92032143c7d5c672476292448c2acfc82631f30b033a4e0756673c4e83	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-Q3_K_L.gguf	96656400192	10f6f10fad1a02917d5235dc50a66c8cdd8615f376ae44320bef7e4f3069df6d	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-Q3_K_M.gguf	94137093952	d21563ca7174b0cad00d897ded9b9d065ef0f239f6d743bfb9c771c53338f3e3	sha256
 Huihui-Qwen3.8-Flash-Next-abliterated.i1-Q3_K_S.gguf	88755339072	656f9818a9859905fdb6c2e4c444718c09fe2d3dc25ad90ba6f72af3598c6ad9	sha256

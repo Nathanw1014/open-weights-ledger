@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-spec-8B
-main commit at snapshot: 8138dc99c0b75177e8bfebc2423b2d5dcec0ddbb
-snapshot taken: 2026-12-05T18:57:56Z
+main commit at snapshot: 2127d610bf64316807d120420025f1fdd2db78ae
+snapshot taken: 2026-12-06T18:45:33Z

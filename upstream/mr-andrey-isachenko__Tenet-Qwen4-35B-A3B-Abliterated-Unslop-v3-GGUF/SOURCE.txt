@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3-GGUF
-main commit at snapshot: 8f8399e0a52fb2cfd562797ae55cc4881bab105a
-snapshot taken: 2026-12-05T18:58:31Z
+main commit at snapshot: 76b4e1a2a0d16c992138080a966aa00427064904
+snapshot taken: 2026-12-06T18:45:44Z
