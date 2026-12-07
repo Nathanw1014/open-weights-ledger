@@ -1,4 +1,8 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
+DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-IQ/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.IQ3_M.gguf	4576259008	bd6c5cd0f99037affd74eacadc228a408b48d54a4387a0c5b7f2d7038e0d6b46	sha256
+DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-IQ/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.IQ3_S.gguf	4529466304	f7a436ed159bb8830e4705a0239432aa939073c4ee29ef6d6a81d3022ccca2ce	sha256
+DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-IQ/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.IQ4_NL.gguf	5605993408	0ac78ddf4fc15ba663c8514f102dcaee8e74ac3bd3135d2e37a30dbdcbcc0ac0	sha256
+DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-IQ/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.IQ4_XS.gguf	5389331392	ef770e0f7685d868ed80bf214a5fc97b19e45fb72e8bdf167f6b376c0d24c8da	sha256
 DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.BF16.gguf	18407322976	51924af2e27d8ac76d00fda4fe38b789d0eaa440289bc11d542b8e25cfec61c9	sha256
 DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q3_K_L.gguf	5048513888	e5b675ad98c6e3e2cb46f613e56563a6b861e55b245d8d17c88b8809b6aa00a0	sha256
 DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q3_K_M.gguf	4737611104	f317848561d26a1ea27714b23cd9f5221d9585e2e93dfb96ffe2863836c3a82b	sha256

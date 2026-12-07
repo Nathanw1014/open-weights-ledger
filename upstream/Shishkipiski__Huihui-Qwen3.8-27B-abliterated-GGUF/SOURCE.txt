@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Shishkipiski/Huihui-Qwen3.8-27B-abliterated-GGUF
+main commit at snapshot: d130b2968d3dcc4b1f91562ca650b1f159517e12
+snapshot taken: 2026-12-07T18:50:41Z

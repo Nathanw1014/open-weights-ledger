@@ -1,0 +1,3 @@
+repo: https://huggingface.co/sandpies/Qwen4-35B-A3B-Heretic-Calib-NVFP4-Basalt
+main commit at snapshot: 8d3c3f8f3a848ae2cbc36095122fe822d30d2491
+snapshot taken: 2026-12-07T18:50:56Z

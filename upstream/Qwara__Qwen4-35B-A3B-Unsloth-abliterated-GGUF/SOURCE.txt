@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Qwara/Qwen4-35B-A3B-Unsloth-abliterated-GGUF
+main commit at snapshot: ccc07623ebe49a6f2a75569b954db6b8f94c2cf0
+snapshot taken: 2026-12-07T18:50:44Z

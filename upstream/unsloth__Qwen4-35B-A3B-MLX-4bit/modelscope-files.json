@@ -1,45 +1,51 @@
 [
 {
 "Path": "model-00001-of-00007.safetensors",
-"Sha256": "cf6c22b52d72d2b0bc0b4841c8867782299fd7df58e68abbdb56b69f2fa35a69",
+"Sha256": "8855ff174c05e539ea4d46455c784b15f8d620c57ae8e97fd9a96190253040af",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-00002-of-00007.safetensors",
-"Sha256": "6f415bf1e63261e20f05988b28b4987b254a87c51b8b74e4dd933ca40016102e",
+"Sha256": "b5c8749c5f040039329a6242f659866e2debd4b2d6497adc0b645fc14d649b58",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-00003-of-00007.safetensors",
-"Sha256": "7c230f7f7d6ccf08db21c0f3af8481b59307333f69ab6cc1b5fa91e89624e30c",
+"Sha256": "a56a066544ef583205378ed96eefad407101594ca7927fb0cd58f66d1b34949b",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-00004-of-00007.safetensors",
-"Sha256": "3d07ed3b1ac04607bc652b00ffa6b9c900924a797243c2fb380e8cf1b234844d",
+"Sha256": "f6c8da5e8b1ac734173ebd262d4ff23a20c51b1ec290b9607bdba354c91f69f2",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-00005-of-00007.safetensors",
-"Sha256": "acd833808939f8f36e2709e22807bc6056565ec9cbe4c3d76b7c7b5f088c7891",
+"Sha256": "8c10ff8463e4ed3ad95e0d030ccd0cc69b01c7db49f51df2fedc6dae45e076c0",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-00006-of-00007.safetensors",
-"Sha256": "0792755278ef786b2852e7164da3a17cbd6a2719e2a3508c26613fc694e25131",
+"Sha256": "6a2cc6497c2def949367977d1ff4bca389a9cc353b0df86ecbac1074d8f4eaa2",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-00007-of-00007.safetensors",
-"Sha256": "955c9751fe8c9f7d29748515edfa304864f273a2a88c4b8e9c09721bd8f93c53",
+"Sha256": "ccd40d87c749ffd08e1bcd067ee777b616a5188c3674bf067ac1a5a3f5485497",
 "IsLFS": true,
-"CommittedDate": 1796351925
+"CommittedDate": 1796646456
+},
+{
+"Path": "model-mtp.safetensors",
+"Sha256": "6582daec3572cc5171825ebd66f265eca449efdee453e7177cf44d1143b8dbe8",
+"IsLFS": true,
+"CommittedDate": 1796646456
 },
 {
 "Path": "model-vision.safetensors",

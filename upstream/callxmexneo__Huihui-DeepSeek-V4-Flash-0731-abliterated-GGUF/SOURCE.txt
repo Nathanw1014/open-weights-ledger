@@ -1,0 +1,3 @@
+repo: https://huggingface.co/callxmexneo/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF
+main commit at snapshot: f6403707989b70ec1a6bfce3c05ba58929e18151
+snapshot taken: 2026-12-07T18:50:44Z

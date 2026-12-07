@@ -1,0 +1,7 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-Abliterated-IQ4_XS.gguf	31001151808	d5dbf9da566dfbbf8dd18afb22923496798029bcce25670b8fa1accfd44d08e9	sha256
+Qwen4-35B-A3B-Abliterated-Q4_K_M.gguf	36107552320	ff20dc40f77c12cba27a7f85796098eaf07428b11b0ba0805eae9b0a092f7279	sha256
+Qwen4-35B-A3B-Abliterated-Q6_K.gguf	51322977088	d2f4ccc9e87e2681412fbf3db1e81f8b0e3bf0b334841d7ffd3d52e95b97456b	sha256
+Qwen4-35B-A3B-Abliterated-Q8_0.gguf	59993231680	8f28cb2bd8e8d1f20207ad7ca90250b7aac5a272a2e0b1ef1874e929fecafd3b	sha256
+mmproj-Qwen4-35B-A3B-BF16.gguf	902822368	1beaf1fe78ba5a6adfbcf3dd58e40997562f015bb1c126253d55fd11f4d186ab	sha256
+oblique-ablation.safetensors	714184	aacee2f42042147fa0b30ff25c00cb8ce3b732af42ca2fb635a0e1b00da803e6	sha256

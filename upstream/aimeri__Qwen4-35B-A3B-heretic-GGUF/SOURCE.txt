@@ -1,0 +1,3 @@
+repo: https://huggingface.co/aimeri/Qwen4-35B-A3B-heretic-GGUF
+main commit at snapshot: 580ed67932dc486deff0c34af3f8dad7e8298768
+snapshot taken: 2026-12-07T18:50:56Z

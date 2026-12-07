@@ -16,5 +16,29 @@
 "Sha256": "77fe2562e9003e52ec0029a947a90f110a2f6f758ff49c0d8d30be1b2827bab4",
 "IsLFS": true,
 "CommittedDate": 1796535924
+},
+{
+"Path": "qwen4-35b-a3b-vision.hgn",
+"Sha256": "25891f2862587630a4ff259676589ecbad9d6678ca11c231860dcb9157cd5101",
+"IsLFS": true,
+"CommittedDate": 1796645834
+},
+{
+"Path": "tokenizer/merges.txt",
+"Sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+"IsLFS": true,
+"CommittedDate": 1796645834
+},
+{
+"Path": "tokenizer/tokenizer.json",
+"Sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+"IsLFS": true,
+"CommittedDate": 1796645834
+},
+{
+"Path": "tokenizer/vocab.json",
+"Sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+"IsLFS": true,
+"CommittedDate": 1796645834
 }
 ]

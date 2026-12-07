@@ -1,0 +1,3 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-DFlash2-BF16.gguf	801484032	f06ee2892f8fb7c7124eb8487c1c36a7739dce41fb295cc6e29f3fe4941b7d5b	sha256
+Qwen4-35B-A3B-DFlash2-Q4_K_M.gguf	240356608	a03cca1d7211e663fd032689fe8c128c7d7e8cb47f19632747875fa75cee0cac	sha256

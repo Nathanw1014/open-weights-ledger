@@ -1,0 +1,3 @@
+repo: https://huggingface.co/zanezhang666/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF
+main commit at snapshot: e0e28ccfc27c0e08d9d015b5bfad8322e63ad57b
+snapshot taken: 2026-12-07T18:50:45Z

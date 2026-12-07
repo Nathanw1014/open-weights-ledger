@@ -25,15 +25,15 @@
 },
 {
 "Path": "Qwen3.8-Flash-Next-Gyro-S-TQ1_0-noPLE.gguf",
-"Sha256": "e33a245502a4ae0083ac2064b019f948f5a2cfec6152b1dd6854dd014aee66bb",
+"Sha256": "7623e6e5f80d2bc5e4ddc2a4c35de63b0ea75b703d800e6665e72a5f3943f1e2",
 "IsLFS": true,
-"CommittedDate": 1795625397
+"CommittedDate": 1796399490
 },
 {
 "Path": "Qwen3.8-Flash-Next-Gyro-S-TQ1_0.gguf",
-"Sha256": "1a8267c29026748ac7445e37b2f9d50c27aa30426be8eab70a30c7fa019264f0",
+"Sha256": "68e4837df37cfa9daf095c812da34c85b1688c607c0fac78db2d77c5c0d296fc",
 "IsLFS": true,
-"CommittedDate": 1795625778
+"CommittedDate": 1796401501
 },
 {
 "Path": "Qwen3.8-Flash-Next-PLE-IQ4_NL-GyroS.gguf",

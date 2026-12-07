@@ -1,0 +1,3 @@
+repo: https://huggingface.co/TheBi11iona1re/Qwen4-35B-A3B-OBLITERATED-Looped-Q4_K_M-GGUF
+main commit at snapshot: 9a4610f17d6d788523e3a171ff1cc6205b279178
+snapshot taken: 2026-12-07T18:50:50Z

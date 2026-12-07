@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Quat3rnion/Qwen4-35B-A3B-abliterated-Halogen
-main commit at snapshot: fbda15069e3f5ab08eedfde49de638e233f28aad
-snapshot taken: 2026-12-06T18:46:13Z
+main commit at snapshot: 05507ded576c5ae3312aea88148f1d913879ea9c
+snapshot taken: 2026-12-07T18:51:04Z

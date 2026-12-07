@@ -1,3 +1,3 @@
 repo: https://huggingface.co/unsloth/Qwen4-35B-A3B-MLX-4bit
-main commit at snapshot: f8a506500fc92edbc677b9155bf561745b85d942
-snapshot taken: 2026-12-06T18:45:22Z
+main commit at snapshot: ee9d210744422f9c29214c69ad16ac2f13e0b115
+snapshot taken: 2026-12-07T18:50:33Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Tyne-kor/Qwen4-35B-A3B-NVFP4-Heretic-Basalt
+main commit at snapshot: 3f91a7fee67460e138e6ec2b93ff4e9a78b96ef0
+snapshot taken: 2026-12-07T18:50:56Z

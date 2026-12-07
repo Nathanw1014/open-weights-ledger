@@ -1,0 +1,6 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-Heretic-Calib-NVFP4-DFlash2.basalt	46176596025	47096daf6cc331c9d8a9486b518aa5e0ec4db010d003608a5891f53a600c5030	sha256
+Qwen4-35B-A3B-Heretic-Calib-NVFP4-Q8Dense-DFlash2.basalt	46516334579	2144ef5655a6dae2ae2f4da4ecce7d5f6c0340fd1fdc953f210fece752695a52	sha256
+Qwen4-35B-A3B-Heretic-GPTQ-NVFP4-DFlash2-v07.basalt	34396846853	abe9b29fbe07f4d69e0678239bbdd74ed34b48e6bf939c072e7f0351874b5a12	sha256
+benchmarks/dual_gpu_dashboard.webp	202946	1a77d1b6dedb9d6470e52d383d5fc3e449defde4e7afdf5ca22edfb96fd6c700	sha256
+benchmarks/pro6000_dashboard.webp	159742	dfec1dea84523c816ebcd04f1ed0b35dbd1d04b471e0d0ba04a9aa3cea4e35b5	sha256
