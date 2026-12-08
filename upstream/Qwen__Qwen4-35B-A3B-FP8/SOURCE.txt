@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
-main commit at snapshot: aeea6b313e3ce2b4df043194bcb0aa3a5a25ec9c
-snapshot taken: 2026-12-07T18:50:37Z
+main commit at snapshot: 96ea0a8503cae69ab63ba4710bce595e50d2998e
+snapshot taken: 2026-12-08T18:47:07Z

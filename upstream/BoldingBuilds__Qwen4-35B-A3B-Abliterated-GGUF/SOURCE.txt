@@ -1,0 +1,3 @@
+repo: https://huggingface.co/BoldingBuilds/Qwen4-35B-A3B-Abliterated-GGUF
+main commit at snapshot: b13be97ab5f75efe51876961f872145c1dedf19b
+snapshot taken: 2026-12-08T18:47:27Z

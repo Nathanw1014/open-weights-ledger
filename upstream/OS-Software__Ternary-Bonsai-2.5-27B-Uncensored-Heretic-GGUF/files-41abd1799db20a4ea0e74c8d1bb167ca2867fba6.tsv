@@ -1,0 +1,9 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Ternary-Bonsai-2.5-27B-Uncensored-Heretic-PQ2_0-mtp.gguf	7492338944	815a3a626a087821d91b26944e1c6ecd562e243e311f6ccaa8017f0ef00dcabe	sha256
+Ternary-Bonsai-2.5-27B-Uncensored-Heretic-PQ2_0.gguf	7253354848	9237641bdaf6e4384f83705acc1c15f262e441af5fd3e88bf1d4bed7f83e24f0	sha256
+Ternary-Bonsai-2.5-27B-Uncensored-Heretic-PTQ1_0-mtp.gguf	6232818944	9b27a5d65c38ab6e2d0f8a16e04468ac1713176ee779d270dff33e4282d8c97f	sha256
+Ternary-Bonsai-2.5-27B-Uncensored-Heretic-PTQ1_0.gguf	5993834848	20f1e82d1e0cb55e1b0343c7c2312700e73aeb95f9450914895361b2fd2177c5	sha256
+Ternary-Bonsai-2.5-27B-Uncensored-Heretic-Q2_0-mtp.gguf	7912178944	833759c9573a57c66c2b04b16cd33f0350baa7d46667325bc1ff1018c6fd3506	sha256
+Ternary-Bonsai-2.5-27B-Uncensored-Heretic-Q2_0.gguf	7673194848	114e95537736ef3d8dcd6e86c5e4490bc56b863d2dd4c98aaa524278efc1d049	sha256
+Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf	629246976	6807ede61d570bb86ba34b756a0fa109edc33668604de867c6ea6d8f1d631903	sha256
+lora/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-LoRA.gguf	477961536	78bb21bbecfcdcd02e3d295cd52fcb71e3ae55e0a1ee26772d0ae26852738291	sha256

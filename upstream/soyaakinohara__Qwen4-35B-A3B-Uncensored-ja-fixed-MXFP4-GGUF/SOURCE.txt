@@ -1,0 +1,3 @@
+repo: https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF
+main commit at snapshot: 2f5b36ccd9a25adb785059b2128309831f3fb795
+snapshot taken: 2026-12-08T18:47:38Z

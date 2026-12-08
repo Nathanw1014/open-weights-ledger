@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Quat3rnion/Qwen4-35B-A3B-abliterated-GGUF
-main commit at snapshot: c2985efe37c42e581ccc93eebf6f13bbb5cfacea
-snapshot taken: 2026-12-06T18:45:43Z
+main commit at snapshot: 08ab7b496ef90fced21c5978bf3c264cf10a7e58
+snapshot taken: 2026-12-08T18:47:12Z

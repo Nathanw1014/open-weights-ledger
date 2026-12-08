@@ -1,3 +1,3 @@
 repo: https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF
-main commit at snapshot: d055229bd243badba4a45ff074b2a403c80b1077
-snapshot taken: 2026-12-06T18:45:46Z
+main commit at snapshot: 41beda8707d72e0bb0e4c712acebccfd80d67cc8
+snapshot taken: 2026-12-08T18:47:21Z

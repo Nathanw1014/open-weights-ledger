@@ -1,0 +1,3 @@
+repo: https://huggingface.co/OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF
+main commit at snapshot: 41abd1799db20a4ea0e74c8d1bb167ca2867fba6
+snapshot taken: 2026-12-08T18:47:35Z

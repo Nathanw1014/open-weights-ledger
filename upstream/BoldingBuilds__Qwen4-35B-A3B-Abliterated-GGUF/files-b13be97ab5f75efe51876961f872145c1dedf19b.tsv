@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-Abliterated-Q4_K_M.gguf	36007915136	d6705c2117a2f21dc7e682e2111328e194247a83dc3098b8027fb3b561d6c4c3	sha256
+mmproj-Qwen4-35B-A3B-BF16.gguf	902822368	1beaf1fe78ba5a6adfbcf3dd58e40997562f015bb1c126253d55fd11f4d186ab	sha256
+mtp-Qwen4-35B-A3B-Abliterated-Q4_K_M.gguf	1288913120	ebf73bca0c91b2d9b506c3011d8683a3003847889206b65d13408cf9862d86b2	sha256

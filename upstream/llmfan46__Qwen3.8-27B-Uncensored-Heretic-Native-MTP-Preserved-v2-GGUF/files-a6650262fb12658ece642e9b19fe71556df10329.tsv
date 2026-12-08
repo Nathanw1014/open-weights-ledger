@@ -1,0 +1,11 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-BF16.gguf	54657729792	8183fd1d411c5936f8b5661494718fb03c296c7cc897942500cfa6f354d5c81e	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q3_K_L.gguf	15919523072	37e485a8695241a8eff526e0e97cc9e1b04d809b0cf0a82c564cfdffec3e88e9	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q3_K_M.gguf	14679581952	4ff726b4f26c5a998bc5c8273e5ad9965de5560151378a343e73ebc2894f6c78	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q4_K_M.gguf	17772123392	7e7a79599780e8ec9d3f9de732b59bea25ec21331a727815db9bd38c8da74167	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q4_K_S.gguf	16603862272	8183a8ff1b70c1b0f725bcbb8fa85f142841273ffec8b2e752fb14078f94f132	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q5_K_M.gguf	20211045632	1b6cf93ce90ee30e996ab4c1efd18c9de07dc786212074ecd918ad485ca98635	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q5_K_S.gguf	19546756352	78dc12f1b25c9d37eeb9bebfcdfb8310f0c55f0dc26aaa03feb4d6d03deb8270	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q6_K.gguf	22802400512	e0148a67bdf99584e36cf003d262455c16b5151b2fc41c504b447cb85f184424	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-Q8_0.gguf	30484776192	dcdfb21529c85c684a457c0793482d504f207912445a4203b04ded5fd042fd50	sha256
+Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-mmproj-BF16.gguf	931146400	4e917706c089b6bd13cb85a2f2d1e318b34d528e57d01ee89dc2cafd2f6843e7	sha256

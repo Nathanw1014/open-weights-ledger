@@ -1,3 +1,3 @@
 repo: https://huggingface.co/satellitedown/Qwen4-35B-A3B-Abliterated-GGUF
-main commit at snapshot: be19ebfc6fc2407b873fad6b17ef47d65d04e00a
-snapshot taken: 2026-12-07T18:50:47Z
+main commit at snapshot: bc59af7ab1d42684b623c687850f30f177a05711
+snapshot taken: 2026-12-08T18:47:26Z

@@ -1,0 +1,12 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q2_K.gguf	26375111072	130cc34da98f0de2e19338c9eb1b2e7ee8440ad6c799c2518bfc0c84ff58d80d	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q3_K_L.gguf	37140595104	a096a2033870e27bbbe0fbd0ac1b537c4c2a99c47da04a0a456cdbeb4fbdeb31	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q3_K_M.gguf	34267496864	8a331beb70c20b6180fb763b6dfee408498dd3de2ad4367078e4d4f6429640a2	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q3_K_S.gguf	30912053664	efb9da449a8a65a52224d3f2234c4eb773c5b47cfa8d9ad82cf104c7dbaa4dc1	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q4_K_M.gguf	42520396192	63e61243d5e0a7b3b1bdd01b91908990746f55a678ee73a2f1c7c4297b4a854e	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q4_K_S.gguf	40347222432	05f32bc42c3a1006e27dfd2c5fac77f27c3a9638abb41b71cb4265a7230900a3	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q5_K_M.gguf	49949819296	eb08e1bc38fe616667796c6094bf7f84e930e0adfe7bc6c1160558e1c2cad412	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q5_K_S.gguf	48657449376	bcee7e5b690a357cdd538b6bb96c38abdb67de829147c5d822285758b7498ad9	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q6_K.gguf	57888145824	3b5f781d63727dda95879267bf4bcac7b11203a7085e21bf37de81b48db7d1c1	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-Q8_0.gguf	74975052192	d9940f3bbe4282538dd3e6e6a76cbc1f96d05d43cfc133720c3871210fdc46c7	sha256
+DeepSeek-R1-Distill-Llama-70B-abliterated-f16.gguf	141117915552	20ea894924659f7255be3b689991f1c736eecea2f66fef795fb2699613ac733d	sha256

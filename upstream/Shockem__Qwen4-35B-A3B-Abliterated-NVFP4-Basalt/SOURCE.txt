@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Shockem/Qwen4-35B-A3B-Abliterated-NVFP4-Basalt
+main commit at snapshot: f7c924538c6192a25e82172e3ce229cd9f55f75a
+snapshot taken: 2026-12-08T18:47:19Z

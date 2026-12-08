@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Ornith-1.5-35B-A3B-3MPER0RR-abliterated-i1-GGUF
+main commit at snapshot: cd4562815e56fc0177b6fe75f364c4180fda0778
+snapshot taken: 2026-12-08T18:47:22Z

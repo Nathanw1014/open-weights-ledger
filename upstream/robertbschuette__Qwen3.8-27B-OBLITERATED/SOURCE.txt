@@ -1,0 +1,3 @@
+repo: https://huggingface.co/robertbschuette/Qwen3.8-27B-OBLITERATED
+main commit at snapshot: 128f7966c55c6b88cb91ea338063b76d90605479
+snapshot taken: 2026-12-08T18:47:30Z
