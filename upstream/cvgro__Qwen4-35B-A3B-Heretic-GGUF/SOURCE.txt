@@ -1,0 +1,3 @@
+repo: https://huggingface.co/cvgro/Qwen4-35B-A3B-Heretic-GGUF
+main commit at snapshot: 355a42c76ea1de060c47d58932425b796a3d1edb
+snapshot taken: 2026-12-09T18:58:01Z

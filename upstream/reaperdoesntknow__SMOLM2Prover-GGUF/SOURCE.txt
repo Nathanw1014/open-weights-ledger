@@ -1,3 +1,3 @@
 repo: https://huggingface.co/reaperdoesntknow/SMOLM2Prover-GGUF
-main commit at snapshot: df9ef1b1f0803b4260dda4768e5f54e6d8850c35
-snapshot taken: 2026-12-08T18:46:59Z
+main commit at snapshot: fa19bf26fae33c86ee3875b7feabce611cce103f
+snapshot taken: 2026-12-09T18:57:23Z

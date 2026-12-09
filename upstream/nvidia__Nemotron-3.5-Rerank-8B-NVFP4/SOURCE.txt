@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-NVFP4
-main commit at snapshot: 040753c7c0c52f381b351b746356c3a8ec9f8537
-snapshot taken: 2026-12-02T18:43:41Z
+main commit at snapshot: b96668bf1022b52a9ea357ea118104c6327bb72d
+snapshot taken: 2026-12-09T18:57:37Z

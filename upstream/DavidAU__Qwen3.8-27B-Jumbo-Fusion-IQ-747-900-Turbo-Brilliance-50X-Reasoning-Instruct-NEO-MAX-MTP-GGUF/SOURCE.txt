@@ -1,3 +1,3 @@
 repo: https://huggingface.co/DavidAU/Qwen3.8-27B-Jumbo-Fusion-IQ-747-900-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF
-main commit at snapshot: e39a32a6335c43deb28cef75f04dbf34f71de783
-snapshot taken: 2026-11-15T02:21:59Z
+main commit at snapshot: 56aa460d5964e6f8443804a76195998d87eb7b81
+snapshot taken: 2026-12-09T18:57:06Z

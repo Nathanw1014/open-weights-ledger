@@ -1,0 +1,3 @@
+repo: https://huggingface.co/wanleung/halogen-qwen4-35b-a3b-uncensored-ht4
+main commit at snapshot: 7f2a9c66ed57340b782a3b155fb0da545bc8cc27
+snapshot taken: 2026-12-09T18:58:07Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-3-Embed-8B-BF16
-main commit at snapshot: d1f2f25730bbd775b99b29185134bc86653bf2d1
-snapshot taken: 2026-11-13T13:55:15Z
+main commit at snapshot: 70cddd3786bb2d033367b1d67646ea9fdc2aa5b9
+snapshot taken: 2026-12-09T18:57:29Z

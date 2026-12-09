@@ -18,6 +18,18 @@
 "CommittedDate": 1796387163
 },
 {
+"Path": "MTP/dflash-Qwen4-35B-A3B-Q4_K_M.gguf",
+"Sha256": "6105d5449d575c797247cd624b72fe8c36f5507d371285ce1036a902edb8b4ca",
+"IsLFS": true,
+"CommittedDate": 1796820267
+},
+{
+"Path": "MTP/dflash-Qwen4-35B-A3B-Q8_0.gguf",
+"Sha256": "641fb7844ce537112ac48b6a73d24dc5069eddb206e8a4f9e2fe21511640546c",
+"IsLFS": true,
+"CommittedDate": 1796820267
+},
+{
 "Path": "MTP/mtp-Qwen4-35B-A3B-BF16.gguf",
 "Sha256": "4e5f55ce1e550633125d821aa82f55a7f1223d7d19c57ad887f5ab453806a899",
 "IsLFS": true,

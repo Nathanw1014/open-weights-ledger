@@ -1,3 +1,3 @@
 repo: https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF
-main commit at snapshot: c5d70cf08a2b0e4671e17cf2cc0ce3d822eae83a
-snapshot taken: 2026-11-24T18:45:36Z
+main commit at snapshot: 656cb7ad4d195117c79944ff077a534cd4714819
+snapshot taken: 2026-12-09T18:57:53Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16
-main commit at snapshot: ca306f290762413d93288ace2cb4dcdf2ab7635d
-snapshot taken: 2026-12-02T18:43:32Z
+main commit at snapshot: ab4d88adee8bd90a9435da5cc3c44088d9e9faa1
+snapshot taken: 2026-12-09T18:57:27Z

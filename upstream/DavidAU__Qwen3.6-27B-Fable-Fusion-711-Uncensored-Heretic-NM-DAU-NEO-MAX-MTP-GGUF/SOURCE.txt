@@ -1,3 +1,3 @@
 repo: https://huggingface.co/DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF
-main commit at snapshot: 48bd90aa1d4da120f3d18fdff10414c58c4f7aba
-snapshot taken: 2026-11-13T14:06:28Z
+main commit at snapshot: b94ea1674d0099bf143034b94eaaa4e81e113406
+snapshot taken: 2026-12-09T18:57:56Z

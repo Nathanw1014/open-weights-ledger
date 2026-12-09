@@ -1,3 +1,3 @@
 repo: https://huggingface.co/ManniX-ITA/Qwen3.8-27B-Omnimerge-v6-MTP-GGUF
-main commit at snapshot: f687a51bf202b72357f52db3669453bbe71a992f
-snapshot taken: 2026-12-07T18:50:24Z
+main commit at snapshot: 0848fe50f6b85c95009d5d77f0da79a1960e4159
+snapshot taken: 2026-12-09T18:57:15Z
