@@ -1,3 +1,3 @@
 repo: https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt
-main commit at snapshot: 7128ed3fd8ca1e1de5fda770f5a7eaeadaf0f41c
-snapshot taken: 2026-12-09T18:57:44Z
+main commit at snapshot: b08a89362e3ec9b3c58920f0e546b4b8038a60a5
+snapshot taken: 2026-12-10T19:01:04Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-i1-GGUF
+main commit at snapshot: 95c671114bf8069dad46420e812ce253bb6e687d
+snapshot taken: 2026-12-10T19:01:30Z

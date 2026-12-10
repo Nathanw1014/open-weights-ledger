@@ -1,3 +1,3 @@
 repo: https://huggingface.co/IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF
-main commit at snapshot: 8963e8e4d649a87fe4f836d3ae658635e9a7abec
-snapshot taken: 2026-12-09T18:57:49Z
+main commit at snapshot: 63ddf961f37ce394b2f396abc7e375b889b05b0b
+snapshot taken: 2026-12-10T19:01:17Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mradermacher/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI-i1-GGUF
-main commit at snapshot: 28433d1aff8840c9e6b85bdc3bc1554f430a1fb1
-snapshot taken: 2026-11-29T19:00:44Z
+main commit at snapshot: 51c8d88e98941bcdd4c5ae3e480c0fe43890b3a1
+snapshot taken: 2026-12-10T19:01:43Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/kebab72/Huihui-Qwen3.8-27B-abliterated-GGUF
+main commit at snapshot: f02a0408585c7f747a3dc73fa69e4a7fad949d53
+snapshot taken: 2026-12-10T19:01:08Z

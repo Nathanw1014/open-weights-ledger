@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Vanceevansisgood/Qwen4-35B-A3B-OBLITERATED
+main commit at snapshot: 33a07028dc8370994e308732352a0e998c05c0e2
+snapshot taken: 2026-12-10T19:01:24Z

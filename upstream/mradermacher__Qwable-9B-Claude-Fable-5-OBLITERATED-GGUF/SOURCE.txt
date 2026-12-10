@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwable-9B-Claude-Fable-5-OBLITERATED-GGUF
+main commit at snapshot: 157099b0dcfdcd3bb8a9d5dcb0b703e7286ede2e
+snapshot taken: 2026-12-10T19:01:27Z

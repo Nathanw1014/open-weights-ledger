@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF
+main commit at snapshot: 878e4771ee17b9f3ab49a7b3891bfc6cbcc290a6
+snapshot taken: 2026-12-10T19:01:17Z

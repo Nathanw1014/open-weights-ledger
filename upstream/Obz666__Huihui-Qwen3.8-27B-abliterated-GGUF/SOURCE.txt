@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Obz666/Huihui-Qwen3.8-27B-abliterated-GGUF
+main commit at snapshot: c6b8e1a7d155eed590d9a4b79926de6420484653
+snapshot taken: 2026-12-10T19:01:06Z

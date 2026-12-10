@@ -1,4 +1,6 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-abliterated-MXFP8.basalt	61871688510	ac795d3369c02868debb9969e3c1c7559305f97b1bd5d7fd23c9096339d99e7f	sha256
 Qwen4-35B-A3B-abliterated-NVFP4.basalt	34384266513	75c5399dafda59944137ffc470882b0e9fb006957697ee32deadefb84ed36edf	sha256
 delta/basalt-p3-delta.bin	4171827519	078a0d4f92a8ce5a27e58619e7cb610040eb81e37497cf293e5c7925c02e6f81	sha256
+delta/basalt-p3-mxfp8-delta.bin	7458197892	8bc57f272206097eca9e479ebc56f62071ba312a95c3b30676178d67aade4dfa	sha256
 mtp_patch/basalt-mtp-20261207.bin	283067636	8f00fbcc521191eda84cbffe8721c75075beae6c6ca10d3f93e173bf2817d562	sha256

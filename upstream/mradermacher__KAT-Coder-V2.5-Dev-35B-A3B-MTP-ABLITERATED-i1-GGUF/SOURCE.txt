@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED-i1-GGUF
+main commit at snapshot: 2d435154174e654d60ce85ee122869dac7bcddd2
+snapshot taken: 2026-12-10T19:01:19Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/staccs/Qwen4-35B-A3B-OBLITERATED-Qwencoin
+main commit at snapshot: fc9714644f5cd8cc0c66891f226895c73a109a4a
+snapshot taken: 2026-12-10T19:01:24Z

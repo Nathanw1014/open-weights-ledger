@@ -6221,3 +6221,45 @@ time	repo	event	detail
 2026-12-09T22:58:35Z	Anbeeld/Qwen3-Coder-30B-A3B-DFlash-GGUF	PF-TORRENT-ADDED	torrent btih:1b52e95785db9c6c0ac9ef1484a65a86544ee2c3, pinned to 313e1f5ac2144a583057a4e864e46b7780ce4c11, 0 seeds
 2026-12-09T22:58:39Z	AtomicChat/Qwen3-Coder-30B-A3B-DFlash-GGUF	PF-TORRENT-ADDED	torrent btih:df0faa1ce9d2df7fc73330948051bc55f969b607, pinned to 22a0c8f320ad784a89dac14f03b8afedcdb14d45, 0 seeds
 2026-12-09T22:59:18Z	jukofyork/Qwen3-Coder-Instruct-DRAFT-0.75B-GGUF	PF-TORRENT-ADDED	torrent btih:d47b345288070a81478ab12beb26c42fc1f4b41b, pinned to 07e59a562b865181360f93ca2087ceaa097dc949, 0 seeds
+2026-12-10T19:00:59Z	Atlas3D/JEV-27B-VL-GGUF	MAIN-MOVED	5069ba2b9dd0efb5c4d2f3b707972df4d2ad2a30 -> 0210543ca9fe7927305bdefda7ace8f723b9facf
+2026-12-10T19:01:01Z	reaperdoesntknow/SMOLM2Prover	MAIN-MOVED	66283c4bdb379ed24f36d3fd5e559dc579274904 -> 2f93d29737acf543f2ac7d8a79df336a9d567722
+2026-12-10T19:01:01Z	chenyumo/moziAI-35B-A3B-MOE-MTP	MAIN-MOVED	967e720c1518d52242da308872286c893bad8350 -> 00a88631a8a625cda5fb8371cc962a6f1dd052cf
+2026-12-10T19:01:02Z	reaperdoesntknow/SMOLM2Prover-GGUF	MAIN-MOVED	fa19bf26fae33c86ee3875b7feabce611cce103f -> 04f189b28cfc0242e26917f3291c8e7a305e631f
+2026-12-10T19:01:05Z	reaperdoesntknow/gemma-270m-math-reasoner	MAIN-MOVED	08fa66caec637d98d9ae3736020f573a24842314 -> 2009984ec071399c6192ad2acf73aa5033679dd6
+2026-12-10T19:01:07Z	SC117/Qwen4-35B-A3B-abliterated-UD-GGUF	MAIN-MOVED	7eeffa302f3852c835e69636ecd1f3a53317f84f -> 8e83888d9935112e126c806a859fa32c17a6cba7
+2026-12-10T19:01:08Z	Obz666/Huihui-Qwen3.8-27B-abliterated-GGUF	NEW-REPO	main c6b8e1a7d155eed590d9a4b79926de6420484653, 55 weight files, 55 hash versions in history
+2026-12-10T19:01:10Z	SC117/Qwen4-35B-A3B-abliterated-Basalt	MAIN-MOVED	7128ed3fd8ca1e1de5fda770f5a7eaeadaf0f41c -> b08a89362e3ec9b3c58920f0e546b4b8038a60a5
+2026-12-10T19:01:10Z	kebab72/Huihui-Qwen3.8-27B-abliterated-GGUF	NEW-REPO	main f02a0408585c7f747a3dc73fa69e4a7fad949d53, 55 weight files, 55 hash versions in history
+2026-12-10T19:01:14Z	gbuzhf/Qwen4-35B-A3B-UD-Q4_K_XL-abliterated-GGUF	MAIN-MOVED	7b38fcd3362d0116231557ef1f68d96cf7a26366 -> 27a3b60e7e5e1232009bb670eee04abe7bedfb61
+2026-12-10T19:01:16Z	FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF	MAIN-MOVED	972d84c0b075853066e1652ea064810ff808d10e -> 363addc7705b5b4328be4252549e44a1a7e2df34
+2026-12-10T19:01:16Z	IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF	MAIN-MOVED	41beda8707d72e0bb0e4c712acebccfd80d67cc8 -> f4f564c38d68b3f7cd19c7a3d3da656de0e84afd
+2026-12-10T19:01:16Z	IsValorum/Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-GGUF	REUPLOAD	Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-Abliterated-00001-of-00002.gguf d1a0765317ef646c04ec6610346028574c6649511d4535c9b1d19305f817cab8 -> 64dd9f49450e1c579739a3475cab5a42d1da8f0e070fb2709863e191cb7416f1
+2026-12-10T19:01:18Z	IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF	MAIN-MOVED	8963e8e4d649a87fe4f836d3ae658635e9a7abec -> 63ddf961f37ce394b2f396abc7e375b889b05b0b
+2026-12-10T19:01:18Z	IsValorum/Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-GGUF	REUPLOAD	Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-Abliterated-00001-of-00002.gguf aaa52b5c1f993b30adf372d161a8d2e804ea72bbe69eadeed521d8b34f364ead -> 61f382d06d10af5359183cfb0a7209571cd553785430e3535822a392bc58a8ec
+2026-12-10T19:01:19Z	mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-GGUF	NEW-REPO	main f4aec55918287c26be6c35d98a0ba4c029499409, 13 weight files, 13 hash versions in history
+2026-12-10T19:01:23Z	Poisonushine/Qwen3.8-27B-OBLITERATED	NEW-REPO	main 0fa68fca27d8464ff4bebaee05de364d2132be22, 56 weight files, 56 hash versions in history
+2026-12-10T19:01:23Z	mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF	NEW-REPO	main 878e4771ee17b9f3ab49a7b3891bfc6cbcc290a6, 24 weight files, 24 hash versions in history
+2026-12-10T19:01:23Z	mradermacher/KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED-i1-GGUF	NEW-REPO	main 2d435154174e654d60ce85ee122869dac7bcddd2, 15 weight files, 15 hash versions in history
+2026-12-10T19:01:26Z	Vanceevansisgood/Qwen4-35B-A3B-OBLITERATED	NEW-REPO	main 33a07028dc8370994e308732352a0e998c05c0e2, 7 weight files, 7 hash versions in history
+2026-12-10T19:01:27Z	staccs/Qwen4-35B-A3B-OBLITERATED-Qwencoin	NEW-REPO	main fc9714644f5cd8cc0c66891f226895c73a109a4a, 11 weight files, 11 hash versions in history
+2026-12-10T19:01:27Z	geoffsym/OBLITERATUS_Qwen4-35B-A3B-OBLITERATED-basalt	MAIN-MOVED	d33d39c50564b9f3dd4c20ea7c26eaec930e9912 -> 27de0b10262c6fbca5b8ea7d68f1f42742c96043
+2026-12-10T19:01:29Z	mradermacher/Qwable-9B-Claude-Fable-5-OBLITERATED-GGUF	NEW-REPO	main 157099b0dcfdcd3bb8a9d5dcb0b703e7286ede2e, 12 weight files, 12 hash versions in history
+2026-12-10T19:01:31Z	mradermacher/gemma-4-26B-A4B-it-heretic-NSFW-i1-GGUF	NEW-REPO	main bf8051ec085ed7fdb818ad0c68ef602aee1a2d95, 24 weight files, 24 hash versions in history
+2026-12-10T19:01:31Z	OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF	MAIN-MOVED	9453bed061d2ff6e46a0546c129c7469c18dee45 -> a40207a104819012c92553a190b1ea2476cd6eef
+2026-12-10T19:01:33Z	mradermacher/Qwen3.8-9B-Distill-uncensored-heretic-i1-GGUF	NEW-REPO	main 95c671114bf8069dad46420e812ce253bb6e687d, 25 weight files, 25 hash versions in history
+2026-12-10T19:01:35Z	mradermacher/Qwen4-35B-A3B-heretic-GGUF	NEW-REPO	main 55e7626bfcd875519d6bf180d1441c3c947ad96a, 13 weight files, 13 hash versions in history
+2026-12-10T19:01:35Z	AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF	MAIN-MOVED	95e7771c7eddf10c46201b6f425bf03d353b175c -> 220263cd4e7087d6f95292b1facd6445b2326a07
+2026-12-10T19:01:38Z	AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF	MAIN-MOVED	4f1d2f730cff977961db81789e81bfc0d3e6dd2e -> 15a1bbebf3dfdd2213ea889c748c2f245e812e3c
+2026-12-10T19:01:38Z	AtomicChat/Inkling-2-Mini-Uncensored-GGUF	MAIN-MOVED	08c8d66f208fc48bb0d801cd5374e38fc691cfd3 -> 30af1f5812a3230151f1cf1be93938dc1cb71478
+2026-12-10T19:01:42Z	master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF	NEW-REPO	main a857d78ef352983bfb9e918526394f4567b846f2, 14 weight files, 14 hash versions in history
+2026-12-10T19:01:43Z	wanleung/halogen-qwen4-35b-a3b-uncensored-ht4	MAIN-MOVED	7f2a9c66ed57340b782a3b155fb0da545bc8cc27 -> e61496d44a8f6a8eac75d2880fca935bc27ec55c
+2026-12-10T19:01:46Z	mradermacher/Inkling-2-Mini-26B-Heretic-Uncensored-Turbo-Brilliance-50X-V2-AGI-i1-GGUF	MAIN-MOVED	28433d1aff8840c9e6b85bdc3bc1554f430a1fb1 -> 51c8d88e98941bcdd4c5ae3e480c0fe43890b3a1
+2026-12-10T19:01:46Z	mradermacher/Huihui-Qwen3-0.6B-abliterated-v2-GGUF	MAIN-MOVED	a81ddae27343c9bfacfcd5e6252eb8b3ed41ed43 -> a79680f3df75798d82d8b84d69054d34ef67ab19
+2026-12-10T20:57:50Z	mradermacher/clef-flash-heretic-GGUF	PF-TORRENT-ADDED	torrent btih:6cedded7a535a91e12011a1d53e3edaa52172a08, pinned to 318728fcf17de2f2a057e5ca82d961d2d35613a0, 0 seeds
+2026-12-10T20:58:09Z	mradermacher/feyospace-s1-OBLITERATED-cybersec-GGUF	PF-TORRENT-ADDED	torrent btih:390b1ac2bce66fa8a555ecade3dbac6327737742, pinned to 0fb458b9c111c1587af2418ddabd6aad2c1ce302, 0 seeds
+2026-12-10T20:58:13Z	mradermacher/feyospace-s1-OBLITERATED-cybersec-i1-GGUF	PF-TORRENT-ADDED	torrent btih:8076b5c047137cf00b0c2f78928f87adb0e3b167, pinned to e63baa3f9a6b8eeb1e3abdf2730aad15f3226ffb, 0 seeds
+2026-12-10T20:58:16Z	mradermacher/feyospace-s1-OBLITERATED-GGUF	PF-TORRENT-ADDED	torrent btih:6173df9589cc03c99c12f10728f49781f4334d38, pinned to 6f2d1ec1294af723f1d85cfb062422fccb7fa089, 0 seeds
+2026-12-10T20:58:43Z	mradermacher/gpt-oss-120b-abliterated-GGUF	PF-TORRENT-ADDED	torrent btih:c432f8faf980386e8ce8b6d3c9b7ecd04c73176f, pinned to ef5609f04bf942655bf558a849a7397845ee8a33, 0 seeds
+2026-12-10T20:59:23Z	mradermacher/LING-3.0-FLASH-ABLITERATED-GGUF	PF-TORRENT-ADDED	torrent btih:73a84d160ed83852b8db16d36424cf9763822a5b, pinned to fc9fa98fb64ca192f13640d71ec81939d114c95a, 0 seeds
+2026-12-10T21:01:20Z	peonist-ai/halogen-inkling-2-mini	PF-TORRENT-ADDED	torrent btih:763d3086c1949524289c7947aeda903c926af0ec, pinned to f9f58b0a1b9bf422bd644812f40b68d2379c7cdc, 0 seeds
+2026-12-10T21:09:13Z	D3rPapst/triposg-gufo	PF-TORRENT-ADDED	torrent btih:3a5634c68248035f33d4aeefe67158ff0a4b647f, pinned to cb181774b3fb36debc4a29480d28ec4d4bdb1914, 0 seeds

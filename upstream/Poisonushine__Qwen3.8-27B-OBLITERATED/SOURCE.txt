@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Poisonushine/Qwen3.8-27B-OBLITERATED
+main commit at snapshot: 0fa68fca27d8464ff4bebaee05de364d2132be22
+snapshot taken: 2026-12-10T19:01:21Z
