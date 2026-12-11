@@ -1,3 +1,3 @@
 repo: https://huggingface.co/SC117/Inkling-2-Mini-abliterated-FIT-GGUF
-main commit at snapshot: 12b8f12608d061f7dea2af897053a65f04a39ef3
-snapshot taken: 2026-11-25T18:43:34Z
+main commit at snapshot: 3c2acc968b9c9301b1ac13ef4aad0332a76b0109
+snapshot taken: 2026-12-11T18:59:23Z

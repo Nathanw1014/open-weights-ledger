@@ -1,3 +1,3 @@
 repo: https://huggingface.co/gbuzhf/Qwen4-35B-A3B-UD-Q4_K_XL-abliterated-GGUF
-main commit at snapshot: 27a3b60e7e5e1232009bb670eee04abe7bedfb61
-snapshot taken: 2026-12-10T19:01:11Z
+main commit at snapshot: 729038a30e02104d6c8d96fe737a892acb37f280
+snapshot taken: 2026-12-11T18:59:20Z

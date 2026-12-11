@@ -1,0 +1,3 @@
+repo: https://huggingface.co/onemunanoyo/Inkling-2-Mini-Abliterated-Aggressive-GGUF
+main commit at snapshot: 14db04dc4075197e65929465710f30fbe5ec742f
+snapshot taken: 2026-12-11T18:59:24Z

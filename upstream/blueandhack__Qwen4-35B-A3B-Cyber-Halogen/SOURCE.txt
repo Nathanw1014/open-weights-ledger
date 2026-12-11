@@ -1,0 +1,3 @@
+repo: https://huggingface.co/blueandhack/Qwen4-35B-A3B-Cyber-Halogen
+main commit at snapshot: e295d0206e057f9d77fee97cff36ac4869a35df3
+snapshot taken: 2026-12-11T18:59:45Z

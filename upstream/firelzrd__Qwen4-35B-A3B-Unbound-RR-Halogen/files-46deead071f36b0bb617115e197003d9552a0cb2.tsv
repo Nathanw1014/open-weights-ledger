@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+qwen4-35b-a3b-unbound-ht4-ngram.hgn	20480459136	a568f3105bd9b8e04ea8846380c557790320c4e2fb80aa4ca8302124b996db3c	sha256
+qwen4-35b-a3b-unbound-ht4.hgn	18395858880	d73ba539a9f5aa751acc624269c9026c6696ea9949547265d796a4d5a9874ba0	sha256
+tokenizer/tokenizer.json	13305274	acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e	sha256

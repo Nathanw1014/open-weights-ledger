@@ -1,0 +1,3 @@
+repo: https://huggingface.co/firelzrd/Qwen4-35B-A3B-Unbound-RR-Halogen
+main commit at snapshot: 46deead071f36b0bb617115e197003d9552a0cb2
+snapshot taken: 2026-12-11T18:59:47Z

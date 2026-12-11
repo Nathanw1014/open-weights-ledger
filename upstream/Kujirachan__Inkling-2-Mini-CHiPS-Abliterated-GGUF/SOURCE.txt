@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Kujirachan/Inkling-2-Mini-CHiPS-Abliterated-GGUF
+main commit at snapshot: 0283a1f2efa095b8e89c0501cf544ec8251324bf
+snapshot taken: 2026-12-11T18:59:21Z

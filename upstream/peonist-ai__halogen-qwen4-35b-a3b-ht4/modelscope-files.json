@@ -6,6 +6,12 @@
 "CommittedDate": 1796535924
 },
 {
+"Path": "qwen4-35b-a3b-drafter-v2.hgn",
+"Sha256": "db6da154237b1f6e4b33234ac9cbc62bc2052389c6d99ce3b0fdbefbc42b5d2c",
+"IsLFS": true,
+"CommittedDate": 1796818235
+},
+{
 "Path": "qwen4-35b-a3b-ht4-ngram.hgn",
 "Sha256": "a26a3cbd62b7fcf0c2a0ce612c73485d309ba390118e48eee01bdc6549f84ec0",
 "IsLFS": true,

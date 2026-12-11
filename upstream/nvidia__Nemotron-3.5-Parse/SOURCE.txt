@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/Nemotron-3.5-Parse
-main commit at snapshot: b2df0e5fcedd292f502e92255d5d3db5b8070685
-snapshot taken: 2026-12-05T18:57:45Z
+main commit at snapshot: c06ae3d0360b0c7ad02dd2c8ca678eb8d379f423
+snapshot taken: 2026-12-11T18:59:05Z

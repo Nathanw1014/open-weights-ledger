@@ -1,0 +1,3 @@
+repo: https://huggingface.co/nimaii/Qwen4-35B-A3B-OBLITERATED
+main commit at snapshot: a662d26128be028a843b2654f321bf7edff76c79
+snapshot taken: 2026-12-11T18:59:30Z

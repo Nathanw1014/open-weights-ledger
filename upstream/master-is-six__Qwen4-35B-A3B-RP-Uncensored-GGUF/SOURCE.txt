@@ -1,3 +1,3 @@
 repo: https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF
-main commit at snapshot: a857d78ef352983bfb9e918526394f4567b846f2
-snapshot taken: 2026-12-10T19:01:36Z
+main commit at snapshot: 820718fec6c119024e0537e12d42c291bc0b566e
+snapshot taken: 2026-12-11T18:59:39Z

@@ -1,0 +1,14 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Inkling-2-Mini-Abliterated-Aggressive-UD-IQ3_XXS.gguf	11663310784	d336684ab6bd4ea93ac0e55d831f624dfa10f8a5cdf1b82a0c0c68e38f739798	sha256
+Inkling-2-Mini-Abliterated-Aggressive-UD-Q2_K_XL.gguf	9138716608	3486823259a22815f8bc631f67978ce0a5bd0bee4b915ecc1d93ba3548ba9d27	sha256
+Inkling-2-Mini-Abliterated-Aggressive-UD-Q3_K_XL.gguf	13631779296	fc05788a4de36156838370656d92ae4720290038f49768956c38e89b5f7a3a81	sha256
+Inkling-2-Mini-Abliterated-Aggressive-UD-Q4_K_M.gguf	16610544608	61992c2bac2b1f96f83b75dfc6cadeb2fe481e2eae5e27d5cc1b19a0d12bbaf2	sha256
+Inkling-2-Mini-Abliterated-Aggressive-UD-Q4_K_XL.gguf	17629760736	8c1e2b3f2d6ff9b518777573650c5f08f72b902024af3fc1373ffa7d12366e58	sha256
+Inkling-2-Mini-Abliterated-Aggressive-UD-Q8_K_XL.gguf	22867452896	89ed4a92dde967997cfccb8560483da0453cea377ed3e0863cab26f80c63220b	sha256
+mmproj-BF16.gguf	641805760	2c165c78790e78a3f45a2d1e9e931083e52ee69d45ff2a0dc9c281fdf1a666e7	sha256
+old/Inkling-2-Mini-Abliterated-Aggressive-UD-IQ3_XXS.gguf.old	11663309504	a0e622e023b3b2b10990bd7135092b64273817c15642bddf09be792bcc806c5c	sha256
+old/Inkling-2-Mini-Abliterated-Aggressive-UD-Q2_K_XL.gguf.old	9138715328	e368def8c2ccae6a94867558e148a93f8591224f86c2f69b6b5d08644ed2acfd	sha256
+old/Inkling-2-Mini-Abliterated-Aggressive-UD-Q3_K_XL.gguf.old	13631778016	3a574215222e2d1ac146ca9953caa14235c945e93786050f9d798e28c33d1971	sha256
+old/Inkling-2-Mini-Abliterated-Aggressive-UD-Q4_K_M.gguf.old	16610543328	e4a1110a125d6b64219f220be7cba6196deb46ab3fcdd6a1617f617d5fbfc2d7	sha256
+old/Inkling-2-Mini-Abliterated-Aggressive-UD-Q4_K_XL.gguf.old	17629759456	b1abdb9971af1929a3c9a71134ed66410a176002ceb799aa706d45ca84c6eaaf	sha256
+old/Inkling-2-Mini-Abliterated-Aggressive-UD-Q8_K_XL.gguf.old	22867451616	37036d25dc5eddd6cb2cff529e04745e95684799ab87cc0ab118173331314db1	sha256
