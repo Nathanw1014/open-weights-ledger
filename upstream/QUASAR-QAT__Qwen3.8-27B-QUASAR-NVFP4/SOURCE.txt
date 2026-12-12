@@ -1,3 +1,3 @@
 repo: https://huggingface.co/QUASAR-QAT/Qwen3.8-27B-QUASAR-NVFP4
-main commit at snapshot: a07bf63ed441cfa8b58731c2ad1ff60fe243ce91
-snapshot taken: 2026-11-26T18:58:41Z
+main commit at snapshot: 62a516f84f5389577596102c748a56c888e22a7f
+snapshot taken: 2026-12-12T18:55:15Z

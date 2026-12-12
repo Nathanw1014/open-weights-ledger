@@ -1,0 +1,3 @@
+repo: https://huggingface.co/llmfan46/gemma-4-31B-it-uncensored-heretic-v2-GGUF
+main commit at snapshot: a74c780cd97d3a292860729d037ed71a08be8acf
+snapshot taken: 2026-12-12T18:55:34Z

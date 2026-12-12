@@ -1,0 +1,3 @@
+repo: https://huggingface.co/benANONYMOUS/mradermacher-Huihui-Qwen4-35B-A3B-abliterated-i1-GGUF
+main commit at snapshot: 3c701fbb0ca9856b77640b88ed166fb0fb22dc18
+snapshot taken: 2026-12-12T18:55:25Z

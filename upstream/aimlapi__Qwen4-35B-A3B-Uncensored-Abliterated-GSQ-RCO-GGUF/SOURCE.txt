@@ -1,0 +1,3 @@
+repo: https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF
+main commit at snapshot: cdb999318340e062dc621e0af0575cdd2805a199
+snapshot taken: 2026-12-12T18:55:24Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
-main commit at snapshot: f1b1e0298dcd581a42a7c82878a447ac0750cea4
-snapshot taken: 2026-12-11T18:59:38Z
+main commit at snapshot: dbc6fe05b1d4f517c2a7f166f092b7ff91c844fd
+snapshot taken: 2026-12-12T18:55:35Z

@@ -1,0 +1,5 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+adapter_model.safetensors	1170622968	9790ef6b8ccc42b70e22ef8f7564dc792d60cba3aa5123636eecfca91353f891	sha256
+assets/paper-speedup.png	116347	8ecb841bb247a3df7b9efa88bbc3ed3d0c10c3d92a39a6d5be699b451fb20155	sha256
+assets/solospec-decoding.gif	340204	47f3c070e1ac4a5813997731d4a487d7077eb098d0c8bfdabb95ccfb7b4ef632	sha256
+tree_head/model.safetensors	18022160	d1725e29e3c245a0f58fe89258920977f3fe2176bed3f71bc6d07a9bc0010afd	sha256

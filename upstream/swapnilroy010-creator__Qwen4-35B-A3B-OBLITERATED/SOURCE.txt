@@ -1,0 +1,3 @@
+repo: https://huggingface.co/swapnilroy010-creator/Qwen4-35B-A3B-OBLITERATED
+main commit at snapshot: 2140bc9c51dc01fbd1d8ad3906c6aa9b57db3c06
+snapshot taken: 2026-12-12T18:55:31Z

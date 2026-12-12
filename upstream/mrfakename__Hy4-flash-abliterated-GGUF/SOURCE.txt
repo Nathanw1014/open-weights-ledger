@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mrfakename/Hy4-flash-abliterated-GGUF
+main commit at snapshot: c017c21c15c52871c3a3397ed780a806063a9ae8
+snapshot taken: 2026-12-12T18:55:31Z

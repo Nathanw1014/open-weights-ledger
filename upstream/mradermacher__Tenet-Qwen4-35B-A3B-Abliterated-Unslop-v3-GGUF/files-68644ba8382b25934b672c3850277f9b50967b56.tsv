@@ -1,0 +1,14 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.IQ4_XS.gguf	31707686944	c3acead9b33001c384c25ed26a46b4439a65f602b7cc39bc2cbd0bff5931e576	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q2_K.gguf	25581013024	f5a3c7a9e03987f90f9b695d8a2d8f45001c5ad26cc3a09da57a998fa88057b3	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q3_K_L.gguf	30893549600	cb8942ca47e39c6dd78593993958d43859d8846a2871db0adb82fb14466220f2	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q3_K_M.gguf	29478758432	14f1a82cf5cc1a6b43046f4a9777ff10647c8e6c57358375e1cf17facf791698	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q3_K_S.gguf	27823613984	a12ac320b85de847d70691a81b4d32c45aa12febd37ecd6dfa934c98dde6834a	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q4_K_M.gguf	36582639648	cb5aaac8631abf65591a1ee89f56a31f37120fcf611e23ca798212748037dcd5	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q4_K_S.gguf	35208906784	918fdf39e8cbd13b0f390deb16612ad9672ebec55616b8b41df034e3d6d0f7e0	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q5_K_M.gguf	41484187680	091db359640bb19778bac0d4ecb0049b275c9e689e4fc2b2e543adf0623b346c	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q5_K_S.gguf	40684812320	bcc31616eae9e624a683c1ba7dd4203847403c8ed4586e4bc550859470221d8a	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q6_K.gguf	51732195360	06ccd2016bccdf2f31cb8a7b9989ba6282add04b17052934e469aac930e7633b	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.Q8_0.gguf	60329740320	88dc324731cebde25c5ee525ab144f2e3f9e35bafb9a8f52a4ffd43a0631ea64	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.mmproj-Q8_0.gguf	614195744	5fe60a4fc115d2973dd5cf7989f559c98e84d499310288286f3adc7aca7b5cfc	sha256
+Tenet-Qwen4-35B-A3B-Abliterated-Unslop-v3.mmproj-f16.gguf	899284640	ad2923b4ca9527c9a319d2b839337885b45e58c9bd0d1d08b0858efc414fe230	sha256

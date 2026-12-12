@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Muse-Glimmer-30B-abliterated-v4-i1-GGUF
+main commit at snapshot: 77d9068af7244ce8a2df9b26e80a59115c793852
+snapshot taken: 2026-12-12T18:55:28Z

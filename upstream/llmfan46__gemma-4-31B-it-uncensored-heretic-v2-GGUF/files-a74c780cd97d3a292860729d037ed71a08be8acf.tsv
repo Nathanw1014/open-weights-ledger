@@ -1,0 +1,11 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+gemma-4-31B-it-uncensored-heretic-v2-BF16.gguf	61413190208	a143475253297b2fc39b1fd63670eaeadb5df10e11fcfaae2a0098418710eb2e	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q3_K_L.gguf	16628271680	7da37891d5b9871464e06b1d96c90e2a69ed83c5e6a75c1f3bdf952ecae1ff81	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q3_K_M.gguf	15287110208	a1a3c31950eccde8dd2ff23cffc370362256c707ebd58a4e071d446aad53a6f0	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q4_K_M.gguf	18687064640	c1959eb919d1afa70b37da8c5f90859b02ddb42ea205c559d1cc2c75b58980b4	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q4_K_S.gguf	17763166784	9b0fdb4623e0d4ebb36001b7c6ffcf80027700922196161e36c7f1384f65fff7	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q5_K_M.gguf	21845572160	a28e62465f47b3c2842dd19c70122618d519938b70a51da7434428e1ddee43a6	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q5_K_S.gguf	21311842880	0883e0f84254d1792d2c99269863faa96abc457170be03970c3b4dd1d505cdb7	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q6_K.gguf	25201486400	de001701b06590fe0edc865c438b8785d41ab135ce8f1152c8649a6ed7fd26e4	sha256
+gemma-4-31B-it-uncensored-heretic-v2-Q8_0.gguf	32635677248	d5a230d879fc208c0e4d6daafa2cfd2d0d20522a4ed9381a680c4c43ac16e879	sha256
+gemma-4-31B-it-uncensored-heretic-v2-mmproj-BF16.gguf	1200726592	2a9d8e87b530a0cd2e1e9f04858d8bb8037c51321ab9018a6c413d6035a9a485	sha256
