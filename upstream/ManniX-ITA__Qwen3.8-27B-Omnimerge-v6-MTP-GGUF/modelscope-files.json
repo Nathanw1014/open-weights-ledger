@@ -1,33 +1,33 @@
 [
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-F16.gguf",
-"Sha256": "5f61522da0d120c96280647ff3d4a1abc1baa34f15013b93cb08cb1c49519f5f",
+"Sha256": "cba0c29326fd150c4221a81c1419b76fa2efda6518d41feee4d82abcdab91983",
 "IsLFS": true,
-"CommittedDate": 1788462870
+"CommittedDate": 1797178961
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_M.gguf",
-"Sha256": "ac38875d85f6efcf3d1bb73f91067dd2084e771e86cab3e37cb27426c20c225a",
+"Sha256": "1220078a475f79e08b7051e662e2079ef3e7301d598230ae68783bd46b05c9d0",
 "IsLFS": true,
-"CommittedDate": 1796678118
+"CommittedDate": 1797178961
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_S.gguf",
-"Sha256": "256064e2b99764071094f4d9790d0ba01b106c427873d88c64a62006aadf330a",
+"Sha256": "13ddf610fe153c504723171eea822084bb785ce471cf7b31a37040ac84182558",
 "IsLFS": true,
-"CommittedDate": 1796678118
+"CommittedDate": 1797178961
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XS.gguf",
-"Sha256": "44d4201c9d7da672fbe17f4a0ead1aaa7443798cdcdd2e0aa6e4ac04227d7be4",
+"Sha256": "fdf8443f65406e6f5551cde459a0349dc7305b7acdc07f0f6100b05acd03bb31",
 "IsLFS": true,
-"CommittedDate": 1796678207
+"CommittedDate": 1797178964
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XXS.gguf",
-"Sha256": "fad7f84e1b445eb2363ac62360493b27eb19b1bb041743beafd0cf262db73331",
+"Sha256": "2fedc30b9307ad3ede1181c23b884e1adf59e9f70fc3cc9b79c478644ff01949",
 "IsLFS": true,
-"CommittedDate": 1796566439
+"CommittedDate": 1797178964
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ2_XXS.imatrix.gguf",
@@ -37,129 +37,129 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_M.gguf",
-"Sha256": "ff4629fd27227af743330305757714b48f1fdcf593fd6668863fca4f00afb528",
+"Sha256": "bd8fe176c0dae586148ff007f12df9f042f50a7f37a3026bfee297b8326d004d",
 "IsLFS": true,
-"CommittedDate": 1796678207
+"CommittedDate": 1797178966
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_XS.gguf",
-"Sha256": "c7f83385848a26a7181dccd259a843be77e723f72540449150a34a4797f13819",
+"Sha256": "c72e93498958d851345a6babb62704852fc6e31e2dccf7ceb682c29f536c53c7",
 "IsLFS": true,
-"CommittedDate": 1796678241
+"CommittedDate": 1797178966
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ3_XXS.gguf",
-"Sha256": "597de4bce1b439f85206292b20d6d7c51f60fd542d0f8883ec17ed3a640a8531",
+"Sha256": "c6a63ec3d8e662f6ef11ef39efe72aa06160fcb8a949b870459458d5dad013c2",
 "IsLFS": true,
-"CommittedDate": 1796678241
+"CommittedDate": 1797178966
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ4_NL.gguf",
-"Sha256": "a49609e70059325ffcf7afeab7283f6efe2bafcb656e3513f8d4ac8ea79c247a",
+"Sha256": "2f65e1fe5c87e3f3c20d2777e3708e3d3a6131bd76795bff60ce65a3755bc6f3",
 "IsLFS": true,
-"CommittedDate": 1796678244
+"CommittedDate": 1797178969
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-IQ4_XS.gguf",
-"Sha256": "2be439964d9220d80b6f5730ada901efbaf556a5f28c1073a15d920e4d298347",
+"Sha256": "7e91bed191c6edb5c316b7a157fd68d1dc45912e9a48cf5f6ce80a5ed64198b2",
 "IsLFS": true,
-"CommittedDate": 1796678244
+"CommittedDate": 1797178969
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-PQ2_0.gguf",
-"Sha256": "f51ed7d311badff13cd961768d5491165eb89d25abf2f5989db2ca1f38dae50b",
+"Sha256": "94035a0da2e979a066378af4db74840af2433ebdf466f31717f5592995db6bfd",
 "IsLFS": true,
-"CommittedDate": 1797089637
+"CommittedDate": 1797178972
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-PTQ1_0.gguf",
-"Sha256": "2b37b0d2099c66331765ebf8de9e31bd304d2e5283f5a9ca6cfee58ee203489f",
+"Sha256": "99e5e72a1a01071fb5fa4359bc5effea98c63592400f14a8bd7f5c1b400fab08",
 "IsLFS": true,
-"CommittedDate": 1797089637
+"CommittedDate": 1797178972
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q2_K.gguf",
-"Sha256": "3ecd10959def18e0ab00d38f7ba5579ff1af811aa56a5d9d6a0dc8961cf4299e",
+"Sha256": "4a1bb0258467a597a40a92adaec71e1093017c9993444f6f96529dc944c394c0",
 "IsLFS": true,
-"CommittedDate": 1796678539
+"CommittedDate": 1797178972
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_L.gguf",
-"Sha256": "5c9ce513e047b98d5a4ba7a00c19c3608ca50e6a373472cb1ed1a94f0e9a77a5",
+"Sha256": "9bc098973850e7b091206a6291421acedc3960c35782696fcf5a4b4f7af8631e",
 "IsLFS": true,
-"CommittedDate": 1796678539
+"CommittedDate": 1797178975
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_M.gguf",
-"Sha256": "fd280a5761a7316f13d7d725418103f3b534e3ef5dafaeb335e72530fcf560e9",
+"Sha256": "b8f122af7b07487f60d8d25462ba0a91e2fe95b3aeabd3b106cb16a9f760c96e",
 "IsLFS": true,
-"CommittedDate": 1796678542
+"CommittedDate": 1797178975
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_S.gguf",
-"Sha256": "67f4432974853dac9632be5f00fafe32b3d33212cb9da45db88b9cd7977a623e",
+"Sha256": "fbf2bcc30de34110dfaeea5b59de7f44414c91bf295a4622c5dba8cbe0893af1",
 "IsLFS": true,
-"CommittedDate": 1796678542
+"CommittedDate": 1797178977
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q3_K_XL.gguf",
-"Sha256": "de51e7381ae56e0de89b10ef17bfb88a5d78bb6e14b721145625ed7609fe2e3f",
+"Sha256": "2b940697b0c73dd12557b37ea5394354e0d07d554343f2a710b67bb2917adf40",
 "IsLFS": true,
-"CommittedDate": 1796678601
+"CommittedDate": 1797178977
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_L.gguf",
-"Sha256": "23960993e219861f2b3e64d8d999437e408f00ad7f98c4f3bd059f0f55f66e78",
+"Sha256": "b31f4dd02b5c96870a2d69f181e3e811900053a356b08b4fe74eb7cb9d973a8b",
 "IsLFS": true,
-"CommittedDate": 1796678601
+"CommittedDate": 1797178977
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_M.gguf",
-"Sha256": "8d5eb9ead640778a3b5972edfc5d93f1ec3aed1a77d037e5670cacbe03df8862",
+"Sha256": "1505f107c1e2a20451a6ce621f0aef5d6884a33b5801b30774c33e8602b3dc5a",
 "IsLFS": true,
-"CommittedDate": 1796566439
+"CommittedDate": 1797178980
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q4_K_S.gguf",
-"Sha256": "98f839ab54d4f4c9a672f90cca5c0d5b3b9848654f682237480368b20d39fef6",
+"Sha256": "c528086299454391cdb73f44672587f954e93dddcc376dbd8a8850bc5d5a962c",
 "IsLFS": true,
-"CommittedDate": 1796678873
+"CommittedDate": 1797178980
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_L.gguf",
-"Sha256": "812ba7b601def61f2e66d1840a502582dc2ed0056376223c39cfd52c0c20c181",
+"Sha256": "95296d3eb3922664ea060a3cf3d0f7b0b6c8fc947561a8d8759a4a78b76b281f",
 "IsLFS": true,
-"CommittedDate": 1796678873
+"CommittedDate": 1797178983
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_M.gguf",
-"Sha256": "42fa5034593934567a9b40a4ac5df26dd3d77b1906f625c26215f0febd46b43e",
+"Sha256": "d9903f234d1e69231a2e6190b2e2658f5de0d34720155b1dc0be554b1ba10f63",
 "IsLFS": true,
-"CommittedDate": 1796679075
+"CommittedDate": 1797178983
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q5_K_S.gguf",
-"Sha256": "109d690401c5a61024db58bf000e0d6ac6d851220142054e6dfb3efc389433c1",
+"Sha256": "fcf74fae7cf2d50b076c8c0b636978411cf9d62ca9879b18c418d65be42ecb21",
 "IsLFS": true,
-"CommittedDate": 1796679075
+"CommittedDate": 1797178983
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K.gguf",
-"Sha256": "b6c9579d568aad269692fa3d92bd145519068977181850b670e321d2d783e578",
+"Sha256": "1e4c1b8411d68b5a33615924a162bb1b518a01884dc8870e87e5bb1641508f26",
 "IsLFS": true,
-"CommittedDate": 1796566439
+"CommittedDate": 1797179086
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q6_K_L.gguf",
-"Sha256": "1830c13880e37c9a2a0a1b0bc2508a8c20857fa64d0cc1738256e2e2085a08ee",
+"Sha256": "2c1bea347e9a765d07ce22fcfcb5bb56b8e70ca9cc71278829d6d457c96b18ed",
 "IsLFS": true,
-"CommittedDate": 1796679374
+"CommittedDate": 1797179086
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q8_0.gguf",
-"Sha256": "ea40d036e4e946a60344647bf33c9b8702c858006cea26a2a908c08fe1a39d4d",
+"Sha256": "03b2e3941960afa90444d727d6a6536417c2d048e75c8b9dc243cf6c9da14e60",
 "IsLFS": true,
-"CommittedDate": 1796679374
+"CommittedDate": 1797179299
 },
 {
 "Path": "imatrix-kfac-combined.gguf",

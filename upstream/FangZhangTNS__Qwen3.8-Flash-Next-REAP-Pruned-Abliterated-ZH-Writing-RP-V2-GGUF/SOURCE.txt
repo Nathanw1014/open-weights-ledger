@@ -1,3 +1,3 @@
 repo: https://huggingface.co/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2-GGUF
-main commit at snapshot: 363addc7705b5b4328be4252549e44a1a7e2df34
-snapshot taken: 2026-12-10T19:01:09Z
+main commit at snapshot: 8ff2b174370d47162e89810c875af9933022c1aa
+snapshot taken: 2026-12-13T18:57:39Z

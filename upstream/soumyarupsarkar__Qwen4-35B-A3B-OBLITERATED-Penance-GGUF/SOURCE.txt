@@ -1,0 +1,3 @@
+repo: https://huggingface.co/soumyarupsarkar/Qwen4-35B-A3B-OBLITERATED-Penance-GGUF
+main commit at snapshot: 62beea170061dac3554236c6a24208131423059a
+snapshot taken: 2026-12-13T18:57:44Z

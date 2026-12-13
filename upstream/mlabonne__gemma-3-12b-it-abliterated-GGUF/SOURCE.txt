@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mlabonne/gemma-3-12b-it-abliterated-GGUF
+main commit at snapshot: e99078f7ff610e23afa33ecdcb5dfb07205fefef
+snapshot taken: 2026-12-13T18:57:41Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/SassyDiffusion/Qwen3.6-35B-A3B-heretic-MTP-GGUF
+main commit at snapshot: 164adb9ff0afb31ccf2e17f03ac0cba1c3bab72c
+snapshot taken: 2026-12-13T18:57:46Z

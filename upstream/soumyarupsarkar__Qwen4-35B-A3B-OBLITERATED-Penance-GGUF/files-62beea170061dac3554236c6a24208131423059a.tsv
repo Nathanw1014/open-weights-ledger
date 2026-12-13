@@ -1,0 +1,5 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-OBLITERATED-Penance-Q8_0.gguf	59065773952	cf20db48e83a7775203b04376b879b54645e9c4ade64b6d3a62db9e27ac28f1e	sha256
+assets/qwen4_abliteration_survey.png	363330	1dd829ba3b3e2e430eabbcb6786320c81f9d7377cdc918b2604468dac9b2daf3	sha256
+assets/qwen4_hero_social.png	462801	210223cf77f71ccedf9150a79b48465e98fd0198ee2885bc392e1179a1f623f9	sha256
+assets/qwen4_obliteratus_detailed.png	496289	19f9b93a85235515ffc0e8154b0894d003f87980017ed98e52f6876739bb76f6	sha256

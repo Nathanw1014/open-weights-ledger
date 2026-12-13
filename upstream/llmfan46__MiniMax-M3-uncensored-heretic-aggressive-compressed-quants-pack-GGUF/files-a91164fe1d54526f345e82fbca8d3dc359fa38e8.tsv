@@ -1,0 +1,16 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+MiniMax-M3-uncensored-heretic-aggressive-Q2_K.gguf	155911415936	30eb4589a3bc3dbde457161102f0b98fd3d8d0ddb3d770983dfca644004eece4	sha256
+MiniMax-M3-uncensored-heretic-aggressive-Q3_K_M.gguf	203490889856	2b1184f2117e8c4b9f60a661533c992d99eb1760744c73ae6bae65cf907a98ea	sha256
+MiniMax-M3-uncensored-heretic-aggressive-Q3_K_S.gguf	184573415552	868bd2ff6ac70531dd55110383f805163a29a6d980accc36daf9dbcac2857b7c	sha256
+MiniMax-M3-uncensored-heretic-aggressive-mmproj-BF16.gguf	1735294912	bf255eff79811e744f1156e3fb716d1114b2cb24e49dd1cab6746edb48287935	sha256
+Q3_K_L/MiniMax-M3-uncensored-heretic-aggressive-Q3_K_L.gguf-00001-of-00002.gguf	199902822240	52185a39735745e0771b60cac0696fe1d9c868dea517db872c5c9f684fe16752	sha256
+Q3_K_L/MiniMax-M3-uncensored-heretic-aggressive-Q3_K_L.gguf-00002-of-00002.gguf	21336265184	1ee6bb1b85f64eb20f5a544b41d19fe429a1acc6615b254b6294a4e2d9d6553e	sha256
+Q4_K_M/MiniMax-M3-uncensored-heretic-aggressive-Q4_K_M.gguf-00001-of-00002.gguf	198709821120	8875dbef47659387f9b5a239eaf734ad2215cf1c8cf9880d1b3f80f687c03c67	sha256
+Q4_K_M/MiniMax-M3-uncensored-heretic-aggressive-Q4_K_M.gguf-00002-of-00002.gguf	59296996000	3423990207acec0abc3fa9abc0034ac357a434424a0c18372c4f47f86471adf7	sha256
+Q4_K_S/MiniMax-M3-uncensored-heretic-aggressive-Q4_K_S.gguf-00001-of-00002.gguf	198959594912	3055bd8e48e534b792ab8f04ce688f31d607875aeac0708090ca097728ba5438	sha256
+Q4_K_S/MiniMax-M3-uncensored-heretic-aggressive-Q4_K_S.gguf-00002-of-00002.gguf	43263335328	f2698649fedcdee2ae9bb7c6b24a29df3e904878c395684c08b5b398ee557a68	sha256
+Q5_K_M/MiniMax-M3-uncensored-heretic-aggressive-Q5_K_M.gguf-00001-of-00002.gguf	198411343360	cd899f008cb67551a4daf2db536972908465d75f63042c65eaa6a5fb962880ed	sha256
+Q5_K_M/MiniMax-M3-uncensored-heretic-aggressive-Q5_K_M.gguf-00002-of-00002.gguf	104422392640	b2058189bb20c2f5734ac9e2c3783869926793cee3ea171ae6809de154c41397	sha256
+Q5_K_S/MiniMax-M3-uncensored-heretic-aggressive-Q5_K_S.gguf-00001-of-00002.gguf	198637397216	081b2796d1b1a058ad679782e993405f09d003d754cebd8e1619a61b4108d780	sha256
+Q5_K_S/MiniMax-M3-uncensored-heretic-aggressive-Q5_K_S.gguf-00002-of-00002.gguf	95422706784	7fbe6c294b205bfb20db20157809b7423973cfa859b2d4c7cafbf063b99c4763	sha256
+figures/benchmark.jpeg	4417149	b4bc02e54f508f540e71a9286905477c780934bb79c0b17cd5892b6338313e57	sha256

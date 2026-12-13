@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+gemma-4-26B-A4B-it-qat-heretic-UD-Q4_K_XL.gguf	14249045568	2f18525262c8c914cefffa79a0418188167daf9e841a5a315af4361e9e81f7fd	sha256
+gemma-4-26B-A4B-it-qat-heretic-f16.gguf	50505135680	a2be012fc25c8405194aaaf03d0c80031a757c1f3b1edc78065d9ab18aedb2e9	sha256
+mmproj-gemma-4-26B-A4B-it-qat-heretic-F16.gguf	1193058784	d00f211a7d4f7fb19bd9b75d8e9342eccffb5920b08fd9562167560fdfcc5dd1	sha256
