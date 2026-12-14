@@ -1,3 +1,3 @@
 repo: https://huggingface.co/SC117/Spark-X2.6-4B-abliterated-FIT-GGUF
-main commit at snapshot: 0f1bb35646a9aad2fe1131654c8f5694fced19d6
-snapshot taken: 2026-12-11T18:59:52Z
+main commit at snapshot: f2cd57b0005982a89fe8924ddebf73705964b895
+snapshot taken: 2026-12-14T18:52:02Z

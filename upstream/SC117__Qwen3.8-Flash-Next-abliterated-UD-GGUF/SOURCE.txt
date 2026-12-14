@@ -1,3 +1,3 @@
 repo: https://huggingface.co/SC117/Qwen3.8-Flash-Next-abliterated-UD-GGUF
-main commit at snapshot: 2eb0ef18bfb05164030b5559539bc1e183fa977f
-snapshot taken: 2026-11-23T18:43:17Z
+main commit at snapshot: afb7b3169b97d8083fe6e4b69acb0a0162dca037
+snapshot taken: 2026-12-14T18:51:40Z

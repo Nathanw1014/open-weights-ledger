@@ -1,3 +1,3 @@
 repo: https://huggingface.co/DavidAU/Qwen3.8-Flash-Next-Abliterated-Uncensored-Turbo-Brilliance-50x-Reasoning-Instruct-GSQ-RCO-GGUF
-main commit at snapshot: 68b66cad38a158be1663e1bf177eb3a0ef8360c5
-snapshot taken: 2026-12-09T18:57:42Z
+main commit at snapshot: 8dd9976e507dd2071eaeb09a27c0e1febcb5dcb7
+snapshot taken: 2026-12-14T18:52:01Z

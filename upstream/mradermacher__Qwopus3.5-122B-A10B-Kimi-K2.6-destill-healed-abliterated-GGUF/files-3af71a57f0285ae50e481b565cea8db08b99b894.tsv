@@ -1,0 +1,16 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.IQ4_XS.gguf	67557309216	bc4d471a491132f44377e29e5ad51af82b4f611a86e54b93e791b6c302a84b0f	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q2_K.gguf	45810400032	2279dc1bc8a93ce821e533e2ef942b35fb25b70bfdb048b045b92d192945196f	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q3_K_L.gguf	64660204320	66e856480af1eb92c6bc3998ea2e9fca9c2e696cf6740764cd23ea2f05bc3a3c	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q3_K_M.gguf	59807722272	71d109964bcb9fa305fe497a5ee662660c634b5be998725e512a5d086bea0d7e	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q3_K_S.gguf	54007208736	b6bb3a036df421a591d40883538b64af9d31875c5121f2647031a6ff1fa0196d	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q4_K_M.gguf	75842333472	d31c2bcbed8d3fcbd0d476027cf8b9022c1fff3270e482c67a0b37bdb321c4b9	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q4_K_S.gguf	71074282272	56ad13bb51cb6604fa5a4fbca85271f31db2cfae5b23123ea8a3c9076577948a	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q5_K_M.gguf	88708557600	2e1813c2decbf9d4e293048ba41f4706849cda95f8af8cce7e891444ebaf6558	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q5_K_S.gguf	85932538656	6f957c65e39da3b21195793eb192f064ef8e5cc183400ccded0107e40447ef97	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q6_K.gguf.part1of3	34359738368	2f32fe221cea52a955fdeba8b4580926374d6eff98dab1f53b08c525c6dff7bc	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q6_K.gguf.part2of3	34359738368	06fc4e3481da4be944c67d835d538b6d0e9dcc0cb50ff4a0b67f918ce81f868e	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q6_K.gguf.part3of3	33659444000	1f5ec0c2507b117d74ba73a9bc3f141da130994c77b2a030961bacc989d43e40	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q8_0.gguf.part1of3	45097156608	374c5462e2dd99588e6e83263ed7773381e9a85a84cd645f862503b2cd987d19	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q8_0.gguf.part2of3	45097156608	e6b900988dd9d6e678daf4f82a4ac247c4c1b7db9605a953cfb0470aea474359	sha256
+Qwopus3.5-122B-A10B-Kimi-K2.6-destill-healed-abliterated.Q8_0.gguf.part3of3	42359819040	382e2425bbc07caa40e8fbaf2302f7be1eeadd037569e8418eef4d3491c219d0	sha256

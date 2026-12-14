@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwen3.5-9B-heretic-v2-GGUF
+main commit at snapshot: e35c0d10108e88114ebb45887ac628e168e24a74
+snapshot taken: 2026-12-14T18:51:52Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/raghualgt/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-Basalt
+main commit at snapshot: f984c69ed99c7d3eacc4a2f9db9c3c557ffcb5ab
+snapshot taken: 2026-12-14T18:51:43Z
