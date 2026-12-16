@@ -1,3 +1,3 @@
 repo: https://huggingface.co/antirez/deepseek-v4.1-flash-gguf
-main commit at snapshot: d87feb39c0e0011be15f59f6c0b528b6f796f313
-snapshot taken: 2026-12-15T18:48:55Z
+main commit at snapshot: 430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a
+snapshot taken: 2026-12-16T18:50:47Z

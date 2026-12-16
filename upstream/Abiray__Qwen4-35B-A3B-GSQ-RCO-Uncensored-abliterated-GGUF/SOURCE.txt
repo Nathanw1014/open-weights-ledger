@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF
-main commit at snapshot: 74568dcb040a8327cb8d7308a70f91c5754c1f07
-snapshot taken: 2026-12-12T18:55:21Z
+main commit at snapshot: 8146eb9103ec713fe1b0d34d8d3e93a90283e2ff
+snapshot taken: 2026-12-16T18:50:58Z

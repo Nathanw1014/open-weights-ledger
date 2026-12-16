@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mxxm-t/DeepSeek-V4.1-Flash-GGUF
-main commit at snapshot: 7ffd2047921e0e59b732cc13b607ed58cc626ea4
-snapshot taken: 2026-12-15T18:48:59Z
+main commit at snapshot: f036f09985a768049b4f136c25fde557122a97bc
+snapshot taken: 2026-12-16T18:50:50Z

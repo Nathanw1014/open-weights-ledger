@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mertkayacs/Tholos-2B
-main commit at snapshot: 696d8f83093aa289c9986ea7a330cd12c7bd8c11
-snapshot taken: 2026-12-15T18:48:58Z
+main commit at snapshot: a0d60c7d220b549033d0f86dd350631250266455
+snapshot taken: 2026-12-16T18:50:49Z

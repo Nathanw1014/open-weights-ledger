@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF
+main commit at snapshot: 101117ba19e45396b96afe630b8b54c8f475f21e
+snapshot taken: 2026-12-16T18:50:58Z
