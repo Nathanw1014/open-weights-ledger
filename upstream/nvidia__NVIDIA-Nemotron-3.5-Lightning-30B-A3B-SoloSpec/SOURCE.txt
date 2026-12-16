@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec
-main commit at snapshot: 11f07f1b0baa89981bafb370c7811c50bd6c29ad
-snapshot taken: 2026-12-14T18:51:22Z
+main commit at snapshot: 8f01660ad4665bd330d83f98b753b968b716b4a3
+snapshot taken: 2026-12-15T18:49:10Z

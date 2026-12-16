@@ -1,3 +1,3 @@
 repo: https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF
-main commit at snapshot: e08465b2f3f37880013d12acda9e05fafaa01036
-snapshot taken: 2026-12-14T18:51:28Z
+main commit at snapshot: ea4df0da3fbb4f177ef21ebb3c6b01e6862de016
+snapshot taken: 2026-12-15T18:49:14Z

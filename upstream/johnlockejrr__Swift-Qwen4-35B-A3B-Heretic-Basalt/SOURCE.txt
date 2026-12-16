@@ -1,0 +1,3 @@
+repo: https://huggingface.co/johnlockejrr/Swift-Qwen4-35B-A3B-Heretic-Basalt
+main commit at snapshot: d68ef63ec331fface771fd47130ff7b7ba3c2f0c
+snapshot taken: 2026-12-15T18:49:30Z

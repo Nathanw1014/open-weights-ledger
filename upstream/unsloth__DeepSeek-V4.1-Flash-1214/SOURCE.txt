@@ -1,0 +1,3 @@
+repo: https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214
+main commit at snapshot: 3e5fefb2eef81b82e30798fed8be40217b62041e
+snapshot taken: 2026-12-15T18:49:07Z

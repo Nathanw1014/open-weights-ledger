@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Swift-Qwen4-35B-A3B-Heretic.basalt	34384266838	3189ad10cb51c1c8e4e927390886c2df2ad1c5ce267f8b3cae97048073b1812b	sha256
+assets/basalt-banner.png	2672323	3b283b541fc22775cce45052e1759d0b14702c53b8ad7467704dc909a66896bf	sha256
+assets/ukisai-banner.png	280546	1571882f1e6b672bb19533ee186be4b5bfae1f8de3cbfb9d2e12d7f048ef1c7b	sha256

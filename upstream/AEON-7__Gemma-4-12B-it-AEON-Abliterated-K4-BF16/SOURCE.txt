@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16
-main commit at snapshot: c0bb2501b4df6bfe0a3eda8a68ed2fbe541a258c
-snapshot taken: 2026-11-13T14:03:39Z
+main commit at snapshot: 9505b6852b5bfe1e99c05461518c9b9a15bfa6d3
+snapshot taken: 2026-12-15T18:49:17Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-Multimodal-MLX-FP4
-main commit at snapshot: b25c1602d7c1a47f23e9e890ee03d9feb413617d
-snapshot taken: 2026-11-17T18:41:35Z
+main commit at snapshot: 3550f443c5ba1f194f440e817d4cffddd30ce239
+snapshot taken: 2026-12-15T18:49:34Z

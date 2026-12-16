@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-GGUF
+main commit at snapshot: c6990e4d61dd7cbfe9f771c0d57d589c2a73caf1
+snapshot taken: 2026-12-15T18:49:26Z

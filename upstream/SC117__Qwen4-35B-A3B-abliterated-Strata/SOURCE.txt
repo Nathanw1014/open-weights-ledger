@@ -1,3 +1,3 @@
 repo: https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata
-main commit at snapshot: bb01b64acf40b955a778ac45018c39a26a874da4
-snapshot taken: 2026-12-14T18:51:25Z
+main commit at snapshot: 50dc91ece433e887b0d48a5e35bb5fe608160c7b
+snapshot taken: 2026-12-15T18:49:11Z

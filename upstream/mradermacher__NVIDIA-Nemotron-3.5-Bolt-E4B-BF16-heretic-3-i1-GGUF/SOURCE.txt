@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16-heretic-3-i1-GGUF
+main commit at snapshot: 3c1f41a31b60bf3b9447b6d258b31e644307d120
+snapshot taken: 2026-12-15T18:49:31Z

@@ -1,0 +1,15 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.IQ4_XS.gguf	5430028224	17c65367356936a08bc1db5d4fc733d32ae86174b69772d0fad4dc4f2d3fae35	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q2_K.gguf	4019857344	de08250db060d2816d3b3e37e7bd6654a431b6590e41eed06e6ac43d6fb338b6	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q3_K_L.gguf	5162198976	82fd4e342cad82dd2a4535b930fe832493d4c7ad1c711a1967a5915802d3f356	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q3_K_M.gguf	4805158848	6d12ecf8ceb5fa6bbff9b8e59f47f16a007f50f29f545d40250201ee45f9ff84	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q3_K_S.gguf	4373899200	0d963e3c38cc7516cbb7d9489df8c43d59c4e1db36aae48c293f96b4dece1dde	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q4_K_M.gguf	5841037248	8dddae5919cab6ef6163987492f0cb2460bb71be89605058b96a1ecea5c3ba6a	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q4_K_S.gguf	5503887296	939e15acb3aae578bb74e19719175c30e0cfef4f588418487b4bde3cdd807c39	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q5_K_M.gguf	6677538752	7f62ce68c5d85429210dd4509945c2a109b10a8071e035b8858c8614493fdf75	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q5_K_S.gguf	6480897984	0abf15142e65aec1a40115ba59efda0e697035ebc86708e07732b48067f1edf9	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q6_K.gguf	7566321600	f1c87b61446a47bafd36ea244dafa03c6b905929910e7e82cf4d3318a0dad8a4	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.Q8_0.gguf	9791956928	8cbc297da1d514152ba27ed6143ae85b4529d3141dbccdee9f4db3de46abd8e1	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.f16.gguf	18407319488	d86dfd45978ff4d078870369a9cc3fdcb45c2c57583e2cc4f86555126c079243	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.mmproj-Q8_0.gguf	624229824	ba6c342b4fa92ee832fa228933650c69bfdd4770d7274e12189d7dc2f6adbcb8	sha256
+DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated.mmproj-f16.gguf	918166080	0cc8ef0b544db65fe62d427482d715587976c29b809bac7f059b934995e5a3c5	sha256

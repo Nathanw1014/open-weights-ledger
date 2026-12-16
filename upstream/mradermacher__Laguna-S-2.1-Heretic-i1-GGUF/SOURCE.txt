@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Laguna-S-2.1-Heretic-i1-GGUF
+main commit at snapshot: c21f513a9f1ddfa6e0e8c5ff5167168a9977be79
+snapshot taken: 2026-12-15T18:49:29Z

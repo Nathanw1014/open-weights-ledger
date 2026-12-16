@@ -1,5 +1,6 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
 Qwen4-35B-A3B-Balanced-abliterated.strata	22636199936	36d6f96974e0ac008a70b156fec4af4107b58d5467d872cc75039152c13fef01	sha256
+Qwen4-35B-A3B-Balanced-v3-abliterated.strata	24869666816	27e89dc85eecaed7af4b258710960f1129bf51e5d70068f092a57bd9a8fbe614	sha256
 Qwen4-35B-A3B-Compact-abliterated.strata	11489329152	38360e9a979b538e88f13b9225b635a2db817d5f8a2db7a6fbdb3d6922cb4e3b	sha256
 Qwen4-35B-A3B-Loop.safetensors	147355424	072faae7c344eaa807fa19c0e6c2a1d87bec7503452f5403be75d05e2210b7f2	sha256
 Qwen4-35B-A3B-MTP-ptq-e45bb9529f2e.strata	375226368	33251c4b0d37c7f1daae070c85d27636310a097a7353f5595f6e9114a4632248	sha256

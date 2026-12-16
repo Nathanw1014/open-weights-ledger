@@ -1,3 +1,3 @@
 repo: https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-GGUF
-main commit at snapshot: b44247d1403cc07551166c4afcf7bdbfc68f014d
-snapshot taken: 2026-12-12T18:55:37Z
+main commit at snapshot: 1ed97fb673601c5435008a3602231362153a6417
+snapshot taken: 2026-12-15T18:49:32Z
