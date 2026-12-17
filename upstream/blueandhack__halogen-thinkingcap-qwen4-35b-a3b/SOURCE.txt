@@ -1,0 +1,3 @@
+repo: https://huggingface.co/blueandhack/halogen-thinkingcap-qwen4-35b-a3b
+main commit at snapshot: c1a7f3ba98204870d0455052a6e3c06144aeba15
+snapshot taken: 2026-12-17T18:51:01Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/prithivMLmods/Huihui-Qwen4-35B-A3B-abliterated-GGUF
+main commit at snapshot: cfec1546cbe6cf53727de94b01e33c160593a112
+snapshot taken: 2026-12-17T18:50:54Z

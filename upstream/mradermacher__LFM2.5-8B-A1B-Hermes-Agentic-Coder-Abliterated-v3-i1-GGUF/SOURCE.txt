@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-i1-GGUF
+main commit at snapshot: 3ab3310923c56e6af3f141823e10b7e5dcdf062d
+snapshot taken: 2026-12-17T18:50:54Z

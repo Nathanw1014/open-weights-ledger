@@ -1,3 +1,3 @@
 repo: https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16
-main commit at snapshot: 260a6c23070ca873ff1a5f33b7119ac3f6a245ee
-snapshot taken: 2026-11-15T02:35:45Z
+main commit at snapshot: 1167cb08d2b08e2f8710494d83235be2e6640712
+snapshot taken: 2026-12-17T18:50:45Z

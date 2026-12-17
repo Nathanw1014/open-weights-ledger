@@ -1,4 +1,5 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
 model-00001-of-00002.safetensors	5347991960	9701b70b8b50f7ece172076e7e0f41d8a1deaf1818b09bd554868dba9bd35d45	sha256
 model-00002-of-00002.safetensors	3129640680	e9c7fb953a641a379d4bf3ed67c81ddf436f8e3037230a29c1540711b09f00a7	sha256
+sigma_specdec_inference/benchmarks/sigma_hf_vs_sglang_summary.png	890798	02afd386f8c6aa16d98804fdbc1da7d82a18f77d3654422c0b71810c6adca0d6	sha256
 tokenizer.json	17078330	3277c00fe5fb3963b3cb7c07b7f183722d2af4d775a4aea7cfb3684d7cccbc2f	sha256
