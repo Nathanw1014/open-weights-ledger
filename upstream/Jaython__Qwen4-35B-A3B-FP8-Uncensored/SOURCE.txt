@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Jaython/Qwen4-35B-A3B-FP8-Uncensored
+main commit at snapshot: 48d7937b3545e93f8289e683b8aca0e83b1a2456
+snapshot taken: 2026-12-18T19:00:29Z

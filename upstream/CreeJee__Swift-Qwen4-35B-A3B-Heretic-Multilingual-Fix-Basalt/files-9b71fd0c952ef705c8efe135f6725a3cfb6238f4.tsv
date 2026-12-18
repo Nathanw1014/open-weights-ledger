@@ -1,0 +1,9 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Swift-Qwen4-35B-A3B-Heretic-GSQ-RCO-IQ3_S-Multilingual-Fix.basalt	32235159459	bc2dc2c2f5250ef5f8f11b8e48d5b2c7c75405b307dda0dfd020134f571099b8	sha256
+Swift-Qwen4-35B-A3B-Heretic-GSQ-RCO-IQ3_XXS-Multilingual-Fix.basalt	31232721815	444f635fbfeb112e6ef7250b41b2994e340acc70e7af7e385be0967bd18ff8e8	sha256
+Swift-Qwen4-35B-A3B-Heretic-MXFP8-Multilingual-Fix.basalt	61896855316	034e4fdbb4d2ebe0f2a6253d15e3ef739db5b5261f28274df45f45a4c555d4e4	sha256
+Swift-Qwen4-35B-A3B-Heretic-NVFP4-Multilingual-Fix.basalt	34409433244	81281f708523da2e928552fbc5f625ba9d5b2bb99cd019e1a2675aee80e01107	sha256
+Swift-Qwen4-35B-A3B-Heretic-NVFP4-Q8PLE-Multilingual-Fix.basalt	44637243539	300f369a2616f6a4ca4c0a9f10149e9ec467c0692eb84ebea4ac25b0888469dd	sha256
+assets/banner.webp	1120570	cb343316d80f7466c96f744ffc68206058a8a177f6ba8e6f77fd04a3cd5de8f9	sha256
+assets/plots/Qwen4-35B-A3B-benchmarks_bars.png	477525	1353409235db89391243f7c2c4d59e00b9b2d934bae14677f51be13841161308	sha256
+ukisai-banner.png	280546	1571882f1e6b672bb19533ee186be4b5bfae1f8de3cbfb9d2e12d7f048ef1c7b	sha256

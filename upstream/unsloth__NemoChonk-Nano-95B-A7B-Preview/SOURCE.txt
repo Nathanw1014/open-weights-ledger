@@ -1,0 +1,3 @@
+repo: https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview
+main commit at snapshot: efd6d45603973dc4d21436d7df4be358ce91301b
+snapshot taken: 2026-12-18T19:00:11Z

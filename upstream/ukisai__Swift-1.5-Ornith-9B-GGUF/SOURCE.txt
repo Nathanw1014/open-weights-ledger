@@ -1,3 +1,3 @@
 repo: https://huggingface.co/ukisai/Swift-1.5-Ornith-9B-GGUF
-main commit at snapshot: b2eca1f23b4ddbc9886b0311f7334d00bd832a4d
-snapshot taken: 2026-11-15T02:36:08Z
+main commit at snapshot: 3cf28e9452b0e7f91b219babc6c08980135946e7
+snapshot taken: 2026-12-18T19:00:08Z

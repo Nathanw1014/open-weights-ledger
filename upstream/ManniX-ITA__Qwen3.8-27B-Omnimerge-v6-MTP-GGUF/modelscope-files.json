@@ -67,15 +67,15 @@
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-PQ2_0.gguf",
-"Sha256": "94035a0da2e979a066378af4db74840af2433ebdf466f31717f5592995db6bfd",
+"Sha256": "f333e4fb800845a645ca518cc640d111f575e0530b78da39655745069fdb7ffb",
 "IsLFS": true,
-"CommittedDate": 1797178972
+"CommittedDate": 1797285324
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-PTQ1_0.gguf",
-"Sha256": "99e5e72a1a01071fb5fa4359bc5effea98c63592400f14a8bd7f5c1b400fab08",
+"Sha256": "8c191bef7e40188d76d4070379f1676779ec844b2bac27de3f4fbdd9a09eea01",
 "IsLFS": true,
-"CommittedDate": 1797178972
+"CommittedDate": 1797285324
 },
 {
 "Path": "Qwen3.8-27B-Omnimerge-v6-Q2_K.gguf",

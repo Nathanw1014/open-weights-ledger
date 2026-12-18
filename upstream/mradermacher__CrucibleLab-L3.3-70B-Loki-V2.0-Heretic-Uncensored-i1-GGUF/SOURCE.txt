@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/CrucibleLab-L3.3-70B-Loki-V2.0-Heretic-Uncensored-i1-GGUF
+main commit at snapshot: 54cf85d50309812b83bd31eaf33234f57379656d
+snapshot taken: 2026-12-18T19:00:25Z

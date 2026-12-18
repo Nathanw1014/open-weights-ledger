@@ -1,3 +1,3 @@
 repo: https://huggingface.co/webmp3/Sakura-DeepSeek-V4.1-Flash-1017-Unsloth-UD-IQ1_S-Engram-Q3_K-GGUF
-main commit at snapshot: 88532939e6e229efb88aae400bdaa3bfd1f9f6db
-snapshot taken: 2026-12-17T18:50:47Z
+main commit at snapshot: f050b73673c0c85ad4f03077a107300c7abbdb23
+snapshot taken: 2026-12-18T19:00:11Z

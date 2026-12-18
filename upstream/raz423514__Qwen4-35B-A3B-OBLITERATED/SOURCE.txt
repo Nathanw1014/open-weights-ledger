@@ -1,0 +1,3 @@
+repo: https://huggingface.co/raz423514/Qwen4-35B-A3B-OBLITERATED
+main commit at snapshot: 52b92826483d781cb398f192c3eba58c7c1e6ffe
+snapshot taken: 2026-12-18T19:00:21Z
