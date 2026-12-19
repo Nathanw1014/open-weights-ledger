@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Dave-Lab/Qwen4-35B-A3B-Unbound-StyleTune-Gufo-GGUF
+main commit at snapshot: ba4507be676cc9233f5c2b0865825b1d08227892
+snapshot taken: 2026-12-19T18:48:18Z

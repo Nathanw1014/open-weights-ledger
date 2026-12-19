@@ -1,0 +1,3 @@
+repo: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+main commit at snapshot: 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa
+snapshot taken: 2026-12-19T18:47:59Z

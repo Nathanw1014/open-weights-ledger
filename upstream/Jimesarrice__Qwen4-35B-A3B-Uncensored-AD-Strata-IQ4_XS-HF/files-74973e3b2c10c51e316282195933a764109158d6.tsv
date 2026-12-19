@@ -1,0 +1,8 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+strata/expert-profile-40x256.bin	81944	2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c	sha256
+strata/mtp-rt-native/dense.bin	67713024	e2a8a5de2682c9b7f7f293745cd06058debab3c2e9807b6413d1a04ba646450d	sha256
+strata/mtp-rt-native/experts.bin	855638016	1a5c664e05796ecb46cf2dccf53f0c8b7725862798f740b88df5fae4ee9b067b	sha256
+strata/pack/dense.bin	776098304	ad66247d694cccc5bba1d9464746d1029fa6d72dbcf356f8942f97f6f40d0679	sha256
+strata/ple-Uncensored-AD-Q5_1.gguf	15360344384	6aa1a70ca1fa0c90fb40b61b64ca161550d49e49b44a35433ebb8f9a6857c4c6	sha256
+strata/trunk40-Uncensored-AD-IQ4_XS.gguf	21714771264	6dd47a014030f9502426aa664b6b021b41e5afa7331bba5583f872f74a14f162	sha256
+vision/mmproj-Qwen4-35B-A3B-Uncensored-AD-BF16.gguf	902822048	50f12922161be273b5c369663863f9e6f9d64023eaabc367905154fa5a8a7ae1	sha256

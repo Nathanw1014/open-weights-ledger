@@ -1,0 +1,3 @@
+repo: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+main commit at snapshot: 69f8b672dd1512d2c3025183798d2276ef400c52
+snapshot taken: 2026-12-19T18:48:04Z

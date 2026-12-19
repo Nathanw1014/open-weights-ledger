@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Jimesarrice/Qwen4-35B-A3B-Uncensored-AD-Strata-IQ4_XS-HF
+main commit at snapshot: 74973e3b2c10c51e316282195933a764109158d6
+snapshot taken: 2026-12-19T18:48:15Z

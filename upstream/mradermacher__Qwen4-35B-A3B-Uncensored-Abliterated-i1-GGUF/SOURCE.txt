@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-Abliterated-i1-GGUF
+main commit at snapshot: 701902744f6440c5c4105a62e07096bf34c235bd
+snapshot taken: 2026-12-19T18:48:04Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED-GGUF
+main commit at snapshot: 9eabded56ae85e539cca61220dad859956e44feb
+snapshot taken: 2026-12-19T18:48:09Z

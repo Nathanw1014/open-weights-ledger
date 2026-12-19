@@ -1,0 +1,134 @@
+[
+{
+"Path": "cuda-int4-text-vision/aoti_cuda_blob.ptd",
+"Sha256": "a980e5d0e740365c76ffefec142afacba81a4a03ef5cefa699ff072251346e9d",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-int4-text-vision/model.pte",
+"Sha256": "63f67d331fdcf2392f6c0bea2bc3e5112eedaae4ac8497f07d68a281d2593af9",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-int4-text-vision/pos_embed.bin",
+"Sha256": "271ebba764adc9076a3ff1afcf04c8d53aecc38ee7484efaa3f13425f8a7f828",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-int4-text/aoti_cuda_blob.ptd",
+"Sha256": "3a2f3890a49d9062240aa53e4544e9b4e6de998a5f044cf112110b552e7ea9ed",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-int4-text/model.pte",
+"Sha256": "ed08db4ac7ee460aaee8f187d73c0cf0b214ba35ae7f7a36b3bfb120bbd5f4c0",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-nvfp4-text-vision/aoti_cuda_blob.ptd",
+"Sha256": "bd8b6d5210d104710c1a7fdbc12ef010f828bac8a4633e0e43eca0ca6543a760",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-nvfp4-text-vision/model.pte",
+"Sha256": "a93620c0e2c5338f43aa1c324ea9ca3bca429ec12c2ff17b68636b9e2dde1592",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-nvfp4-text-vision/pos_embed.bin",
+"Sha256": "271ebba764adc9076a3ff1afcf04c8d53aecc38ee7484efaa3f13425f8a7f828",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-nvfp4-text/aoti_cuda_blob.ptd",
+"Sha256": "e1d736d10002381dc382f8226f117350c63cd4cdd7332bd3474fe452a5fd89be",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "cuda-nvfp4-text/model.pte",
+"Sha256": "d4f4e28bd6d9fb2af4f9833a98489d20d4de9793b65d9cae4bbc7e44b1866c03",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text-vision/model.pte",
+"Sha256": "c44f6c107f40b1b1217e1589aecdfa5c02f4017ee93dc3c05e0737730e022dc4",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text-vision/pos_embed.bin",
+"Sha256": "271ebba764adc9076a3ff1afcf04c8d53aecc38ee7484efaa3f13425f8a7f828",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text-vision/provenance/helion/m4/helion_8da4w_kernels.json",
+"Sha256": "59b65aaa41d6c7fd6ac55d108eaff1e807615cec824c79f42240e461bc976095",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text-vision/provenance/helion/m5/helion_8da4w_kernels.json",
+"Sha256": "eb7961261899985d5f5e35b859e2699fa82071d66e433a42f49ec385128b7a2d",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text/model.pte",
+"Sha256": "43fa4068d0709a7c430ebed4ed8ee642a3778fc69f6767c6a038d0581ac37a6c",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text/provenance/helion/m4/helion_8da4w_kernels.json",
+"Sha256": "59b65aaa41d6c7fd6ac55d108eaff1e807615cec824c79f42240e461bc976095",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "metal-int4-text/provenance/helion/m5/helion_8da4w_kernels.json",
+"Sha256": "eb7961261899985d5f5e35b859e2699fa82071d66e433a42f49ec385128b7a2d",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "native-int4/dflash2.ptn",
+"Sha256": "3d4b1b19bfe882529045a5c0d00cdf23e7e3bb963ef90d80f509c82d00ef9aa0",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "native-int4/model.ptn",
+"Sha256": "2beb74572cfea73a4a55769229dd1b10a82105623ab5b11076b1c81e5d336ae2",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "native-int4/vision/vision.ptn",
+"Sha256": "552f32ff3c4a9747b8649daa8f8cd044bc26463c5910c9f381ffb010ceb4c799",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "tokenizer.json",
+"Sha256": "c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+"IsLFS": true,
+"CommittedDate": 1797661090
+},
+{
+"Path": "tokenizer_config.json",
+"Sha256": "69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+"IsLFS": true,
+"CommittedDate": 1797661090
+}
+]

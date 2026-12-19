@@ -1,0 +1,3 @@
+repo: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4-assistant
+main commit at snapshot: 1966a87abdb368b106ae19d1382667ecf6d0b928
+snapshot taken: 2026-12-19T18:48:04Z

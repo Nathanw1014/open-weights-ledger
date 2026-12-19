@@ -1,0 +1,3 @@
+repo: https://huggingface.co/harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+main commit at snapshot: e740cc251ca0e8f36b4e91fee01a91d20afbeff7
+snapshot taken: 2026-12-19T18:48:06Z

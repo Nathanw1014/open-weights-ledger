@@ -1,0 +1,3 @@
+repo: https://huggingface.co/OBLITERATUS/NemoChonk-Flash-422B-A24B-OBLITERATED-GGUF
+main commit at snapshot: c6d17ad5429a9aa29b7e0e7808e4c2673e24c2e6
+snapshot taken: 2026-12-19T18:48:09Z

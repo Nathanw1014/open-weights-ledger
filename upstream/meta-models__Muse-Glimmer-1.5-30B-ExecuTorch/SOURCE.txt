@@ -1,0 +1,3 @@
+repo: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch
+main commit at snapshot: e290bb1556dce9ffc4d90b19ee819ea3b5ad89f9
+snapshot taken: 2026-12-19T18:47:59Z

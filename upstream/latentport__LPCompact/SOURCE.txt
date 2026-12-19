@@ -1,3 +1,3 @@
 repo: https://huggingface.co/latentport/LPCompact
-main commit at snapshot: ffb6b63fc6662a946d473df32f5735d74840f884
-snapshot taken: 2026-11-17T18:41:24Z
+main commit at snapshot: a34c945df07be31db9055a1bd31422721ea4fc85
+snapshot taken: 2026-12-19T18:47:51Z

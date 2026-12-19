@@ -1,0 +1,20 @@
+[
+{
+"Path": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+"Sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+"IsLFS": true,
+"CommittedDate": 1797659479
+},
+{
+"Path": "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+"Sha256": "f60ab6dee1087d830cea161e8b9aa0190fe4e1dd857a78caa892aa2664f461d2",
+"IsLFS": true,
+"CommittedDate": 1797659479
+},
+{
+"Path": "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+"Sha256": "7b7ccaf0d05732d42c6c41add16616086cffdf426c7c55b9460db82429da2827",
+"IsLFS": true,
+"CommittedDate": 1797659479
+}
+]
