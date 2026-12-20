@@ -1,0 +1,3 @@
+repo: https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF
+main commit at snapshot: 94088afb2daffec819dabacb361a96c1e4bbcb08
+snapshot taken: 2026-12-20T18:44:13Z

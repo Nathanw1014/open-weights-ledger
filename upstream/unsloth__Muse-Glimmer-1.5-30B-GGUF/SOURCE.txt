@@ -1,3 +1,3 @@
 repo: https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF
-main commit at snapshot: 2f2d818a542e31d00203291df69713c8fbbf11bf
-snapshot taken: 2026-12-19T18:47:55Z
+main commit at snapshot: ed6648bec6218743a833b54606b4ab8a6fce0d87
+snapshot taken: 2026-12-20T18:44:05Z

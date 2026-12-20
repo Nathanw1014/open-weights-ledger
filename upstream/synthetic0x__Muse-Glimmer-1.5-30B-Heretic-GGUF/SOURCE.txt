@@ -1,0 +1,3 @@
+repo: https://huggingface.co/synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF
+main commit at snapshot: 80365b3aefedb605a56026973f8fdb8c0263517e
+snapshot taken: 2026-12-20T18:44:15Z

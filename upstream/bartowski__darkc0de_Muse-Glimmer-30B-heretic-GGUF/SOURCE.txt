@@ -1,0 +1,3 @@
+repo: https://huggingface.co/bartowski/darkc0de_Muse-Glimmer-30B-heretic-GGUF
+main commit at snapshot: 49f757ea312905be72d0e7dc331caec1f656f764
+snapshot taken: 2026-12-20T18:44:15Z

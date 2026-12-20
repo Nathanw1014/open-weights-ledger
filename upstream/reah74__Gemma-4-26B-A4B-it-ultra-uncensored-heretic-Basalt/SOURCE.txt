@@ -1,0 +1,3 @@
+repo: https://huggingface.co/reah74/Gemma-4-26B-A4B-it-ultra-uncensored-heretic-Basalt
+main commit at snapshot: 836ff388a188a4f812f47a27b69dea9f8172d6c5
+snapshot taken: 2026-12-20T18:44:15Z

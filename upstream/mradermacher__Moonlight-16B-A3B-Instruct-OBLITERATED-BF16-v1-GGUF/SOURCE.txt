@@ -1,3 +1,3 @@
 repo: https://huggingface.co/mradermacher/Moonlight-16B-A3B-Instruct-OBLITERATED-BF16-v1-GGUF
-main commit at snapshot: 919b250db9abbf1c6e7bbd67e76a26bc143849fd
-snapshot taken: 2026-12-06T18:45:55Z
+main commit at snapshot: a2c34dadd7b575c9f13d5e9a17222e62bc72b5a8
+snapshot taken: 2026-12-20T18:44:12Z
