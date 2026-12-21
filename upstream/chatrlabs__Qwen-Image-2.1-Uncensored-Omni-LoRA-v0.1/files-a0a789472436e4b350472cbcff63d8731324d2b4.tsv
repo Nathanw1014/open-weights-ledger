@@ -2,3 +2,6 @@
 chatrlabs-omni-lora-v0.1-bf16.safetensors	671151136	5991a9845bc5251240febf944f653505a00966515b77073f2c639c4dfcba672a	sha256
 chatrlabs-omni-turbo-4step-fp32.safetensors	671148320	9d46f2cfcf01d6980017b72e2ea11ab6ca937cd9495cb9185665e352fba543fc	sha256
 chatrlabs-omni-turbo-8step-fp32.safetensors	671148320	77e8863bed85e7baebd31e242810a708e11071674e42b7c21b0ff9c88cd94b43	sha256
+omni_v0.2/chatrlabs-omni-lora-v0.2-bf16.safetensors	671176128	ec8559183051f031d94ccc1c86728200aa5f1429317f19b0db7ab7ee809fcb78	sha256
+omni_v0.2/chatrlabs-omni-turbo-v0.2-4step-fp32.safetensors	671150696	e578eab5051599d5231ca11e6695386d604d737b324b49140a206e77890a7e47	sha256
+omni_v0.2/chatrlabs-omni-turbo-v0.2-8step-fp32.safetensors	671150696	cc3ede9ea9c73f37c599a1de3f19406c5a243ea0646a5efe7123d5ae8e8c2aa4	sha256

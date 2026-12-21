@@ -1,3 +1,3 @@
 repo: https://huggingface.co/0bserverx/Muse-Glimmer-30B-Heretic-Uncensored-GGUF
-main commit at snapshot: eaf39674f48ffd90734bcb795f1b1beb19712e4e
-snapshot taken: 2026-11-13T14:08:03Z
+main commit at snapshot: 2630ed039fab4d02b4b1ef97b4360f91c801e4fc
+snapshot taken: 2026-12-21T18:58:31Z

@@ -1,0 +1,50 @@
+[
+{
+"Path": "model-00001-of-00005.safetensors",
+"Sha256": "92cbecd24438599fc8600ded73eb185ed89abc1dc4fb92d8613cbc9ae98bdcb9",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "model-00002-of-00005.safetensors",
+"Sha256": "6d7708aad70c4d34fcefe6ed80b8a0d1414efe5f0759a9b313a6164682e7f67c",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "model-00003-of-00005.safetensors",
+"Sha256": "93a8b7de3250fdab7b2161dc60947798a5dadc83872e320d81d709220073f0d5",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "model-00004-of-00005.safetensors",
+"Sha256": "abdaf59a06826f8c4c689db29e4dbce1cb4886dc6b2926b3532170d298ece5e2",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "model-00005-of-00005.safetensors",
+"Sha256": "208ebc52f84e8c520e7ba7b6aecee5d54f72c9f1559cd21a6d7c380b9d396d48",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "model.safetensors.index.json",
+"Sha256": "f64f34f2c75faf67d16c56d95888a16488b5257fd56697f8d15770638c37173e",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "tokenizer.json",
+"Sha256": "c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+"IsLFS": true,
+"CommittedDate": 1797877629
+},
+{
+"Path": "tokenizer_config.json",
+"Sha256": "69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f",
+"IsLFS": true,
+"CommittedDate": 1797877629
+}
+]
