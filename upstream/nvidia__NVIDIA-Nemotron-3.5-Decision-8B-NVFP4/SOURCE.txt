@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
-main commit at snapshot: c6b695cf42f0130b159163e580d1af765c9fd804
-snapshot taken: 2026-12-17T18:50:51Z
+main commit at snapshot: 0fd7092f83574b762c23aef162fe79b1c651b368
+snapshot taken: 2026-12-22T19:01:24Z

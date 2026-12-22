@@ -1,0 +1,8 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Muse-Glimmer-1.5-30B-Uncensored-IQ2_M.gguf	10659177344	b9e39bd013df93db54355f5ed4ded7c9f37cad35533ab1e996f86f7baff77fdc	sha256
+Muse-Glimmer-1.5-30B-Uncensored-IQ3_XS.gguf	12597404544	53293de4e0fa988fadacda1ff2afb38da530b0d1a138b73647fdc42d7abfb24a	sha256
+Muse-Glimmer-1.5-30B-Uncensored-IQ4_XS.gguf	16338895232	6a0288cf7f4a1982c21f06bbbfb2e4d5c1858df46e81b5d55c197b1c39547442	sha256
+Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf	18010616192	bcbd19bdb01bb5b6418ce3ccd7bb5b1125d31106527bbe70e122077e29ec4afb	sha256
+Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf	20701983104	ef2bafca4e251be15cbb994f8c98b3560e64534db6b7ed55a2e28988b4bc4f73	sha256
+Muse-Glimmer-1.5-30B-Uncensored-Q6_K.gguf	23561560448	f1b2322bdf95deb13921c48616757985f9f95f100bb9d879e56d27f1af86554a	sha256
+mmproj-Muse-Glimmer-1.5-30B-Uncensored-BF16.gguf	3852786784	7cef8b6efc8318da93d32a30d6716696401c0068f14fd13eda3f727e51be6b21	sha256

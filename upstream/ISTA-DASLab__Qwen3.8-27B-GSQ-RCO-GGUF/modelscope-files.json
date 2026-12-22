@@ -48,6 +48,12 @@
 "CommittedDate": 1787981953
 },
 {
+"Path": "assets/panza-hf-banner.png",
+"Sha256": "ff727ecbc37328dd79c27e7cf660defd4eee0c875bf10d6eef046c5c77d6c516",
+"IsLFS": true,
+"CommittedDate": 1797960079
+},
+{
 "Path": "imatrix-qwen3.8-27b.gguf",
 "Sha256": "350684ef7a94026f7e69b533d1554387c0be505abe0674721726fe207fcf964e",
 "IsLFS": true,

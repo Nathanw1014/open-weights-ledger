@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mrfakename/Qwen4-35B-A3B-abliterated-GGUF
+main commit at snapshot: 7a50b8a1760eae9aa93269d309c1f199e142656a
+snapshot taken: 2026-12-22T19:01:33Z
