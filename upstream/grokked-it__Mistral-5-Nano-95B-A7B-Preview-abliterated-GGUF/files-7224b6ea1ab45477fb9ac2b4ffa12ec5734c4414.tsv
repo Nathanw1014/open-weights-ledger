@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Mistral-5-Nano-95B-A7B-abliterated-IQ3_M.gguf	45138517184	7809afda98e052c95004c6c993d12a2f7b5885f22562478b04731875f8920416	sha256
+Mistral-5-Nano-95B-A7B-abliterated-MXFP4-Q8_0.gguf	55182846784	8c40d2e334a2e7e5a0529601561513dd61e53c5276480db4ee85922f3386669b	sha256
+mmproj-Mistral-5-Nano-95B-A7B-F16.gguf	3339515840	fd9f547f248940e5bb3f94ee2b1a2eaa1b1ec5244902b06e6fbdc942e06d2e0c	sha256

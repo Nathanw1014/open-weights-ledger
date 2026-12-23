@@ -1,0 +1,3 @@
+repo: https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+main commit at snapshot: cc5299da99a8ac700fdf888c0c179c222da3f803
+snapshot taken: 2026-12-23T18:53:05Z

@@ -1,5 +1,11 @@
 [
 {
+"Path": "qwen4-35b-a3b-dflash2-ht5-mixed.hgn",
+"Sha256": "409b49ff1e522470ef79da3c3cc63b468b505747b0f291a3ac7ed14ea3fdbaee",
+"IsLFS": true,
+"CommittedDate": 1798028605
+},
+{
 "Path": "qwen4-35b-a3b-dflash2-mixed.hgn",
 "Sha256": "a5d6a3d54275f58c314b6232bac245b8fcc282ffb964c39fa81c9a8010ed8c2a",
 "IsLFS": true,

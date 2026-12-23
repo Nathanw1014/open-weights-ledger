@@ -1,0 +1,5 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Huihui-Qwen4-35B-A3B-abliterated-V44-ZH-k160-Q3_K_M-00001-of-00002.gguf	12499131648	acf6ca59b3ebb383c9c166f130e1582c1f569fbef891cb4a484fd283beb1b96d	sha256
+Huihui-Qwen4-35B-A3B-abliterated-V44-ZH-k160-Q4_K_M-00001-of-00002.gguf	15120571648	fc38ca66f9812a3c3962bb8107955bd1e48177a82c8b569bd5e7a2a0c70f6434	sha256
+Qwen4-35B-A3B-PLE-IQ4_NL-00002-of-00002.gguf	11520258240	ba7b81e4ee53e260f81c2d85a48acc4ee0c27c92d7cdd7df4e256eca2598f691	sha256
+assets/overview_zh.png	370988	d91028ed85e07e69ab444e5a6eab4af07a5a5d9507bffc121bf73e98ca645357	sha256

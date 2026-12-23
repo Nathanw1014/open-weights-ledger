@@ -1,0 +1,3 @@
+repo: https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Basalt
+main commit at snapshot: c060f145b58228bb3b06cb953be2554eac9c9705
+snapshot taken: 2026-12-23T18:53:12Z

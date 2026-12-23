@@ -1,6 +1,4 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
-DeepSeek-V4.1-Flash-1214-uncensored-UD-IQ1_M.gguf	250404363808	d4352cd17df213b1b6a7702f28c4b595e6c3a5c7ea3b9e947abb9d9d0a12bc1c	sha256
-DeepSeek-V4.1-Flash-1214-uncensored-UD-IQ2_XXS.gguf	300475481696	023d4f5fe52a794f7f6635525cced5eaf9bbe35a1315ea93a53e7f5d5da4c11a	sha256
 DeepSeek-V4.1-Flash-1214-uncensored-UD-Q2_K_XL.gguf	334793561696	a1ff05e510cce518f698cfeb4caa6303933095d66373010ad69a295683b065a7	sha256
 DeepSeek-V4.1-Flash-1214-uncensored-UD-Q4_K_XL-00001-of-00003.gguf	247644860640	ed2968a3cdbdd4f03e3ad00b488b64c24b623381c7272dc44270a057217db890	sha256
 DeepSeek-V4.1-Flash-1214-uncensored-UD-Q4_K_XL-00002-of-00003.gguf	249380540832	7ef7dce801d6d3a8cf731ec4a8db7ef27c03b4995272fc8e4a573dfb8de69426	sha256

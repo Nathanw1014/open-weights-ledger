@@ -1,3 +1,3 @@
 repo: https://huggingface.co/peonist-ai/halogen-qwen3.8-27b-ht4
-main commit at snapshot: eaa1ac7ee4d5c03e24d61a617f2d1eb1fbc7f9ba
-snapshot taken: 2026-12-22T19:01:47Z
+main commit at snapshot: ce912d1598fe2022e9fd99fc5b4a0ac8dec27984
+snapshot taken: 2026-12-23T18:53:13Z

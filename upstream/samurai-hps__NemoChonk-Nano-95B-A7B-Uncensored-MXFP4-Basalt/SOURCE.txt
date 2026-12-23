@@ -1,0 +1,3 @@
+repo: https://huggingface.co/samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt
+main commit at snapshot: 69b312ca995061614b5727211a4f8d3ac8fb228c
+snapshot taken: 2026-12-23T18:53:10Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/grokked-it/Mistral-5-Nano-95B-A7B-Preview-abliterated-GGUF
+main commit at snapshot: 7224b6ea1ab45477fb9ac2b4ffa12ec5734c4414
+snapshot taken: 2026-12-23T18:53:06Z

@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-Uncensored-1.8-NVFP4.basalt	35132991527	3112d2130aa831d0d85e8160954df068f5c584f6c1de213978994926995ca00c	sha256
+Qwen4-35B-A3B-Uncensored-v6-Repair-NVFP4.basalt	35132991537	a94238c84680661965478d5d4e99afe65b00e6076e1c6cdee6f222c277d1d894	sha256
+assets/paired-results.png	119541	3bb7a3d3e875c9a44bc82d2e91119a76df336e78b1558e0517c20699b6a8c220	sha256

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated
+main commit at snapshot: 32cf733540d37ad32d046345303b7131437783b9
+snapshot taken: 2026-12-23T18:53:05Z
