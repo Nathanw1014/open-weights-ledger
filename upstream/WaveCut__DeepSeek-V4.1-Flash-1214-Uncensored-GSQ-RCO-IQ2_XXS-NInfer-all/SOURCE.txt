@@ -1,3 +1,3 @@
 repo: https://huggingface.co/WaveCut/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-IQ2_XXS-NInfer-all
-main commit at snapshot: e73808fe9795506ccda761ba9db2daf0719f5410
-snapshot taken: 2026-12-19T18:48:13Z
+main commit at snapshot: faa3fab9b67ca98841d6e21c16335e854b4c290c
+snapshot taken: 2026-12-24T18:59:33Z

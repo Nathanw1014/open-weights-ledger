@@ -1,3 +1,3 @@
 repo: https://huggingface.co/orcarouter/GLM-5.3-Flash-MLX
-main commit at snapshot: 35894e9907526f8133e8670d12ad3ed06f9f59fa
-snapshot taken: 2026-12-02T18:43:26Z
+main commit at snapshot: cee5b3ca1da3af7a2bae2d0491c609168f573ecd
+snapshot taken: 2026-12-24T18:59:18Z

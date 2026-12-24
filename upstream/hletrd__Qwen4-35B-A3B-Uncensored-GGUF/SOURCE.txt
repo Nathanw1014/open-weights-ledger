@@ -1,3 +1,3 @@
 repo: https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-GGUF
-main commit at snapshot: 0dee8f89d66786726adfd2c9b1d73e79df6bef8c
-snapshot taken: 2026-12-23T18:53:10Z
+main commit at snapshot: b9013463108299daba50dbb2100c595a0e6af2fb
+snapshot taken: 2026-12-24T18:59:32Z

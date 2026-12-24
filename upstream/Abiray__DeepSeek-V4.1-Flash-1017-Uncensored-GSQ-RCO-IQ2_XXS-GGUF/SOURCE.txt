@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF
-main commit at snapshot: 7cd42ba35d96db00d89feef3582a6e63214a56be
-snapshot taken: 2026-11-13T14:09:07Z
+main commit at snapshot: 6af3f25653d06e84399c5430ddbf887f99b51d8e
+snapshot taken: 2026-12-24T18:59:31Z

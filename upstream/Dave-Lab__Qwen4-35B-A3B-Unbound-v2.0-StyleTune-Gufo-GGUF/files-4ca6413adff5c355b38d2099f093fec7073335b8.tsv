@@ -1,0 +1,3 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-Unbound-v2.0-StyleTune-Gufo-Q4_K_XL.gguf	36415115520	ba4cda8f025d1209ca4c36d15b958b85a86c7beddb0224e2a89455a5eabd1ebc	sha256
+mmproj-BF16.gguf	902821920	ad8175a6a4686560ecae30b82e1895525329eccd14ff7f798acbfb345ead4af7	sha256

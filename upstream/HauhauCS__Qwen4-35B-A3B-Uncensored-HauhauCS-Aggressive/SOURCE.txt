@@ -1,0 +1,3 @@
+repo: https://huggingface.co/HauhauCS/Qwen4-35B-A3B-Uncensored-HauhauCS-Aggressive
+main commit at snapshot: 24b9937426729653074b43afb11431b125d31e70
+snapshot taken: 2026-12-24T18:59:31Z

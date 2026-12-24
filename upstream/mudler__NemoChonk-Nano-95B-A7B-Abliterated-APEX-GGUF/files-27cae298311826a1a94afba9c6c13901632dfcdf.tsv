@@ -1,0 +1,10 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-Balanced.gguf	51924253184	e79ecc735fa0e84801aa2e1a49b71c74ae5f64c2dfc78c50ab99dde119e3a763	sha256
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-Compact.gguf	46210038272	679bb92ed0f4e35effc80cbc739e73029cec53e4b9adbcd831893ebbde0b119f	sha256
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-I-Balanced.gguf	51924252768	6ffcdc186d1714a155b33e577c7da23b6369a8b964735c1e63ed4632383d2c11	sha256
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-I-Compact.gguf	46210037856	39bc39ffeeacf76e5926a5c6fdd299330ee7c85713eaccf413b055166d3902d3	sha256
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-I-Mini.gguf	39512684640	468abc666884b17745e0930a525c24155832155c37fc9728868a4c09e5d3fe92	sha256
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-I-Quality.gguf	52879226976	f2f54c175bc605e12538168cfdde2629395fe52c48e989143bb774b17b9c3461	sha256
+NemoChonk-Nano-95B-A7B-Abliterated-APEX-Quality.gguf	52879227392	8881dedd49b0c5bb07544a36eeac6f1c8ad7c695052945485efdf917f2793035	sha256
+mmproj.gguf	3375477984	adf3c0db1195fb3678792281dfd25cafa7d8afec95e163998ff1fe8a080f66f3	sha256
+mtp.gguf	2686181376	5500a31c6f1baf0c987f111e415ec8c860d2946539640cd0ba0721bf6929cef8	sha256
