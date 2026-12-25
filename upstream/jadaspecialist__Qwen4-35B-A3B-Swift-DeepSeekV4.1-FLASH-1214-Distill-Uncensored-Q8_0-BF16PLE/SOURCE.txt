@@ -1,0 +1,3 @@
+repo: https://huggingface.co/jadaspecialist/Qwen4-35B-A3B-Swift-DeepSeekV4.1-FLASH-1214-Distill-Uncensored-Q8_0-BF16PLE
+main commit at snapshot: 51736239ae4cee1c99db5ca02e7927d7e95d1638
+snapshot taken: 2026-12-25T18:44:45Z

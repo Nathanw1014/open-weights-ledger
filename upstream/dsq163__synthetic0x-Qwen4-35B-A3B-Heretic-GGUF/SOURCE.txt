@@ -1,0 +1,3 @@
+repo: https://huggingface.co/dsq163/synthetic0x-Qwen4-35B-A3B-Heretic-GGUF
+main commit at snapshot: 281ba25ddd7c7d1548b525c61fea25e6bca97fc6
+snapshot taken: 2026-12-25T18:44:41Z

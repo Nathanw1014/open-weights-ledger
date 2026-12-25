@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-DwarfStar-GGUF
-main commit at snapshot: e7f680f98c79524bc9812f6566bda573ee380c07
-snapshot taken: 2026-12-22T19:01:48Z
+main commit at snapshot: 3efdc820208995c310a7c24289c7bd1f60f8bdc3
+snapshot taken: 2026-12-25T18:44:46Z

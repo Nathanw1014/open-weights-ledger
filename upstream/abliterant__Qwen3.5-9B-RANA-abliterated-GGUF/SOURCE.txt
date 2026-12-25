@@ -1,3 +1,3 @@
 repo: https://huggingface.co/abliterant/Qwen3.5-9B-RANA-abliterated-GGUF
-main commit at snapshot: 1529af30746da945a772efe81286c101c13e14a7
-snapshot taken: 2026-11-24T18:45:33Z
+main commit at snapshot: a57e87de4cf29b3eb96f649bb2c6c8f66bc3ea6a
+snapshot taken: 2026-12-25T18:44:39Z
