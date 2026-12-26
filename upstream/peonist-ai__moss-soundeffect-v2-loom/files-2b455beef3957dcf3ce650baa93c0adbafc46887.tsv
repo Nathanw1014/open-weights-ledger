@@ -1,0 +1,5 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+parameter/dit_bf16.safetensors	2832179520	957edb8e709b2b1ec4d75cb8ae0ae7ce314c186f64782d51d5697b153693eb34	sha256
+parameter/vae_decoder_cl.safetensors	301935044	d3553e9f23fcda9c94ee38d1c5359d6cf0ec76ac46f96df0d7e5325c1556c891	sha256
+tokenizer.json	11422654	aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4	sha256
+weights/text_encoder/model-00001-of-00002.safetensors	3441185608	169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5	sha256

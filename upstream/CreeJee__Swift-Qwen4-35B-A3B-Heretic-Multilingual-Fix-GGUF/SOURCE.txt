@@ -1,0 +1,3 @@
+repo: https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF
+main commit at snapshot: 2829f3c329f89c463a55ced2dc6173b7110a3fbf
+snapshot taken: 2026-12-26T19:00:04Z

@@ -1,0 +1,13 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-IQ3_S.gguf	27348248672	597defa6bb089576e3324536fd9698d7a575552159741c4c6373d5546222fcef	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-IQ4_XS.gguf	31168638560	3ec213169490bc3744f9b826bc50a40651885bab9e2c3259aef9f47e23e89c6a	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q4_K_M.gguf	36064675680	06701adf6643666363b4791b8643de2c2a35ac07a88131e88c70a0b1477622fe	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q5_K_M.gguf	41005500256	e03694b61d973048bdded665636763d8ead8f055c7789ba2fb43ba5d7fb1fce2	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q6_K-00001-of-00002.gguf	29860879680	d5b51c5d3c41fa6e9f4018b5820d786e455eecb76c23263d768bb79eb0faab59	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q6_K-00002-of-00002.gguf	21434359776	fe052187410027ba6bdbe0578ea16af1dd68484bdff6f2d56adaa54beca8b38d	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q8_0-00001-of-00003.gguf	29790855008	3c065f4170f99381c3d7696928f775c9443f2742179da1366bf2ef100e1428c7	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q8_0-00002-of-00003.gguf	29863271072	c9548910ae7baf4bd12d71d50ca48303c005121664a9c7ef81fc5080e5a43f42	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-Q8_0-00003-of-00003.gguf	325589408	fd0432356318d14b305c00a3028cff6b20db59a4df5ec0b0d022056d589480f3	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-UD-IQ2_M.gguf	24937149600	95be774baa1f0bcf980c23f463dd8fa527a96def312f8928e0264d1af3d14c2c	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-UD-IQ3_XXS.gguf	26803614880	3b6ea19ce17e6dd0962368df5b94bea03e0ea6b44d0a78ecb2e9315a1e1e60a1	sha256
+Qwen4-35B-A3B-Coder-Uncensored-Abliterated-mmproj-F16.gguf	899283680	4e734f8688b570e056de91bfc399d804ce1dd3390d67e7b222ca978c7b92bb54	sha256

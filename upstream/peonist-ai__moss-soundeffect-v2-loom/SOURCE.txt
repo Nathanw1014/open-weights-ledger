@@ -1,0 +1,3 @@
+repo: https://huggingface.co/peonist-ai/moss-soundeffect-v2-loom
+main commit at snapshot: 2b455beef3957dcf3ce650baa93c0adbafc46887
+snapshot taken: 2026-12-26T19:00:12Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/disillusioned/DeepSeek-V4.1-Flash-1214-abliterated-Basalt-128G-Vision-DSpark
+main commit at snapshot: f26746c0ea3673e4fb757ac91ead5519ce78d67e
+snapshot taken: 2026-12-26T18:59:57Z

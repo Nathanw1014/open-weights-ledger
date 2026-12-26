@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-i1-GGUF
+main commit at snapshot: d9b9a9650c8c52635ab327bb8ceea77bc705e6d7
+snapshot taken: 2026-12-26T18:59:58Z

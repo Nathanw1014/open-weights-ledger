@@ -1,0 +1,3 @@
+repo: https://huggingface.co/master-is-six/Qwen4-35B-A3B-Coder-Uncensored-Abliterated-GGUF
+main commit at snapshot: 14a717a56f144c30340f0bc74731f999b4f0abb8
+snapshot taken: 2026-12-26T18:59:59Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF
+main commit at snapshot: 0a618902cc16112fa952527440ae8ef6bcbfd71d
+snapshot taken: 2026-12-26T19:00:04Z

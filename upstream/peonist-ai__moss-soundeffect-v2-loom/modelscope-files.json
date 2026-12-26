@@ -1,0 +1,38 @@
+[
+{
+"Path": "parameter/dit_bf16.safetensors",
+"Sha256": "957edb8e709b2b1ec4d75cb8ae0ae7ce314c186f64782d51d5697b153693eb34",
+"IsLFS": true,
+"CommittedDate": 1798309641
+},
+{
+"Path": "parameter/vae_decoder_cl.safetensors",
+"Sha256": "d3553e9f23fcda9c94ee38d1c5359d6cf0ec76ac46f96df0d7e5325c1556c891",
+"IsLFS": true,
+"CommittedDate": 1798309641
+},
+{
+"Path": "program/dit_batch_kernels.loom",
+"Sha256": "97f310c1a0db756003f626d2c14d9e24536e8a49a093f17d2b360e9d8bf17101",
+"IsLFS": true,
+"CommittedDate": 1798309641
+},
+{
+"Path": "program/dit_kernels.loom",
+"Sha256": "5806ac93ee6c1a2b38e6bdcffcc0fb999a3938e3c898efc91afc2ffbd86b9754",
+"IsLFS": true,
+"CommittedDate": 1798309641
+},
+{
+"Path": "tokenizer.json",
+"Sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+"IsLFS": true,
+"CommittedDate": 1798309641
+},
+{
+"Path": "weights/text_encoder/model-00001-of-00002.safetensors",
+"Sha256": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+"IsLFS": true,
+"CommittedDate": 1798309641
+}
+]

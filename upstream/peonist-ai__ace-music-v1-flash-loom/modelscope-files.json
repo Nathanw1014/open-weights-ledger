@@ -1,0 +1,62 @@
+[
+{
+"Path": "parameter/decoder_f16.safetensors",
+"Sha256": "e37b5ab60ae4c283f68c64b3dc4357130c1809ea7dc1b2a1dda2d53b27b9da21",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "program/control.loom",
+"Sha256": "d004cab63c10008c24f31baec6e6ec3bdc9fb44d1fe4750563538621c677bf62",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "program/dit_stages.loom",
+"Sha256": "c2e7f45dc4ae131875f31657b98ce8d20d96a32cb5db28678714ed87f23f9a6c",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "program/lm_stages.loom",
+"Sha256": "5d86d60a931a588f0f71ecfe1c6a876c63f09474c68534abc06896589f354e7e",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "program/qwen35_kernels.loom",
+"Sha256": "d00eeccdcc0f9addf24f0158f611c78489de4a2b31f59ad02db1732fc0c4be36",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "program/spec_decoder.loom",
+"Sha256": "352f7d844f479ebb4f6a537918cd0938d54c9da483b6d1945ae528583ab5ab3e",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "weights/dit/weights.safetensors",
+"Sha256": "338b34787ac0dd4b35310de62f6025bd0a1fd4a33e89daf0aa602cc2f1252db9",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "weights/lm/loop/weights.safetensors",
+"Sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "weights/lm/model.safetensors",
+"Sha256": "f0349b60748138c2fb4cfade8c14ef9bfb6cb42336664b50470fef64fd213f88",
+"IsLFS": true,
+"CommittedDate": 1798309633
+},
+{
+"Path": "weights/lm/tokenizer.json",
+"Sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9",
+"IsLFS": true,
+"CommittedDate": 1798309633
+}
+]
