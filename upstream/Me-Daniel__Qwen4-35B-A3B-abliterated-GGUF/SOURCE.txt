@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Me-Daniel/Qwen4-35B-A3B-abliterated-GGUF
-main commit at snapshot: 0938f1a8642135325a7f12f421d6e8f4f0ae54d8
-snapshot taken: 2026-12-26T18:59:56Z
+main commit at snapshot: 83086796d4d78c15db5b71d661e4ce50bdfb8baa
+snapshot taken: 2026-12-27T18:45:45Z

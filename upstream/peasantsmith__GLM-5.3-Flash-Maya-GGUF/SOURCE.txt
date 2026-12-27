@@ -1,3 +1,3 @@
 repo: https://huggingface.co/peasantsmith/GLM-5.3-Flash-Maya-GGUF
-main commit at snapshot: 6f6c6a8394c32f556c09bea0a06dce0b76a3dc37
-snapshot taken: 2026-11-19T18:53:39Z
+main commit at snapshot: 5e03901b041cb83facbf323b906751039062fbcd
+snapshot taken: 2026-12-27T18:45:40Z

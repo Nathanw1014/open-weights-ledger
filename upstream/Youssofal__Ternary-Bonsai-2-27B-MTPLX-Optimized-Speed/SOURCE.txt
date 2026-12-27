@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Youssofal/Ternary-Bonsai-2-27B-MTPLX-Optimized-Speed
-main commit at snapshot: 03bd60bb82755f2446f5083426dca9708eb8e0fe
-snapshot taken: 2026-11-15T02:26:02Z
+main commit at snapshot: d081e508fe75ff962269d02d26c7ba4f5c29fec8
+snapshot taken: 2026-12-27T18:45:37Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Catalyst-Qwen4-35B-A3B-abliterated-i1-GGUF
+main commit at snapshot: 6e902d7031264c8081ef1ff235312d1b6450211e
+snapshot taken: 2026-12-27T18:45:46Z

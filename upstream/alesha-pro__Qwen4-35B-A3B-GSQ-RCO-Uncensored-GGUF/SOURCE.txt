@@ -1,3 +1,3 @@
 repo: https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF
-main commit at snapshot: cccb1cf3b6fb0aee5f138f0886cb258fae910608
-snapshot taken: 2026-12-18T19:00:26Z
+main commit at snapshot: 483e8e564105ac4175cc0a7c9717aae1d8d93f8e
+snapshot taken: 2026-12-27T18:45:55Z

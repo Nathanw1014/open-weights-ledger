@@ -1,0 +1,3 @@
+repo: https://huggingface.co/sunkencity/Qwen4-35B-A3B-OBLITERATED-NVFP4-Basalt
+main commit at snapshot: b340c88877bdf0347c6d34782aed41bd32129ff3
+snapshot taken: 2026-12-27T18:45:51Z

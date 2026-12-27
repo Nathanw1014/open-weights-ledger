@@ -1,3 +1,3 @@
 repo: https://huggingface.co/cudabenchmarktest/DeepSeek-V4.1-Flash-1214-obliterated
-main commit at snapshot: 805fa82dacf6a4cc8a68396b18276df167c0b020
-snapshot taken: 2026-12-26T19:00:01Z
+main commit at snapshot: 2521845639bc0157916ef857e0a7e8060f0ad507
+snapshot taken: 2026-12-27T18:45:51Z

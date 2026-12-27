@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Nu0p/Qwen4-35B-A3B-abliterated-GGUF
+main commit at snapshot: 7ea127305ae6787f81d6756a7ef1e65d2b9206cf
+snapshot taken: 2026-12-27T18:45:47Z

@@ -1,0 +1,3 @@
+repo: https://huggingface.co/OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF
+main commit at snapshot: 5b46f119a7b94776c573ffb653e52d9ab84964c9
+snapshot taken: 2026-12-27T18:45:53Z
