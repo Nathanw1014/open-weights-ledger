@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF
+main commit at snapshot: 97c67bc4cb7f62b78edf882ed48ad6eabdae07c7
+snapshot taken: 2026-12-28T19:03:14Z

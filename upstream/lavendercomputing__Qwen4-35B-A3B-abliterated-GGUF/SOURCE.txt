@@ -1,0 +1,3 @@
+repo: https://huggingface.co/lavendercomputing/Qwen4-35B-A3B-abliterated-GGUF
+main commit at snapshot: 2e1c105ff7d464edf337a03079c792f8a9b71a14
+snapshot taken: 2026-12-28T19:03:16Z

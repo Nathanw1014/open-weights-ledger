@@ -1,0 +1,3 @@
+repo: https://huggingface.co/1sjsh/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF
+main commit at snapshot: 69502e32465910890759190338daca2dc196f373
+snapshot taken: 2026-12-28T19:03:13Z

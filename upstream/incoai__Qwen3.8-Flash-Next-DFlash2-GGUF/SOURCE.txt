@@ -1,3 +1,3 @@
 repo: https://huggingface.co/incoai/Qwen3.8-Flash-Next-DFlash2-GGUF
-main commit at snapshot: d56d2e82bb0073892a57fe3100177cb078630b94
-snapshot taken: 2026-12-27T18:45:35Z
+main commit at snapshot: 18ec66faef5b2ed667ff8811f304ba380c872290
+snapshot taken: 2026-12-28T19:03:05Z

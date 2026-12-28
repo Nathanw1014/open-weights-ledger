@@ -1,0 +1,3 @@
+repo: https://huggingface.co/mradermacher/Muse-Glimmer-1.5-30B-OBLITERATED-GGUF
+main commit at snapshot: 8cea10882c16efc06c49cf677fce7f2ddbd57ac9
+snapshot taken: 2026-12-28T19:03:16Z
