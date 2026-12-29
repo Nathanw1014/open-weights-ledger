@@ -1,4 +1,6 @@
 # path	size	hash	kind (sha256 = LFS weight hash)
+patch-basalt/patch-basalt-all/Huihui-Muse-Glimmer-1.5-30B-basalt-patch-all-0.bin	8202102767	17409cfbb3f3f7b4862e2803793d75cea9f1d3ff80e9e87f57e510c24cd92cfb	sha256
+patch-basalt/patch-basalt-all/Huihui-Muse-Glimmer-1.5-30B-basalt-patch-all-1.bin	8783014134	8501d7e04e74864ff73e4b0e9c1c1463d05976e13732281e4ccefec261defae7	sha256
 patch-unsloth/patch-unsloth-all/Huihui-Muse-Glimmer-1.5-30B-patch-all-0.gguf	28506170144	c6124bd7c4c16afad293c16aaa112cc9eff9e5d007940609b00301c942d88de5	sha256
 patch-unsloth/patch-unsloth-all/Huihui-Muse-Glimmer-1.5-30B-patch-all-1.gguf	24676646976	267a8a721674c17422f65f991a1962fb578ef5db6e62913faf829d25c1075ca8	sha256
 unsloth/Muse-Glimmer-1.5-30B-BF16.gguf	55725521120	79b3cbeec074e08b073276ce6a21a493073511131482ec5a1713f330881e94a2	sha256

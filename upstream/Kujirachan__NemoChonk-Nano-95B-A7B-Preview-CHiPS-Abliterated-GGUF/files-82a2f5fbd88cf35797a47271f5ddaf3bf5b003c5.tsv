@@ -1,0 +1,9 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-IQ2_XXS.gguf	26760020512	22ca351ca3000f96892ea4c49de0f746f66d5e9a3c662b6dd3a72182409dce1a	sha256
+NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-IQ3_XXS.gguf	41400149536	5e112341b944b4a7f3fca692d5c72160517763cc57d922d959ae714461ef1582	sha256
+NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-Q2_K_XL.gguf	38325811744	1ba5a4f8af284f8ae79c02b9b57d1bbf6dc3eac608ad0111fdc81fc37bd2e922	sha256
+NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-Q3_K_XL.gguf	49906151968	3d0f7c1fba8697fbe5f7054f1b08fa1f0f29b7c81770301be2a823777bc8aaf1	sha256
+UD-Q4_K_XL/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-Q4_K_XL-00001-of-00002.gguf	49524185280	770271c109ad686dd39f10202c591d447de70db07903e2bd0c0979bba6af91e6	sha256
+UD-Q4_K_XL/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-Q4_K_XL-00002-of-00002.gguf	3858659584	43ef75f24aad7fce425efc8c299771490bab5b3fc736d287d5b530f670b84abf	sha256
+UD-Q8_K_XL/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-Q8_K_XL-00001-of-00002.gguf	49963182176	f8df7006516552ddd6aa17a2ac7a9ecc856ed917753687cc10a74e20e11a2252	sha256
+UD-Q8_K_XL/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-UD-Q8_K_XL-00002-of-00002.gguf	8061577568	5af5e4a36c4b4b941103a5f7cc60eada8c887e319b8cf80337428f4a7579df20	sha256

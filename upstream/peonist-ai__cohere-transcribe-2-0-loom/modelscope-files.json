@@ -1,0 +1,26 @@
+[
+{
+"Path": "parameter/cohere_asr2_bf16.safetensors",
+"Sha256": "8b25d9bea06b04abd3e762a489ce434e4664aa8e74b227d59263be12d56964ce",
+"IsLFS": true,
+"CommittedDate": 1798522007
+},
+{
+"Path": "program/decoder.loom",
+"Sha256": "8e772f76dffce9a78fc4379291248f9fb5ea2babaeea7f2beb3d7b8a9a949432",
+"IsLFS": true,
+"CommittedDate": 1798522007
+},
+{
+"Path": "program/encoder.loom",
+"Sha256": "2b783a358d42520bb1b5d3e6ae603ab25a85a42a8aeb79f0b16455733c9b3dd2",
+"IsLFS": true,
+"CommittedDate": 1798522007
+},
+{
+"Path": "tokenizer.json",
+"Sha256": "e1d0e811976d86979b8d4320d26b52c626b45588b1d9bb39846613bdb054fee5",
+"IsLFS": true,
+"CommittedDate": 1798522007
+}
+]

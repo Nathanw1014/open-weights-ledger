@@ -1,3 +1,3 @@
 repo: https://huggingface.co/KrynexLabs/KrynexAI-1.4-150M-Mobile-Model
-main commit at snapshot: 6a4a38512bba988f2eab1694eeb5c68904cff8c8
-snapshot taken: 2026-12-07T18:50:22Z
+main commit at snapshot: 74b68b343dd59d2775def6b5c4e99266740e7d8e
+snapshot taken: 2026-12-29T19:01:59Z

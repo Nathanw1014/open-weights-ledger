@@ -1,3 +1,3 @@
 repo: https://huggingface.co/L3Digital/NemoChonk-Nano-95B-A7B-Heretic-Basalt
-main commit at snapshot: 2a12e197458dbc8b2a6b51ec49d56f4560ce997f
-snapshot taken: 2026-12-28T19:03:16Z
+main commit at snapshot: 99ee30089066f1ef21068076f25cd03cc9df50f1
+snapshot taken: 2026-12-29T19:02:13Z

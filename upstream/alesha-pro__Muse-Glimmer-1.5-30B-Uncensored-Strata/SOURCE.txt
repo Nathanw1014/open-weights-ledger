@@ -1,0 +1,3 @@
+repo: https://huggingface.co/alesha-pro/Muse-Glimmer-1.5-30B-Uncensored-Strata
+main commit at snapshot: c70ce50d73aa807db7d6bc582dacc2116dfd23db
+snapshot taken: 2026-12-29T19:02:18Z

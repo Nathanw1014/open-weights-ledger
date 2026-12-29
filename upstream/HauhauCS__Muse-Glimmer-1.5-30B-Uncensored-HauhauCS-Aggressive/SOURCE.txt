@@ -1,0 +1,3 @@
+repo: https://huggingface.co/HauhauCS/Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive
+main commit at snapshot: 3dc019333311dddddb5ff5018027a769dfed3fa6
+snapshot taken: 2026-12-29T19:02:18Z

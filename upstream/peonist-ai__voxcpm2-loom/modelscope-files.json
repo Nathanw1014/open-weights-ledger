@@ -1,0 +1,38 @@
+[
+{
+"Path": "parameter/audiovae_v2_cl.safetensors",
+"Sha256": "25c92cedde8e59ff43093eac5e64ee6c8b973c1e07689928f161d36241d15d56",
+"IsLFS": true,
+"CommittedDate": 1798521961
+},
+{
+"Path": "parameter/tokenizer_voxcpm2.json",
+"Sha256": "069a4425a6ff5a53f547d5fb47ec32a6d90f6637f863c8ded5ea9de478238149",
+"IsLFS": true,
+"CommittedDate": 1798521961
+},
+{
+"Path": "program/audiovae_v2.loom",
+"Sha256": "1ddd4e7822d6f666fa0309c61259fba7afd3fa7d1a3028d7a31d60faa9483396",
+"IsLFS": true,
+"CommittedDate": 1798521961
+},
+{
+"Path": "program/locenc_locdit.loom",
+"Sha256": "825359ed83e59539184704fd1ddea09005fee5f42a5df09dbbbe1ca86792da36",
+"IsLFS": true,
+"CommittedDate": 1798521961
+},
+{
+"Path": "program/minicpm4.loom",
+"Sha256": "814d3afe482957ff5c0a87b99464d356ec2a62bfa9db91a29351fc8d11fcc3ff",
+"IsLFS": true,
+"CommittedDate": 1798521961
+},
+{
+"Path": "weights/model.safetensors",
+"Sha256": "f7f964cfa9da23653baec6e6f7750719977ad944ed9f95fe52fe3a620506891d",
+"IsLFS": true,
+"CommittedDate": 1798521961
+}
+]

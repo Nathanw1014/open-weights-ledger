@@ -73,9 +73,9 @@
 },
 {
 "Path": "UD-IQ1_M/Qwen4-35B-A3B-UD-IQ1_M-00001-of-00002.gguf",
-"Sha256": "0853d8fb30bf39283ae641ace1a882db3525618c7a3e08c0dd56c9d4655810fe",
+"Sha256": "f531de246bfa3f7d1a5b4a3c8e5782a6637ca29b50d2cdef93287eb86ca8e83e",
 "IsLFS": true,
-"CommittedDate": 1796735285
+"CommittedDate": 1798514970
 },
 {
 "Path": "UD-IQ1_M/Qwen4-35B-A3B-UD-IQ1_M-00002-of-00002.gguf",
@@ -85,9 +85,9 @@
 },
 {
 "Path": "UD-IQ1_S/Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf",
-"Sha256": "4356054864a5999aabbf931e13198f0c05bc3e9a65f95ab625caa412a2ce25ee",
+"Sha256": "defe6c22cfd4134054eb8fdd157834f01c69e6c8855b124a170f429f1496c053",
 "IsLFS": true,
-"CommittedDate": 1796735285
+"CommittedDate": 1798514973
 },
 {
 "Path": "UD-IQ1_S/Qwen4-35B-A3B-UD-IQ1_S-00002-of-00002.gguf",
@@ -121,9 +121,9 @@
 },
 {
 "Path": "UD-IQ2_XS/Qwen4-35B-A3B-UD-IQ2_XS-00001-of-00002.gguf",
-"Sha256": "790e2aa968be66f52fd0a0c0d34d41f7f4c1695e63bdb6e72212027076a2b155",
+"Sha256": "b8c795d710b3c5c52a2546948237c2816d2b968ac1555ff6e357e85b265fbbad",
 "IsLFS": true,
-"CommittedDate": 1796735288
+"CommittedDate": 1798514976
 },
 {
 "Path": "UD-IQ2_XS/Qwen4-35B-A3B-UD-IQ2_XS-00002-of-00002.gguf",
@@ -133,9 +133,9 @@
 },
 {
 "Path": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
-"Sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
+"Sha256": "ec9685f94d5e0340e5a13c1064d6aaaf0b595fc7720ac4c2bc808fc5a5d5fa80",
 "IsLFS": true,
-"CommittedDate": 1796735288
+"CommittedDate": 1798515003
 },
 {
 "Path": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
@@ -145,9 +145,9 @@
 },
 {
 "Path": "UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002.gguf",
-"Sha256": "f90fbe8b2910dab37fb5302320f68282c760370834011f3b914f07641f02380b",
+"Sha256": "2a4b83f05d1f335012f9dc1368c8ddfc7ab409d4a00361c6fe8931e075be80bf",
 "IsLFS": true,
-"CommittedDate": 1796735291
+"CommittedDate": 1798515012
 },
 {
 "Path": "UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00002-of-00002.gguf",
@@ -157,9 +157,9 @@
 },
 {
 "Path": "UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
-"Sha256": "baf836c679dd4613b4a91948a70e9aa7ca7ce4f5195083f9e46b60b6c0cd9f30",
+"Sha256": "0a55bfdb706aef740d138c4d1c4c0ac19ca4d715eaf5c37523bb0a028edc20e4",
 "IsLFS": true,
-"CommittedDate": 1796735291
+"CommittedDate": 1798515015
 },
 {
 "Path": "UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00002-of-00002.gguf",
@@ -193,9 +193,9 @@
 },
 {
 "Path": "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf",
-"Sha256": "f24fad17c2c44302e95b501338790ab60b71da283e91460c4222a420cf01d406",
+"Sha256": "ba1ed0ef5fb65487e798b3cda07960e525329a6de4f99370507962f0cf124e70",
 "IsLFS": true,
-"CommittedDate": 1796735294
+"CommittedDate": 1798515019
 },
 {
 "Path": "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf",
@@ -205,9 +205,9 @@
 },
 {
 "Path": "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
-"Sha256": "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810",
+"Sha256": "00a6fed8ad4548162940ba7e112ab9150f416fd452da5b78394bfc043aa9b5be",
 "IsLFS": true,
-"CommittedDate": 1796735294
+"CommittedDate": 1798515023
 },
 {
 "Path": "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
@@ -241,9 +241,9 @@
 },
 {
 "Path": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
-"Sha256": "df7f699db92f4950ec820c89925eb40d912ea6a4c3f0388610b37ffe8a9421e6",
+"Sha256": "a890a0e126b81d9718d67d35f848c6e92d63d25e34984d4d2d663cedb40fd9ce",
 "IsLFS": true,
-"CommittedDate": 1796735923
+"CommittedDate": 1798515510
 },
 {
 "Path": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
@@ -289,9 +289,9 @@
 },
 {
 "Path": "UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf",
-"Sha256": "7a514ffeccea084e8e3713aac9b63f0df1d14c39b2aa806b845ae2645d4d550a",
+"Sha256": "803fa804febe849e9a649f688b158fd1aeaf2a47e4a2a73379987f08e8948745",
 "IsLFS": true,
-"CommittedDate": 1796737646
+"CommittedDate": 1798515515
 },
 {
 "Path": "UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf",
@@ -313,9 +313,9 @@
 },
 {
 "Path": "UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf",
-"Sha256": "30782cc438e6bf541166a1794252426276413fcb038ad1acd742ebc543011ee8",
+"Sha256": "2a199b175fe27557ead317ce53982960ea8c9d507fa35cee965664155fe572de",
 "IsLFS": true,
-"CommittedDate": 1796737646
+"CommittedDate": 1798516028
 },
 {
 "Path": "UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00002-of-00002.gguf",

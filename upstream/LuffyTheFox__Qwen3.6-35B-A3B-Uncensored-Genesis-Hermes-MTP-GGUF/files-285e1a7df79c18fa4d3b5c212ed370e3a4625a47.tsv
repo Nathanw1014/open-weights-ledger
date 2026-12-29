@@ -1,0 +1,5 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Hermes3.6-35B-A3B-Uncensored-Genesis-MTP-MXFP4.gguf	21117208864	ee02b59facceb9f06d13e725c2e256ed3e5b068fb4242fcab87174b47b24c3fd	sha256
+Hermes3.6-35B-A3B-Uncensored-Genesis-MTP-Q8_0.gguf	37802150176	158a91079b9fcc7f611f453039f4caaf6cc8af83a6414241dd7b0643909cb8fb	sha256
+mmproj-Hermes3.6-35B-A3B-Uncensored-Genesis-F16.gguf	899283072	6725a2e6d51ed558628d4990494c66ab2b44e6b89aeb0dd7a5e4354fad3b56ac	sha256
+pelikan_video.mp4	23842356	f78a6be2f62c73f803b2f1f93fe6cef26ffbe1d38a8c91681576d3d0b4460a4a	sha256

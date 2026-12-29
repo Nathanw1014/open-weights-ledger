@@ -1,0 +1,14 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-IQ2_M.gguf	9912310656	f0730d66e5bca5282a72e9f56ebe3ac5928e22dcb56c099c234b2c516cc43ed6	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-IQ3_M.gguf	12918656128	41819a77a595c8fae5744cc003ccf55774e697ff241b64228e09f0df2462db91	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-IQ3_XS.gguf	11893455744	86716c629715bf9561ffa010cec2145ed3d4ef56aa5951455f68a4db2f57f927	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-IQ4_XS.gguf	15298738560	8f26a3f12d1bca3c57bcd87e0ffdc7812bbb1ec1949aed1eac4c94256a560c28	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q2_K_P.gguf	12636245376	0aaa4715d7d0215689d71a42361386e845c68cf7a390a833d2b983b7b01f514f	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q3_K_P.gguf	15760838016	3673da22e396a88456209efdda84935405a5029e5f93c3b6a643e9e5920e0a69	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf	18441129344	20d1d029acabf77173935ccbc306c7ab2f55e356b5a7b4237df535823793f1b1	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf	22707678592	d84ea456ff9c400191617c5c2c93b73d35b56e30a5e44754d5886a0354351d12	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q6_K_P.gguf	26431507584	c5702be8dcd3d4f4769c38f5d0f3388ff46ed2bf30991a458115989c0a43ea65	sha256
+Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q8_K_P.gguf	35276293248	3ea8e96717afa24c84956aa50ad434de13f1923f50683cd838c1d011d650dd33	sha256
+dflash-Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q4_K.gguf	1645664576	4ff4ff085e450e4c20caec155689c483fc82e0279b1e9eb8bffac79923cb9277	sha256
+dflash-Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-Q8_0.gguf	2959526208	b6c2deb014c3a476547b8b619a1fe5734bdefe7bee4c4652066a0a67d0e68919	sha256
+mmproj-Muse-Glimmer-1.5-30B-Uncensored-HauhauCS-Aggressive-f16.gguf	3847368544	f3ce68a6c5b83710d4c538931e3bdc514034f5e30748c8a59acd7d675ac3188e	sha256

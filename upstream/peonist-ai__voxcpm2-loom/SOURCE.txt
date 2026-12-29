@@ -1,0 +1,3 @@
+repo: https://huggingface.co/peonist-ai/voxcpm2-loom
+main commit at snapshot: 365929a8586fbd82a2ac140513d225e68bcac758
+snapshot taken: 2026-12-29T19:02:24Z

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/MouseWurX/Qwen4-35B-A3B-Uncensored-GGUF
-main commit at snapshot: a90ef9b5ad44734bb7a0d11bba20baaa014b782c
-snapshot taken: 2026-12-27T18:45:57Z
+main commit at snapshot: 8bbbcdac025771c77a3faa4c67f8dfcc3ec547ba
+snapshot taken: 2026-12-29T19:02:16Z

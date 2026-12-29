@@ -1,3 +1,3 @@
 repo: https://huggingface.co/huihui-ai/Huihui-Muse-Glimmer-1.5-30B-abliterated-GGUF
-main commit at snapshot: d3685fa8d3c0b98cef23ab6851b7c796dce00d6b
-snapshot taken: 2026-12-27T18:45:47Z
+main commit at snapshot: 1849989a615484a2cb0e4e998bb6a2671bc4f2af
+snapshot taken: 2026-12-29T19:02:11Z

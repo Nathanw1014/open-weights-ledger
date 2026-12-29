@@ -1,0 +1,3 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+parameter/audiovae_v2_cl.safetensors	383460924	25c92cedde8e59ff43093eac5e64ee6c8b973c1e07689928f161d36241d15d56	sha256
+weights/model.safetensors	4580080592	f7f964cfa9da23653baec6e6f7750719977ad944ed9f95fe52fe3a620506891d	sha256
