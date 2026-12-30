@@ -1,0 +1,14 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Huihui-GLM-4.5V-abliterated.IQ4_XS.gguf	58683647936	5249d24f9ec10901fdf5938de6a9262b68e14e0914c7aec227a3c6d6304fa627	sha256
+Huihui-GLM-4.5V-abliterated.Q2_K.gguf	43603625920	c90f970c3fd553f92fce12e1cbd78b1818627da1152743d3cd5264af1b874c3b	sha256
+Huihui-GLM-4.5V-abliterated.Q3_K_L.gguf	57637443520	8f9429f9ecbf9eca6c4208e815fda1137948b097c47afe3f7dd67e59cd3ff6f0	sha256
+Huihui-GLM-4.5V-abliterated.Q3_K_M.gguf	55279065024	de6044e12bd2123185b5aa51130e522a3b38152f006f7281e4c34b8558c7f924	sha256
+Huihui-GLM-4.5V-abliterated.Q3_K_S.gguf	50705192896	b4e2bbdf72614eb01b06a78643e1212a00112e7957ff0d871d19bd48d300d957	sha256
+Huihui-GLM-4.5V-abliterated.Q4_K_M.gguf	70448211904	e703ef6b936fe1a20fccbfa9c9743981d7a1a3d9680047a35de3c758eb2330b5	sha256
+Huihui-GLM-4.5V-abliterated.Q4_K_S.gguf	64739780544	eb2a74ba34340fe303493a628c931c2d76ed0f58af5cea5c244df96dffb6a232	sha256
+Huihui-GLM-4.5V-abliterated.Q5_K_M.gguf	80638076864	a3690694893df868edf633025e2b459f6de719855a399e1c084fd1524b7387a4	sha256
+Huihui-GLM-4.5V-abliterated.Q5_K_S.gguf	75729545152	b9da282da81f8bb233d7cf2cbe9668a0d39abd9f31392e9efaefc4c4064d2cb0	sha256
+Huihui-GLM-4.5V-abliterated.Q6_K.gguf	95858849728	b7424fe267336e44e62f4fe7b235ed2d7004d60d7fb50bcc65ac663237ee60a6	sha256
+Huihui-GLM-4.5V-abliterated.Q8_0.gguf	113612253120	8782fc7af9bc8c8f8ab14b7b0a95de0cab879e1491456d5b0c02f3fe8caf1a13	sha256
+Huihui-GLM-4.5V-abliterated.mmproj-Q8_0.gguf	994457664	dc26aa2c084fe5e0c70c4c11d4a943e8678c97309e7e2a3c4f84a3d26385bcfc	sha256
+Huihui-GLM-4.5V-abliterated.mmproj-f16.gguf	1719326784	c83ac20168d70530e7283de6acd41cd542503bca079e738c4bff43b0f698bb88	sha256

@@ -1,0 +1,6 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+NemoChonk-Nano-95B-A7B-Preview-Uncensored-GSQ-RCO-IQ2_S.gguf	34279095904	531d9f748beecf98b5229b24d6137839013acef7d294c3d928ad03f808be0e07	sha256
+NemoChonk-Nano-95B-A7B-Preview-Uncensored-GSQ-RCO-IQ3_XXS.gguf	37211627104	984210d68ac0537b1e1a7c1ef5efe07e54124b26650b60ffa9a6e624167b20b9	sha256
+mmproj-NemoChonk-Nano-95B-A7B-Preview-BF16.gguf	3375478720	73afb1538d1e1d8a46d317aab9096f86b02ca5f00cb0146cf77f840000cd74cf	sha256
+mmproj-NemoChonk-Nano-95B-A7B-Preview-Q8_0.gguf	1827190720	fb2f2b7bd583683da7ed12e3db68cc5c8ce62071a074860758d26be878e9beac	sha256
+mtp-NemoChonk-Nano-95B-A7B-Preview-MXFP4.gguf	3530486464	4942af977da20f2b75220d138f9bbbf43196831cc9ce42111c9b803b9dc879fd	sha256

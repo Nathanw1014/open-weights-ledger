@@ -1,0 +1,3 @@
+repo: https://huggingface.co/johnlockejrr/Qwen4-35B-A3B-Heretic-Basalt
+main commit at snapshot: 6769a219b3d88ad0daf2ea91bbc208e9cf2d3116
+snapshot taken: 2026-12-30T18:53:16Z

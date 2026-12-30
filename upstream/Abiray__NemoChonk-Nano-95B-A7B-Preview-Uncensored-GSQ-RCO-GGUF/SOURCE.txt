@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Abiray/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GSQ-RCO-GGUF
+main commit at snapshot: f6c90266dd2b4d1124bef0f4a921accab38e2edb
+snapshot taken: 2026-12-30T18:53:32Z

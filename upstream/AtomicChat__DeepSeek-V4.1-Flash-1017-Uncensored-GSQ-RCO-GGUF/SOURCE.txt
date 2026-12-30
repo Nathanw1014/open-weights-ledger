@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF
-main commit at snapshot: 97f06db2253ca8e0cba009d772709e468c093889
-snapshot taken: 2026-12-25T18:44:44Z
+main commit at snapshot: 6b5cf4a2804c13754680b79239bc066a17b649df
+snapshot taken: 2026-12-30T18:53:26Z

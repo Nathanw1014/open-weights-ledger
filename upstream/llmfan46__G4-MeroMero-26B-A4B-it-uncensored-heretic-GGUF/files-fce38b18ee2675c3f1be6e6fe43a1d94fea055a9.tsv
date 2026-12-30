@@ -1,0 +1,11 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+G4-MeroMero-26B-A4B-it-uncensored-heretic-BF16.gguf	50505135488	de1273b591b88ac9e6b7f843c5b43a4ad76c3548682b80c4dd9b8d2c3c969c10	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_L.gguf	15426567040	da3cecff0f13fc989de5d0e03e76fd3520b86449cc1e2cd1ed1dfa7d7265740d	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q3_K_M.gguf	14955855744	590376789f4472df2ec65af973e80baf8ae430515af48a7b9a79496f641e4385	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q4_K_M.gguf	17331776896	9101d86b7f2aecd90ff0fb5f43ae73b2cbe580d335011fd60399aa864a3fe7e1	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q4_K_S.gguf	16017031552	50d34f2edd8943a5222dbf1abfaa413ff8c4ea1a5a49cad5e9e2b91d9a8cf9b8	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q5_K_M.gguf	19539250560	47e9eae6b79494ea0aeda8bde6d21c57753214978da5de00edd85fd79bb2a70c	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q5_K_S.gguf	18403050880	ed5f701e1ceb879be0150c7ac2ec70c4a10ee79d21b7a546c7aba80bf03f49ce	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q6_K.gguf	22993694080	bccab2c17bcc0deb1378cd7e983efcd960c28e8f377fa7b105e844a85de34ab0	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-Q8_0.gguf	26859859328	a7de94299e95b99d81594d6af7af54c0f83858f8f05269e0db3a9e91833ca40c	sha256
+G4-MeroMero-26B-A4B-it-uncensored-heretic-mmproj-BF16.gguf	1194827840	a4dd63c9c0b67098ce25cf85359b6e4b325bb719f65590ad8e8acd5ed77731f7	sha256

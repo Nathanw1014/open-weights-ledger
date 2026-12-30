@@ -1,0 +1,3 @@
+repo: https://huggingface.co/SC117/Muse-Glimmer-1.5-30B-abliterated-UD-GGUF
+main commit at snapshot: f430eb26bc6600dcba41d976ae8fb922c9b664db
+snapshot taken: 2026-12-30T18:53:09Z

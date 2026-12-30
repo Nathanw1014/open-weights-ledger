@@ -1,3 +1,3 @@
 repo: https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Basalt
-main commit at snapshot: 5a62fd03eee37066048dc3b3b5008f39d29655bf
-snapshot taken: 2026-12-27T18:45:51Z
+main commit at snapshot: f8b1bef384492e52acf2914077d4fb75b1812539
+snapshot taken: 2026-12-30T18:53:14Z

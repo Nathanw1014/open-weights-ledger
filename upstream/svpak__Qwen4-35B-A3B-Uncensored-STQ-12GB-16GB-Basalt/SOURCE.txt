@@ -1,0 +1,3 @@
+repo: https://huggingface.co/svpak/Qwen4-35B-A3B-Uncensored-STQ-12GB-16GB-Basalt
+main commit at snapshot: d224cd61e9c1d22657425903e20facd65b21d041
+snapshot taken: 2026-12-30T18:53:30Z
