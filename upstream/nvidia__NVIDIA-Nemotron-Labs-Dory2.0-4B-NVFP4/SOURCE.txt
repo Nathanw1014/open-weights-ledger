@@ -1,3 +1,3 @@
 repo: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4
-main commit at snapshot: c742a9b455dc13e157115dbffad89115a73572c4
-snapshot taken: 2026-12-29T19:02:06Z
+main commit at snapshot: 4372c0487ff53c11668c3bffafb5832121974767
+snapshot taken: 2026-12-31T19:01:38Z

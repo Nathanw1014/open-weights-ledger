@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/Arete-27B-GGUF
-main commit at snapshot: 055da7be7b279fa1fb4c4c7b47dcfe6615b82b10
-snapshot taken: 2026-12-30T18:53:00Z
+main commit at snapshot: 2d7d986e2f7a2eef973481bfdc4a563f9b7b4c14
+snapshot taken: 2026-12-31T19:01:26Z

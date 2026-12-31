@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF
-main commit at snapshot: a5c1bc2203ca05323d123e1d1418475650f45192
-snapshot taken: 2026-12-30T18:53:19Z
+main commit at snapshot: c4b679d3abdb77d18bfb3c8bab7cf8848471c458
+snapshot taken: 2026-12-31T19:01:52Z

@@ -1,0 +1,14 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.IQ4_XS.gguf	12890001728	40ed9918f2d227d33546b895ccc27bfd3d07a5d4cc572cdad97e0016804c4026	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q2_K.gguf	8890339648	23fff5bfe713311f9a5b0de95428f200dcb25db7c04e9d6fd78392eeb241677c	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q3_K_L.gguf	12400775488	066e19496583b6444b54de9fc6b92f9e015d7590ab1f2a5355621f21900111dc	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q3_K_M.gguf	11474096448	339d140011d44e3d5ecd206605304049398c835e0f56909faa2ec4e1309427f8	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q3_K_S.gguf	10400289088	6f3c375a54100c93378b154a1c8c1d9e80920931e307c42cf90c976a7da360a3	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q4_K_M.gguf	14333923648	73829e3062dda23cfdb12f12013dabb52907cd3e35167af28d2a63d3940f38ad	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q4_K_S.gguf	13549293888	5c184dbfd1ac47dea15d87759ed4290e05ceb931423fa6dd444b8cd448814aaa	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q5_K_M.gguf	16763998528	f231c0a302fa379d995b81bb44b78e77af30bea47d8cf2d520452d2bdf8a8d7d	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q5_K_S.gguf	16304427328	e0d46498cbe213c6b2d4d250a38241e142f3c57c471852c61ecf0eb6be2ffd22	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q6_K.gguf	19345953088	7bdb8654c0375351bb1842658bc2d934e1339456df991909fc78c91a240ba232	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.Q8_0.gguf	25054794048	f180412d0c951586f29bff7a230c341955cbd97955d6200309fea3f2e095a3cc	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.mmproj-Q8_0.gguf	467143552	ea93451b3068a6a64aedf7b33396a4d3cf1a1353dec45ec8652860255e90e058	sha256
+Huihui-Mistral-Small-3.2-24B-Instruct-2506-abliterated-llamacppfixed.mmproj-f16.gguf	878054272	160b69f725423b079117cde361e89186dab2280b8eee15c0cfbb839f59d9ff71	sha256

@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/FLUX-3-Image-Klein-TE-Uncensored-GGUF
-main commit at snapshot: 727be71d1c07454c0c43af93f6f93a5f9ed524c6
-snapshot taken: 2026-12-30T18:53:38Z
+main commit at snapshot: 8ffe19b6974d0ade1c7a480ee94c207fdd7473b6
+snapshot taken: 2026-12-31T19:02:10Z

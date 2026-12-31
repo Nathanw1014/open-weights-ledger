@@ -1,3 +1,3 @@
 repo: https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF
-main commit at snapshot: cc778d71431b4a09b34f431043e43198f747b8ce
-snapshot taken: 2026-12-30T18:53:24Z
+main commit at snapshot: 33a70c26c77d6ef798b941fb5cad62de0c2d2533
+snapshot taken: 2026-12-31T19:01:57Z
