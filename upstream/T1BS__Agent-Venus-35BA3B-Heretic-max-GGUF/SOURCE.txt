@@ -1,0 +1,3 @@
+repo: https://huggingface.co/T1BS/Agent-Venus-35BA3B-Heretic-max-GGUF
+main commit at snapshot: f8b2a94e42aabc018aa68fa9591530c019c5aa77
+snapshot taken: 2027-01-01T18:49:22Z

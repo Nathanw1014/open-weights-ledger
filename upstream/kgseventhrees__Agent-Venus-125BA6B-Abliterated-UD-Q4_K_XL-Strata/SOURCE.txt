@@ -1,0 +1,3 @@
+repo: https://huggingface.co/kgseventhrees/Agent-Venus-125BA6B-Abliterated-UD-Q4_K_XL-Strata
+main commit at snapshot: a43c294b902e0a7dea558fb7f7044e2971bf4712
+snapshot taken: 2027-01-01T18:49:15Z

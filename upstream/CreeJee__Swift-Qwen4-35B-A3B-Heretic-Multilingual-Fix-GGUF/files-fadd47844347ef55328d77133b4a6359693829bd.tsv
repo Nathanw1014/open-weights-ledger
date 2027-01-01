@@ -29,7 +29,7 @@ UD-Q8_K_XL/Swift-Qwen4-35B-A3B-Heretic-UD-Q8_K_XL-Multilingual-Fix-00001-of-0000
 UD-Q8_K_XL/Swift-Qwen4-35B-A3B-Heretic-UD-Q8_K_XL-Multilingual-Fix-00002-of-00002.gguf	21760487616	537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e	sha256
 assets/banner.webp	1120570	cb343316d80f7466c96f744ffc68206058a8a177f6ba8e6f77fd04a3cd5de8f9	sha256
 assets/plots/Qwen4-35B-A3B-benchmarks_bars.png	477525	1353409235db89391243f7c2c4d59e00b9b2d934bae14677f51be13841161308	sha256
-lora/Swift-Qwen4-35B-A3B-Uncensored-Heretic-LoRA.gguf	199645536	4a872e6e23ab106b66c7a6308985fbc2aedad167b46bcc2242fb79ef26a517c7	sha256
+lora/Swift-Qwen4-35B-A3B-Uncensored-Heretic-LoRA.gguf	87439744	d39ac9cb398e90ed953fe98567d944b4f9885e4585cfde1761c1daff469f2b62	sha256
 mmproj-BF16.gguf	902822016	1cc9c43b7d4eaa61d72849cd96ea6c9d3728ddaf4b021ef5cb5a0afe010e013c	sha256
 ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf	21760487616	537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e	sha256
 ukisai-banner.png	280546	1571882f1e6b672bb19533ee186be4b5bfae1f8de3cbfb9d2e12d7f048ef1c7b	sha256

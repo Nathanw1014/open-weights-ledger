@@ -1,0 +1,3 @@
+repo: https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-Abliterated-GGUF
+main commit at snapshot: e0b671c4f011d2fc3aaf4a0037fb1c9ed7a5619b
+snapshot taken: 2027-01-01T18:49:18Z

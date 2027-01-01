@@ -1,0 +1,7 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Agent-Venus-35BA3B-Heretic-max-BF16.gguf	111092612512	6c7ff98d2210e015698c0c6687751d02780bf2cd701edfa52ccbb146fa9e2e5a	sha256
+Agent-Venus-35BA3B-Heretic-max-Q4_K_M.gguf	35521117120	0f2f78bdaea3630c48071091682071d028fdab13b3d1af4ed9cde21f506b4c8b	sha256
+Agent-Venus-35BA3B-Heretic-max-Q6_K.gguf	50601095104	b14e47aa880342857c8633f1ef9793c33e0e263fa8d806d644f958664ee95e34	sha256
+Agent-Venus-35BA3B-Heretic-max-Q8_0.gguf	59078076352	0f525c9460e9a2b9daca438e8272bf92763daeb2e9f981bf4c2ae426edd2bf1c	sha256
+banner.png	1839288	e549b4684dc385444f4a154347e7d82746085502bc8663bd7cd1406d3aab3ef7	sha256
+mmproj-Agent-Venus-35BA3B-Heretic-max-f16.gguf	899283104	f2c12dc33ed9aaa882fa9fb52da1f0d7da6071da6e2bf4749bfaf334456a8157	sha256

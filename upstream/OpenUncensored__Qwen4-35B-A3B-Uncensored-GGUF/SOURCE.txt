@@ -1,3 +1,3 @@
 repo: https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF
-main commit at snapshot: 81a0b3d826fcfb27cdc3a04ee91df94218a451d7
-snapshot taken: 2026-12-05T18:58:47Z
+main commit at snapshot: 540dfc83f0f72bc18ad3a24eaaf6965abf9a13a1
+snapshot taken: 2027-01-01T18:49:24Z

@@ -1,15 +1,15 @@
 [
 {
 "Path": "cuda-int4-text-vision/aoti_cuda_blob.ptd",
-"Sha256": "a980e5d0e740365c76ffefec142afacba81a4a03ef5cefa699ff072251346e9d",
+"Sha256": "c611a89cbf075616b3b1875630bd099e136be4d7043b00e6a4cb29d2e25c8983",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720070
 },
 {
 "Path": "cuda-int4-text-vision/model.pte",
-"Sha256": "63f67d331fdcf2392f6c0bea2bc3e5112eedaae4ac8497f07d68a281d2593af9",
+"Sha256": "573fbb08027121346ce23c1f22c3debc4ff2b222a3d1875be6badaa23ddf8a20",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720073
 },
 {
 "Path": "cuda-int4-text-vision/pos_embed.bin",
@@ -19,27 +19,27 @@
 },
 {
 "Path": "cuda-int4-text/aoti_cuda_blob.ptd",
-"Sha256": "3a2f3890a49d9062240aa53e4544e9b4e6de998a5f044cf112110b552e7ea9ed",
+"Sha256": "6651afacd3b213af12731bd671cea75eeb39458f03606589f8d5b8c355f98ccb",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720077
 },
 {
 "Path": "cuda-int4-text/model.pte",
-"Sha256": "ed08db4ac7ee460aaee8f187d73c0cf0b214ba35ae7f7a36b3bfb120bbd5f4c0",
+"Sha256": "a1bde93605fa2ab050306f63ae39cae41693d5b04fbdf393dc248136f7c6f160",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720080
 },
 {
 "Path": "cuda-nvfp4-text-vision/aoti_cuda_blob.ptd",
-"Sha256": "bd8b6d5210d104710c1a7fdbc12ef010f828bac8a4633e0e43eca0ca6543a760",
+"Sha256": "b509e7bc933d80b6fa05e55dcb72748013b5dab8a18fbe1f1514529da732bed1",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720084
 },
 {
 "Path": "cuda-nvfp4-text-vision/model.pte",
-"Sha256": "a93620c0e2c5338f43aa1c324ea9ca3bca429ec12c2ff17b68636b9e2dde1592",
+"Sha256": "7fea3e9384aca2c3735b1852aca2abc9462c8577e4cef9f7b17735b0ff651ca7",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720087
 },
 {
 "Path": "cuda-nvfp4-text-vision/pos_embed.bin",
@@ -49,15 +49,15 @@
 },
 {
 "Path": "cuda-nvfp4-text/aoti_cuda_blob.ptd",
-"Sha256": "e1d736d10002381dc382f8226f117350c63cd4cdd7332bd3474fe452a5fd89be",
+"Sha256": "dac02be251eb34ab6cbc8ae772ff19c2cf06b329c9d91d66e35c4b3231cc19b6",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720091
 },
 {
 "Path": "cuda-nvfp4-text/model.pte",
-"Sha256": "d4f4e28bd6d9fb2af4f9833a98489d20d4de9793b65d9cae4bbc7e44b1866c03",
+"Sha256": "fc323fa71c18048fd6830b188be74d8025fbb9e1beb92d43d082a650272e1b52",
 "IsLFS": true,
-"CommittedDate": 1797661090
+"CommittedDate": 1798720094
 },
 {
 "Path": "metal-int4-text-vision/model.pte",

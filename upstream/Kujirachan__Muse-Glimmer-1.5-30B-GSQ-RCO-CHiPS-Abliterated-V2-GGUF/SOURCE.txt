@@ -1,0 +1,3 @@
+repo: https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF
+main commit at snapshot: 41574d7a6d44cf6439c8c298d94ec2f84197d5c5
+snapshot taken: 2027-01-01T18:49:18Z

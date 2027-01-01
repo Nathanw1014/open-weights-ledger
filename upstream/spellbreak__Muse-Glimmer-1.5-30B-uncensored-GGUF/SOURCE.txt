@@ -1,0 +1,3 @@
+repo: https://huggingface.co/spellbreak/Muse-Glimmer-1.5-30B-uncensored-GGUF
+main commit at snapshot: fbbb8a4b0cd2005d70217ddd6082f5241fb4a7c3
+snapshot taken: 2027-01-01T18:49:26Z

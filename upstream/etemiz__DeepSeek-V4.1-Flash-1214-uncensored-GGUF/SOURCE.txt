@@ -1,3 +1,3 @@
 repo: https://huggingface.co/etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF
-main commit at snapshot: e776aa604097d54d13e75c5325ae3b4cffface3e
-snapshot taken: 2026-12-23T18:53:09Z
+main commit at snapshot: 581eb0edda62ecfa356869a696973bab292fc32e
+snapshot taken: 2027-01-01T18:49:24Z

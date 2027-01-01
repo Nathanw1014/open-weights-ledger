@@ -1,0 +1,3 @@
+repo: https://huggingface.co/OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF
+main commit at snapshot: cc28c1851d8b9e28f606af13fcb6f069931a8760
+snapshot taken: 2027-01-01T18:49:22Z

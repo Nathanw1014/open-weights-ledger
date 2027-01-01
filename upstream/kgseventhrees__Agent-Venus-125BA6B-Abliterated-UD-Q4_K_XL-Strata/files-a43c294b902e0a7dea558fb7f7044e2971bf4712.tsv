@@ -1,0 +1,4 @@
+# path	size	hash	kind (sha256 = LFS weight hash)
+Agent-Venus-125BA6B-Abliterated-PLE-IQ4_NL.gguf	28800141056	9ee41f88b16d419beadc8494aaefcaf75d9c83599e687230f6a5353eb1fa236c	sha256
+Agent-Venus-125BA6B-Abliterated-UD-Q4_K_XL.gguf	83111067968	ce4d92e017da0bc43395dd54d9e35966407fef4f258385f6f57a549f9f377dca	sha256
+mmproj-Agent-Venus-125BA6B-Abliterated-BF16.gguf	907542560	7462069c230655e9edf9409289a127fad6b3f1fdfe567db2740f1e17205149cc	sha256

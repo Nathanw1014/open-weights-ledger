@@ -1,3 +1,3 @@
 repo: https://huggingface.co/L3Digital/Hy4.1-flash-abliterated-GPTQ-NVFP4-Basalt
-main commit at snapshot: fec110f9b5a2e27e16b232b92295644f700fecd2
-snapshot taken: 2026-12-31T19:01:47Z
+main commit at snapshot: 5c401bb7aa82652ac7da6217b373c47756ade9b5
+snapshot taken: 2027-01-01T18:49:15Z

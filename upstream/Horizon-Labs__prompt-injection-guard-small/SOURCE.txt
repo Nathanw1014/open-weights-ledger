@@ -1,3 +1,3 @@
 repo: https://huggingface.co/Horizon-Labs/prompt-injection-guard-small
-main commit at snapshot: b7b0e071645f0179dd1401294f31f54d1201eed6
-snapshot taken: 2026-12-31T19:01:22Z
+main commit at snapshot: b320acbdd1bfa637ca0290c19e4e973e0ed9b722
+snapshot taken: 2027-01-01T18:49:07Z
